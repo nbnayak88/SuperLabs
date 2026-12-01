@@ -42,6 +42,8 @@ Identify the customer and the relevant invoice or contract reference where avail
 
 ## Oral defense and reflection
 
+[Open all 108 rehearsal questions and model answers](./barton-108-rehearsal.md).
+
 | Topic | Practice prompt |
 | --- | --- |
 | Business outcome | How does combining the two sources reduce cross-checking? How would you measure the benefit? |
