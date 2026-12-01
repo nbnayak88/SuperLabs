@@ -70,4 +70,4 @@ Score each item from 0 to 2. Give one point for explaining the design and a seco
 **Deliverable:** A conversational agent in the practice environment and a four-run evidence log.  
 **Reflection:** Which requirement most affected the behavior? What additional test would give you the most confidence?
 
-[Return to Certification Command Lab](../../../../README.md)
+[Return to Certification Command Lab](../../../README.md)
