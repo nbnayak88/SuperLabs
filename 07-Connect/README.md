@@ -14,6 +14,13 @@
 
 The **Integration Intelligence Lab** operationalizes the intent **Connect** through applied, evidence-based learning, experimentation, and reusable enterprise delivery practices.
 
+## SAP Integration Suite for Customer Experience — 20-topic Learning Hub
+
+- **[Launch the interactive GitHub Pages lab](https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-cx/)** — 20 topics, 3 interactive simulations, architecture diagrams and workbook.
+- [Read detailed topic notes](sap-integration-suite-cx/README.md)
+- [Download/view SVG diagrams](sap-integration-suite-cx/diagrams/README.md)
+- [Source manifest and attachment status](sap-integration-suite-cx/sources.md)
+
 ## Learning and delivery loop
 
 1. Frame the challenge, intended outcomes and stakeholders.
@@ -36,6 +43,6 @@ Add `activities/`, `templates/`, `simulations/`, `assessments/`, `content-packs/
 
 ## Scope and status
 
-This README is a **foundation scaffold**, not a claim that a functioning application, playable simulation, certification or deployment has been implemented. Consult the linked Notion page for authoritative lab-specific intent, rulebooks and delivery details.
+Live external tenant connectivity is not supplied by this static GitHub Pages site. Simulations are educational and browser-local, not verified SAP deployments. Consult linked Notion page for lab-specific intent.
 
 [← SuperLabs 20 directory](../README.md)
