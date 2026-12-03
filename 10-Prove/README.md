@@ -38,7 +38,7 @@ Add `activities/`, `templates/`, `simulations/`, `assessments/`, `content-packs/
 
 ## Enterprise-domain certificate archive
 
-Store earned credentials and knowledge badges under [certificates — 7 enterprise domains](./certificates/README.md). This archive is separate from the existing hands-on certification practice content packs.
+Store earned credentials and knowledge badges under [certificates — 12 credential domains (7+5)](./certificates/README.md). This archive is separate from the existing hands-on certification practice content packs.
 
 ## Scope and status
 
