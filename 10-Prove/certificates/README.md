@@ -1,4 +1,4 @@
-# Certificate Repository — 7 Enterprise Domains
+# Certificate Repository — 12 Credential Domains (7+5)
 
 Part of [10-Prove · Certification Command Lab](../README.md) in SuccessLabs Academy.
 
@@ -6,13 +6,25 @@ Store actual certificates and verified badges by their **primary enterprise doma
 
 | Domain | Coverage |
 |---|---|
-| [HCM — Human Capital Management](./certificates/01-HCM-Human-Capital-Management/) | Workforce, recruiting, core HR, payroll, time, talent and people analytics |
-| [CX — Customer Experience](./certificates/02-CX-Customer-Experience/) | Sales, service, commerce, customer engagement and CRM integration |
-| [FI — Finance](./certificates/03-FI-Finance/) | Financial accounting, controlling, treasury, closing and financial transformation |
-| [Procurement](./certificates/04-PROC-Procurement/) | Sourcing, supplier management, purchasing and procure-to-pay |
-| [SCM — Supply Chain Management](./certificates/05-SCM-Supply-Chain-Management/) | Planning, manufacturing, logistics, warehouse and fulfillment |
-| [BTM — Business Transformation Management](./certificates/06-BTM-Business-Transformation-Management/) | Business architecture, process transformation, integration and enterprise change |
-| [Leadership](./certificates/07-LEAD-Leadership/) | Strategy, enterprise leadership, governance, innovation and transformation leadership |
+| [HCM — Human Capital Management](./01-HCM-Human-Capital-Management/) | Workforce, recruiting, core HR, payroll, time, talent and people analytics |
+| [CX — Customer Experience](./02-CX-Customer-Experience/) | Sales, service, commerce, customer engagement and CRM integration |
+| [FI — Finance](./03-FI-Finance/) | Financial accounting, controlling, treasury, closing and financial transformation |
+| [Procurement](./04-PROC-Procurement/) | Sourcing, supplier management, purchasing and procure-to-pay |
+| [SCM — Supply Chain Management](./05-SCM-Supply-Chain-Management/) | Planning, manufacturing, logistics, warehouse and fulfillment |
+| [BTM — Business Transformation Management](./06-BTM-Business-Transformation-Management/) | Business architecture, process transformation, integration and enterprise change |
+| [Leadership](./07-LEAD-Leadership/) | Strategy, enterprise leadership, governance, innovation and transformation leadership |
+
+## Horizontal enabling capabilities
+
+| Domain | Coverage |
+|---|---|
+| [AI](./08-AI-Artificial-Intelligence-Automation/) | AI, Agents & Automation |
+| [TECH](./09-TECH-Technology-Cloud-Integration/) | Technology, Cloud & Integration |
+| [DATA](./10-DATA-Data-Analytics/) | Data & Analytics |
+| [SEC](./11-SEC-Security-Risk-Compliance/) | Security, Risk & Compliance |
+| [DEL](./12-DEL-Delivery-Professional-Excellence/) | Delivery & Professional Excellence |
+
+[Classification guidelines](./CLASSIFICATION-GUIDELINES.md) · [Credential registry](./credential-registry.json) · [Passport dashboard source](./index.html)
 
 ## Filing convention
 
