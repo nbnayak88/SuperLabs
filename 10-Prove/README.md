@@ -36,6 +36,10 @@ Add `activities/`, `templates/`, `simulations/`, `assessments/`, `content-packs/
 
 - [C_JSD 2610 · Stonebridge Financial Closing Assistant · GICS03 Industrials](./content-packs/GICS03-Industrials/C_JSD-2610/case-02-stonebridge-financial-closing.md)
 
+## Enterprise-domain certificate archive
+
+Store earned credentials and knowledge badges under [certificates — 7 enterprise domains](./certificates/README.md). This archive is separate from the existing hands-on certification practice content packs.
+
 ## Scope and status
 
 This README is a **foundation scaffold**, not a claim that a functioning application, playable simulation, certification or deployment has been implemented. Consult the linked Notion page for authoritative lab-specific intent, rulebooks and delivery details.
