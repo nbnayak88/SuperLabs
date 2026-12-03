@@ -34,3 +34,7 @@ CERT professional certification; PERF performance-based certification; BADGE kno
 3. Upload reviewed evidence using YYYY-MM-DD_ISSUER_Credential-Name.pdf.
 4. Add registry entry and link in domain README.
 5. Record renewal dates only when supplied by issuer.
+
+## Contextual Architecture Principle
+
+A capability is neither inherently vertical nor horizontal. Orientation depends on architectural viewpoint, scope and breadth of applicability. From industry architecture, HCM and Finance are horizontal across GICS sectors. From enterprise capability architecture, they are specialization columns relative to shared AI, technology, data, security and delivery capabilities. From HCM architecture, recruiting and payroll are specialization columns relative to shared integration and identity services.
