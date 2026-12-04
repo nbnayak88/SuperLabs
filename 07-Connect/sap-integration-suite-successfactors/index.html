@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAP SuccessFactors Integration | ConnectLab 07</title>
+<style>
+:root{font:16px/1.55 system-ui;color:#183124;background:#f3f7ee;--green:#245a37;--line:#ccdcbf}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(115deg,#173d2a,#326940 75%,#456b26);color:#fff;padding:38px max(20px,calc((100% - 1080px)/2)) 46px}header a{color:#e8ffbd}h1{font-size:clamp(2.25rem,5vw,4rem);line-height:1.07;margin:.4em 0}.intro{max-width:48rem;font-size:1.12rem}nav{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.2rem}main{max-width:1120px;margin:auto;padding:20px}section{background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,30px);margin-bottom:20px}h2,h3{line-height:1.2;margin-top:0}a{color:#215d31}label{display:block;font-weight:650;margin:.65rem 0 .2rem}input,select,button,textarea{font:inherit}input:not([type=checkbox]),select,textarea{width:100%;border:1px solid #879e85;border-radius:6px;padding:.5rem;background:white;color:inherit}button{background:var(--green);color:white;border:0;border-radius:7px;padding:.55rem .8rem;cursor:pointer;margin:.35rem .3rem .35rem 0}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #93640c;outline-offset:3px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:15px}.card,details{border:1px solid var(--line);border-radius:8px;padding:12px;background:#f8fbf5}details{margin:.6rem 0}summary{cursor:pointer;font-weight:700}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eaf3e6;padding:10px;border-radius:6px;min-height:3rem}progress{width:100%;accent-color:var(--green)}.table{overflow:auto}table{border-collapse:collapse;width:100%}th,td{padding:.65rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eaf3e6}footer{padding:14px 20px;text-align:center}
+</style>
+<header>
+<a href="../">ConnectLab 07</a> · <a href="../sap-integration-suite-cx/">CX lab</a>
+<h1>SAP SuccessFactors Integration</h1>
+<p class="intro">Design and validate the integrations that carry a worker from hire through payroll and finance. Use the OmniVerse Energy case to investigate what happens when dates, identifiers, or delivery attempts disagree.</p>
+<nav aria-label="Lab sections"><a href="#architecture">Architecture</a><a href="#curriculum">20 topics</a><a href="#experiments">Simulations</a><a href="#tour">Build Tour</a><a href="#workbook">Workbook</a><a href="#references">SAP references</a></nav>
+</header>
+<main>
+<section id="architecture">
+<h2>OmniVerse Energy · Hire to payroll posting</h2>
+<p>A new facility hires a maintenance technician. Finance owns the cost center, HR owns the effective-dated assignment, and Payroll owns the results it sends to Finance for posting.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Step</th><th scope="col">System and action</th><th scope="col">Evidence</th></tr></thead>
+<tbody>
+<tr><td>1. Publish cost center</td><td>SAP S/4HANA Finance maintains the cost center and its validity. The supported replication path delivers it to Employee Central.</td><td>Source and target keys, company mapping, validity dates</td></tr>
+<tr><td>2. Assign worker</td><td>HR enters a job assignment in the SuccessFactors Employee Central UI. The assignment uses a cost center valid on the employment date.</td><td>Worker and employment IDs, job effective date</td></tr>
+<tr><td>3. Replicate for payroll</td><td>Employee Central sends relevant employee data to Employee Central Payroll using the supported deployment-specific replication approach. Payroll validates and runs the period.</td><td>Replication status, payroll period and run ID</td></tr>
+<tr><td>4. Post and reconcile</td><td>Payroll transfers approved posting data through the supported interface. Finance checks the posting period and account assignments and returns a document reference or rejection.</td><td>Posting reference, control totals, exception owner</td></tr>
+</tbody></table></div>
+<p>Compare the documented SAP Master Data Integration route with packaged Cloud Integration where supported. Review the S/4HANA edition, release and add-on before choosing. Check point-to-point replication for the payroll leg independently.</p>
+</section>
+<section id="curriculum">
+<h2>Explore the curriculum</h2>
+<label for="search">Find a topic, system, or scenario</label><input id="search" type="search" placeholder="Try payroll, identity, or OData">
+<p id="progress-text" aria-live="polite"></p><progress id="progress" max="20" value="0" aria-label="Validated topics"></progress>
+<div id="topics"></div>
+</section>
+<section id="experiments">
+<h2>Run three simulations</h2>
+<p>All inputs and outputs are fictional. The exercises run in your browser and use simplified contracts for learning.</p>
+<div class="grid">
+<form id="cost" class="card"><h3>1. Cost center validity</h3><p>Simulate cost center CC-410 for company IN01. Its initial validity is 1 July 2027.</p>
+<label for="hire">Hire date</label><input id="hire" type="date" value="2027-07-01" required>
+<label for="valid">Cost center valid from</label><input id="valid" type="date" value="2027-07-01" required>
+<label for="company">Replicated company</label><select id="company"><option>IN01</option><option>AE01</option></select>
+<button>Validate assignment</button><pre id="cost-result" aria-live="polite">Try the same start date first, then move the cost center validity one day later.</pre></form>
+<form id="delta" class="card"><h3>2. Worker delta and overlap</h3><p>A 09:45 UTC change arrived late. Two more changes occurred at 10:05 and 10:20 UTC. The last successful run closed at 10:00 UTC. Choose a lookback window.</p>
+<label for="window">Lookback in minutes</label><input id="window" type="number" min="0" max="60" step="1" value="0" required>
+<button>Read delta</button><pre id="delta-result" aria-live="polite">Try 0 and 20 minutes. Then rerun the same window.</pre></form>
+<form id="posting" class="card"><h3>3. Payroll posting and replay</h3><p>Transfer a synthetic INR 45,000 posting batch once per approved run reference.</p>
+<label for="batch">Run reference</label><input id="batch" value="OMNI-2027-07-01" required maxlength="40">
+<label for="period">Finance period</label><select id="period"><option value="closed">Closed</option><option value="open">Open</option></select>
+<button>Send batch</button><button id="clear" type="button">Reset ledger</button><pre id="posting-result" aria-live="polite">Send while closed, correct the period, then replay the same batch.</pre></form>
+</div>
+</section>
+<section id="tour">
+<h2>Build Tour</h2>
+<p>Use this sequence in an authorized sandbox with synthetic data. The linked SAP scenario documentation provides edition-specific setup.</p>
+<ol>
+<li><strong>Discover.</strong> Record the ERP edition, release and add-on, target Employee Central tenant, entitlement and approved source-of-truth owner. Compare the SAP-supported replication alternatives.</li>
+<li><strong>Prepare.</strong> For the MDI route, follow the current SAP setup instructions for distribution model, permissions and company mapping. Review the Employee Central cost center object and configure the inbound business scenario. For a supported Cloud Integration route, use the SAP package and its edition-specific sender and receiver configuration.</li>
+<li><strong>Load.</strong> Create a test cost center in S/4HANA Finance. Initiate the applicable initial load and compare target code, company and validity with the source.</li>
+<li><strong>Validate.</strong> Test valid, future-dated, and mismatched-company assignments. Compare the Employee Central result with replication evidence and record who corrects each type of failure.</li>
+<li><strong>Extend.</strong> With a configured payroll sandbox, verify supported employee replication and follow the posting interface for that deployment. Capture the posting reference and reconcile totals. Use the browser experiment for the posting leg when sandbox access is unavailable.</li>
+<li><strong>Operate.</strong> Document alert routing, approved replay criteria, reconciliation timing, and which evidence the HR, Payroll and Finance owners sign off.</li>
+</ol>
+</section>
+<section id="workbook">
+<h2>Capstone workbook</h2>
+<p>Use the template to defend the architecture and demonstrate the results. Save a Markdown copy to record your evidence.</p>
+<label for="notes">Decision, test evidence, and support runbook</label>
+<textarea id="notes" rows="15" spellcheck="true"># OmniVerse Energy · HR–Finance integration
+## Architecture decision
+ERP edition and release:
+Selected route and alternative:
+Source of truth, keys and validity dates:
+Permissions and sensitive fields:
+## Validation evidence
+Valid hire and replicated records:
+Future-dated cost center and resolution:
+Delta overlap and deduplication evidence:
+Rejected posting, approved retry and document reference:
+Reconciled amount, currency and period:
+## Support runbook
+Alert and correlation reference:
+HR / Payroll / Finance owners:
+Retry criteria and duplicate prevention:
+Reconciliation cadence and sign-off:</textarea>
+<button id="download" type="button">Download workbook</button>
+</section>
+<section id="references"><h2>SAP references</h2><ul>
+<li><a href="https://help.sap.com/docs/successfactors-employee-central/integrating-sap-successfactors-employee-central-with-sap-master-data-integration/scenario-integrating-cost-center-from-sap-master-data-integration-to-employee-central">Cost center replication through SAP Master Data Integration</a></li>
+<li><a href="https://help.sap.com/docs/SAP_SUCCESSFACTORS_EMPLOYEE_CENTRAL_INTEGRATION_TO_SAP_BUSINESS_SUITE/225ab53c0b2c4cb69345d34c2d96a18a/configuring-integration-flow-for-cost-center-replication">Configuring the packaged cost center integration flow</a></li>
+<li><a href="https://help.sap.com/docs/successfactors-employee-central-integration-to-business-suite">Employee Central integration scenario finder</a></li>
+<li><a href="https://help.sap.com/docs/SAP_SUCCESSFACTORS_EMPLOYEE_CENTRAL_PAYROLL">Employee Central Payroll documentation</a></li>
+<li><a href="https://api.sap.com/">SAP Business Accelerator Hub</a></li>
+</ul></section>
+</main>
+<footer>SuccessLabs Academy · SuperLabs 07</footer>
+<script>
+const lessons = [
+['Integration landscape','Inventory systems, data owners, interfaces and consumers.','Trace the worker, assignment, cost center and payroll batch. Assign one owner to every object and identify where acknowledgements return.'],
+['Content discovery','Compare SAP-delivered scenarios, direct integrations and custom integrations.','Find the cost center scenario for your ERP release. Record its source, target, prerequisites and one reason to reject an alternative.'],
+['Cost center replication','Replicate Finance-owned master data into Employee Central.','Test active, future-dated and wrong-company records. Compare external code, company and dates at source and target.'],
+['Foundation objects and positions','Respect dependencies between company, department, position and job assignment.','Order a synthetic initial load. Hold a position with a missing department, load its dependency and replay.'],
+['Recruiting and Onboarding','Map the hiring handoff into the new-hire process.','Use a synthetic candidate and future start date. Test a duplicate hire handoff and state which identifiers survive conversion.'],
+['Worker identifiers','Distinguish person and employment identifiers when mapping worker data.','Model a concurrent employment and a rehire. Show which records share a person and which need separate employment keys.'],
+['Effective dating','Distinguish business-effective dates from modification timestamps.','Add a future promotion and a backdated correction. Explain which date selects the assignment and which date selects a delta.'],
+['OData and pagination','Retrieve data using supported entity metadata and paging.','Inspect permitted fields in a sandbox. Walk through two synthetic pages and reconcile the unique row count.'],
+['Compound Employee API','Evaluate the Employee Central SOAP API for worker replication use cases.','Sketch how a changed job segment and unchanged person data reach payroll. Verify the scenario-specific query mode.'],
+['Integration Center','Evaluate scheduled exports against the supported formats and destination options.','Design a minimal benefits eligibility extract. Compare the initial file and the change file and specify the control totals.'],
+['Cloud Integration flows','Design transformations, routing and monitoring for an orchestration use case.','Map a fictional legal entity to a destination code. Quarantine an unmapped value and identify the mapping owner.'],
+['Events and delivery','Evaluate supported event sources and use events to trigger downstream work.','Replay the same synthetic hire event twice. Record the consumer deduplication key and downstream result.'],
+['Delta and reconciliation','Advance the watermark after a successful delivery and account for overlap.','Use simulation 2 to recover a late-arriving change. Describe how a production consumer persists change identity and checkpoints.'],
+['Time to payroll','Validate approved time inputs and deployment-specific replication paths.','Test approved and unapproved hours plus a retro correction. Reconcile accepted hours with the pay input.'],
+['Employee Central Payroll','Validate the supported replication path before running payroll.','List the required worker and assignment data, then diagnose a payroll-side rejection on a synthetic record.'],
+['Payroll to Finance','Verify posting period and trace the approved payroll run to a financial document.','Use simulation 3 to reject, retry and replay a batch. Explain how to check posting status after an ambiguous timeout.'],
+['Identity lifecycle','Distinguish authentication from provisioning and map joiner, mover and leaver responsibilities.','Simulate a future hire and an immediate departure. Specify account timing, ownership and deprovisioning evidence.'],
+['Permissions and data minimization','Limit integration users and outbound fields to the business purpose.','Compare a minimal payroll interface with a restricted third-party benefits extract. Test an unauthorized field read in a sandbox.'],
+['Monitoring and recovery','Correlate source, integration and target evidence without exposing worker records.','Write a runbook entry for a rejected cost center. Define alert owner, escalation, controlled replay and reconciliation.'],
+['Capstone and assurance','Defend the end-to-end integration choices and support model.','Complete the workbook. Demonstrate a valid hire, a failed assignment, replay-safe posting and independently reconciled totals.']
+];
+const done = new Set();
+try {
+  JSON.parse(localStorage.getItem('connectlab-sf-progress') || '[]')
+    .filter(index => Number.isInteger(index) && index >= 0 && index < lessons.length)
+    .forEach(index => done.add(index));
+} catch {}
+const byId = id => document.getElementById(id);
+const update = () => {
+  byId('progress').value = done.size;
+  byId('progress-text').textContent = done.size + ' of ' + lessons.length + ' topics validated in this browser';
+};
+const cards = lessons.map(([title, purpose, exercise], index) => {
+  const card = document.createElement('details');
+  card.id = 'topic-' + (index + 1);
+  const summary = document.createElement('summary');
+  summary.textContent = (index + 1) + '. ' + title;
+  const intro = document.createElement('p');
+  intro.textContent = purpose;
+  const practice = document.createElement('p');
+  practice.textContent = 'Practice — ' + exercise;
+  const label = document.createElement('label');
+  const box = document.createElement('input');
+  box.type = 'checkbox';
+  box.checked = done.has(index);
+  box.addEventListener('change', () => {
+    if (box.checked) done.add(index);
+    else done.delete(index);
+    try { localStorage.setItem('connectlab-sf-progress', JSON.stringify([...done])); } catch {}
+    update();
+  });
+  label.append(box, ' Mark as validated');
+  card.append(summary, intro, practice, label);
+  byId('topics').append(card);
+  return card;
+});
+byId('search').addEventListener('input', event => {
+  const query = event.target.value.trim().toLowerCase();
+  cards.forEach((card, index) => { card.hidden = !lessons[index].join(' ').toLowerCase().includes(query); });
+});
+update();
+function handle(form, simulate) {
+  byId(form).addEventListener('submit', event => {
+    event.preventDefault();
+    byId(form + '-result').textContent = simulate();
+  });
+}
+handle('cost', () => {
+  const data = { worker: 'OV-101', costCenter: 'CC-410', hireDate: byId('hire').value, validFrom: byId('valid').value, company: byId('company').value };
+  const issues = [];
+  if (data.company !== 'IN01') issues.push('Company mismatch. Check Finance-to-HR mapping.');
+  if (data.validFrom > data.hireDate) issues.push('Cost center starts after the hire date. Confirm the effective dates with HR and Finance.');
+  return (issues.length ? 'Rejected\n' + issues.join('\n') : 'Accepted · cost center valid for the assignment') + '\n' + JSON.stringify(data, null, 2);
+});
+const delivered = new Set();
+handle('delta', () => {
+  const changes = [['OV-101:v1', -15], ['OV-101:v2', 5], ['OV-102:v1', 20]];
+  const lookback = Number(byId('window').value);
+  return changes.filter(([, offset]) => offset >= -lookback).map(([key]) => {
+    if (delivered.has(key)) return key + ' · already delivered';
+    delivered.add(key);
+    return key + ' · delivered';
+  }).join('\n');
+});
+const ledger = new Map();
+handle('posting', () => {
+  const batch = byId('batch').value.trim().toUpperCase();
+  if (!batch) return 'Enter a run reference.';
+  if (ledger.has(batch)) return 'Duplicate suppressed · existing document ' + ledger.get(batch) + '\nLedger total: INR ' + (ledger.size * 45000).toLocaleString('en-IN');
+  if (byId('period').value === 'closed') return 'Rejected · Finance posting period closed. No document recorded.';
+  const documentNumber = 'SIM-' + String(ledger.size + 1).padStart(4, '0');
+  ledger.set(batch, documentNumber);
+  return 'Posted · document ' + documentNumber + '\nRun: ' + batch + '\nBatch: INR 45,000\nLedger total: INR ' + (ledger.size * 45000).toLocaleString('en-IN');
+});
+byId('clear').addEventListener('click', () => {
+  ledger.clear();
+  byId('posting-result').textContent = 'Ledger reset · INR 0';
+});
+byId('download').addEventListener('click', () => {
+  const link = document.createElement('a');
+  const blob = new Blob([byId('notes').value], { type: 'text/markdown' });
+  link.href = URL.createObjectURL(blob);
+  link.download = 'OmniVerse-HR-Integration-Workbook.md';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+});
+</script>
+</html>
