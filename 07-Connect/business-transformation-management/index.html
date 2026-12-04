@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Transformation Management Integration | ConnectLab 07</title>
+<style>
+:root{font:16px/1.55 system-ui;color:#183124;background:#f3f7ee;--green:#245a37;--line:#ccdac3}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(120deg,#163d2a,#37682f);color:white;padding:2.5rem max(1rem,calc((100% - 1060px)/2))}header a{color:#edffc8}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.08;margin:.35em 0}header p{max-width:46rem}nav{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem}main{max-width:1100px;margin:auto;padding:1rem}section,.panel{border:1px solid var(--line);border-radius:12px;padding:clamp(.85rem,3vw,1.5rem);background:white;margin-bottom:1rem}h2,h3{line-height:1.2;margin-top:0}a{color:#215d31}label{display:block;font-weight:650;margin-top:.6rem}select,input,textarea,button{font:inherit}select,input:not([type=checkbox]),textarea{width:100%;padding:.45rem;border:1px solid #859c80;border-radius:6px;color:inherit;background:white}button{margin:.5rem .4rem .2rem 0;padding:.55rem .8rem;border:0;border-radius:6px;background:var(--green);color:white;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #94641a;outline-offset:3px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:1rem}.panel,details{background:#f8fbf5}details{border:1px solid var(--line);border-radius:8px;padding:.7rem;margin:.5rem 0}summary{font-weight:700;cursor:pointer}.flow{padding:0;list-style:none}.flow li{position:relative;border-left:4px solid #36713e;padding:.5rem .7rem;background:#eaf3e5;border-radius:6px}.flow li+li{margin-top:1.3rem}.flow li+li::before{content:"↓";position:absolute;top:-1.4rem;left:50%;color:#245a37;font-weight:bold}.status{padding:.65rem;background:#eaf3e5;border-radius:6px;min-height:3rem;white-space:pre-wrap;overflow-wrap:anywhere}dl{margin:.5rem 0}dt{font-weight:bold}dd{margin:0 0 .5rem}.muted{color:#425946}footer{text-align:center;padding:1rem}progress{width:100%;accent-color:#245a37}
+</style>
+<header><a href="../">ConnectLab 07</a> · <a href="../sap-integration-suite-procurement/">Procurement case context</a>
+<h1>Business Transformation Management Integration</h1><p>Follow an OmniVerse Energy purchasing transformation from capability mapping through process design, testing, and adoption. Practice the same controls across 22 scenarios.</p>
+<nav aria-label="Finance lab sections"><a href="#visual-library">Visual Library</a><a href="#curriculum">20 topics</a><a href="#simulations">Simulations</a><a href="#studios">22 Case Studios</a><a href="#tour">Build Tour</a><a href="#practice">Practice &amp; Present</a><a href="#references">SAP references</a></nav></header>
+<main>
+<section id="visual-library"><h2>Architecture Visual Library</h2><div class="grid"><article class="panel"><h3>Capability to process</h3><ol class="flow"><li>SAP LeanIX owns application and capability records.</li><li>SAP Signavio owns the approved process model.</li><li>Map supporting applications to process steps through supported mappings and references.</li></ol></article><article class="panel"><h3>Process to implementation</h3><ol class="flow"><li>Publish the approved SAP Signavio BPMN revision.</li><li>Synchronize supported diagram content to SAP Cloud ALM where configured.</li><li>Link a scoped requirement to the relevant process step.</li></ol></article><article class="panel"><h3>Requirement to test evidence</h3><ol class="flow"><li>Define acceptance criteria and a release candidate in SAP Cloud ALM.</li><li>Run manual tests or use supported Tricentis automation.</li><li>Tie test results to the actual release and send failed cases to defect triage.</li></ol></article><article class="panel"><h3>Migration to cutover</h3><ol class="flow"><li>Agree source scope and control totals with data owners.</li><li>Use SAP migration tooling or Syniti according to scope.</li><li>Reconcile rejects, record approvals and hold dependent cutover tasks until cleared.</li></ol></article><article class="panel"><h3>Go-live to adoption and operations</h3><ol class="flow"><li>Publish role-specific guidance in WalkMe against the approved process revision.</li><li>Measure task completion against a comparable baseline.</li><li>Route monitored incidents through SAP Cloud ALM to the service owner.</li></ol></article></div><h3>Handoff patterns</h3><dl><dt>Synchronization</dt><dd>Exchange supported mapped objects between systems with a named owner for each object type.</dd><dt>Reference link</dt><dd>Associate a process step with a requirement, test, or application identifier so users can trace the original record.</dd><dt>Reviewed handoff</dt><dd>Move evidence or a design decision to the next team after acceptance. The exact transport depends on the tool and deployment.</dd></dl></section>
+<section id="curriculum"><h2>20-topic learning navigator</h2><p id="progress-label" aria-live="polite"></p><progress id="progress" value="0" max="20" aria-label="Validated transformation topics"></progress><div id="lessons"></div></section>
+<section id="simulations"><h2>Three connected simulations</h2><p>Use fictional evidence for OmniVerse Energy’s three-way invoice matching rollout. Publishing a process revision invalidates downstream evidence from an earlier revision.</p><div class="grid">
+<form class="panel" id="publish"><h3>1. Publish process scope</h3><label for="revision">Approved process revision</label><select id="revision"><option>R2</option><option>R3</option></select><label for="link">Application and process mapping</label><select id="link"><option>Missing</option><option>Verified</option></select><button>Publish scope</button><p class="status" id="publish-result" aria-live="polite">Check the architecture link before publishing.</p></form>
+<form class="panel" id="test"><h3>2. Record test evidence</h3><label for="test-revision">Revision tested</label><select id="test-revision"><option>R1</option><option>R2</option><option>R3</option></select><label for="result">Critical test outcome</label><select id="result"><option>Failed</option><option>Passed</option></select><button>Record evidence</button><p class="status" id="test-result" aria-live="polite">Try stale evidence, then test the current revision.</p></form>
+<form class="panel" id="release"><h3>3. Evaluate go-live gate</h3><label for="migration">Migration totals</label><select id="migration"><option>Unreconciled</option><option>Reconciled</option></select><label for="adoption">Role guidance and support</label><select id="adoption"><option>Pending</option><option>Ready</option></select><button>Evaluate readiness</button><p class="status" id="release-result" aria-live="polite">See which controls still block readiness.</p></form></div></section>
+<section id="studios"><h2>22 Business Transformation Case Studios</h2>
+<p>Choose any scenario. Apply the shared control architecture with a standard integration, API, event, or file as appropriate. The SAP example is one implementation option.</p>
+<div class="grid"><div><label for="search">Search cases</label><input id="search" type="search" placeholder="Try traceability, migration, or adoption"></div><div><label for="domain">Transformation area</label><select id="domain"><option value="">All transformation areas</option></select></div></div>
+<p id="case-count" aria-live="polite"></p><div id="case-list"></div></section>
+<section id="tour"><h2>Build Tour · Design to go-live evidence</h2><ol><li>Map the invoice control capability and supporting applications in an architecture repository.</li><li>Publish the approved process revision. Document which objects sync and where teams use reference links or a reviewed handoff.</li><li>Scope a requirement and link a negative test for an invoice that exceeds goods receipt. Capture the test result against the current revision.</li><li>Change the process revision, show why old test evidence cannot be used, and rerun against the new scope.</li><li>Reconcile data migration, validate role guidance and support routing, then record the readiness decision and accountable owner.</li></ol></section>
+<section id="practice"><h2>Practice, share and present</h2>
+<p>Build your selected case in a sandbox or reproduce its controls in a mock integration. Use the practice brief to explain why you chose the design, what failed, and how you proved recovery. Keep all data synthetic.</p>
+<label for="brief">Practice build and thought process</label><textarea id="brief" rows="14"></textarea>
+<button id="download" type="button">Download practice brief</button><button id="copy" type="button">Copy for sharing</button>
+<p id="share-status" aria-live="polite">Post the completed brief and your sandbox demo link in the member platform or workshop thread. In the live session, explain your decision, demonstrate the failure and recovery, and show the reconciliation evidence.</p></section>
+<section id="references"><h2>SAP references</h2><ul><li><a href="https://learning.sap.com/courses/rise-with-sap-transformation-agent-led-toolchain/understanding-integrations-and-interplay-across-the-toolchain_d5919c91-dc28-4258-9a16-50ff1295dbe4">Understanding integrations across the SAP toolchain</a></li><li><a href="https://learning.sap.com/learning-journeys/navigating-rise-with-sap-transformations-leveraging-the-agent-led-toolchain">SAP transformation learning journey</a></li></ul><p>Verify supported objects, permissions, entitlements and release prerequisites for your deployment.</p></section>
+</main><footer>SuccessLabs Academy · SuperLabs 07</footer>
+<script>
+const cases = [["Capability baseline","Architecture","Business capability catalog","Architecture repository","Capability owner and maturity","capability + assessment version","Capability has an accountable owner","Duplicate capability ownership","Resolve ownership before publishing baseline","SAP LeanIX"],["Application discovery","Architecture","System inventory","Architecture repository","Application and environment inventory","system + environment","Discovered system maps to an approved application","Unmapped system instance","Assign validation to landscape owner","SAP LeanIX and SAP Cloud ALM discovery"],["Application rationalization","Architecture","Architecture repository","Transformation roadmap","Disposition and dependencies","application + decision version","Replacement dependencies are reviewed","Retirement overlaps critical dependency","Replan sequencing and gain approval","SAP LeanIX"],["Initiative to project","Architecture","Transformation roadmap","Delivery portfolio","Approved initiative and project reference","initiative + project ID","Scope and owner agree across records","Duplicate project for initiative","Reconcile identifiers before synchronization","SAP LeanIX and SAP Cloud ALM"],["Process hierarchy mapping","Process","Process repository","Architecture repository","Process and supporting application references","process + revision + application","Process and application identifiers resolve","Unmapped application","Link the approved fact sheet and retry","SAP Signavio and SAP LeanIX"],["Process mining baseline","Process","Transaction event source","Process analytics","Case ID, activity and timestamps","source + event ID","Events have case correlation and valid timestamps","Missing case identifier","Quarantine incomplete records and repair mapping","SAP Signavio Process Intelligence"],["Process conformance","Process","Event log and baseline model","Process analytics","Observed variant and required control","process + variant + baseline version","Required control appears in the relevant variant","Approval step bypassed","Investigate variant with process owner","SAP Signavio Process Intelligence"],["Process design handoff","Process","Process repository","Delivery management","Published process revision and scope reference","process + revision","Published revision is approved and fits scoped change","Superseded diagram sent to delivery","Publish and link the current revision","SAP Signavio and SAP Cloud ALM"],["Requirement traceability","Delivery","Scoped process","Delivery management","Requirement, process step and acceptance criteria","process step + requirement ID","Requirement has verifiable acceptance criteria","Orphan requirement","Resolve process ownership and scope mapping","SAP Cloud ALM"],["Extension decision","Delivery","Architecture decision register","Extension backlog","Approved decision and review criteria","decision + version","Extension choice is approved and justified","No assessment of standard process","Document alternatives and obtain decision approval","SAP Build and SAP BTP"],["Integration contract","Delivery","Source team","Target delivery team","Versioned interface and acknowledgement rules","interface + schema version","Consumer accepts contract version","Breaking mapping change","Agree migration or parallel version strategy","SAP Integration Suite"],["Transport readiness","Delivery","Build environment","Release management","Transport evidence and dependencies","release + transport ID","Required dependencies are included","Missing dependent transport","Add dependency and repeat validation","SAP Cloud ALM deployment management"],["Test case design","Assurance","Requirement backlog","Test management","Test case and expected result","requirement + test case ID","Critical acceptance criteria have test coverage","Negative case absent","Add failure and recovery coverage","SAP Cloud ALM test management"],["Automated test evidence","Assurance","Test execution tool","Test management","Execution ID, result and build","test + execution ID","Result matches current release candidate","Old result reused after change","Rerun against the current candidate","Tricentis and SAP Cloud ALM where supported"],["Defect to retest","Assurance","Test execution","Defect workflow","Defect, fix and retest evidence","defect + fix version","Retest closes the original failure on current build","Defect closed without retest","Reopen defect and attach rerun evidence","SAP Cloud ALM"],["Data migration reconciliation","Migration","Legacy source","Target ERP","Migrated record totals and exception list","migration object + run ID","Counts and control totals reconcile","Rejected records missing from report","Reconcile rejects and rerun approved scope","Syniti or SAP migration tooling"],["Selective transition scope","Migration","ERP landscape assessment","Transition plan","Selected data scope and retention rules","source system + object + scope version","Scope approved by data and process owners","Unapproved historical scope","Obtain scope approval and verify retention plan","SAP Business Transformation Center where applicable"],["Cutover dependency","Readiness","Cutover plan","Release approval","Dependency, completion time and owner","wave + task ID","Required predecessor has signed evidence","Data load incomplete at go-live gate","Hold release and replan dependent tasks","SAP Cloud ALM project tasks"],["Process-led adoption","Adoption","Approved process design","Digital adoption platform","Role, task and guidance reference","process step + role + revision","Guidance matches current approved process","Guidance targets previous screen flow","Update guidance and pilot with target users","SAP Signavio and WalkMe"],["Adoption measurement","Adoption","Digital adoption platform","Benefits dashboard","Task completion and usage baseline","cohort + metric + reporting period","Measure has consistent denominator and baseline","Pilot compared to unrelated population","Reconcile cohorts and remeasure","WalkMe analytics"],["Operational incident handoff","Operations","Application monitoring","Operations workflow","Alert, evidence and support owner","service + alert ID","Alert resolves to an owned service","Missing routing owner","Map support ownership and replay notification","SAP Cloud ALM for Operations"],["Governed AI assistance","Governance","Transformation workspace","Approval workflow","AI draft, source evidence and reviewer decision","artifact + revision","Named owner reviews evidence before publishing","Unverified recommendation marked approved","Return to draft and request human review","Joule where enabled"]];
+const get = id => document.getElementById(id);
+function element(tag, text) {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  return item;
+}
+let published = null;
+let evidence = null;
+function onSubmit(id, run) {
+  get(id).addEventListener('submit', event => {
+    event.preventDefault();
+    get(id + '-result').textContent = run();
+  });
+}
+function invalidateGate() {
+  get('release-result').textContent = 'Evidence updated. Re-evaluate readiness.';
+}
+for (const id of ['migration','adoption']) get(id).addEventListener('change', invalidateGate);
+onSubmit('publish', () => {
+  if (get('link').value !== 'Verified') return 'HOLD · Verify the application and process mapping.';
+  const revision = get('revision').value;
+  if (published === revision) return 'UNCHANGED · ' + revision + ' is already published.';
+  if (published && revision < published) return 'HOLD · Publish a current revision rather than reverting to an older baseline.';
+  published = revision;
+  evidence = null;
+  get('test-result').textContent = 'New scope requires current test evidence.';
+  invalidateGate();
+  return 'PUBLISHED · ' + published + ' linked to the implementation scope. Prior test evidence is no longer current.';
+});
+onSubmit('test', () => {
+  if (!published) return 'HOLD · Publish a mapped process revision first.';
+  if (get('test-revision').value !== published) return 'REJECTED · Evidence revision does not match published scope ' + published + '.';
+  evidence = {revision:published,result:get('result').value};
+  invalidateGate();
+  return evidence.result === 'Passed' ? 'PASSED · Evidence accepted for ' + published + '.' : 'FAILED · Assign a defect and retest against ' + published + '.';
+});
+onSubmit('release', () => {
+  const blockers = [];
+  if (!published) blockers.push('mapped process scope');
+  if (!evidence || evidence.revision !== published || evidence.result !== 'Passed') blockers.push('passing test for current revision');
+  if (get('migration').value !== 'Reconciled') blockers.push('migration reconciliation');
+  if (get('adoption').value !== 'Ready') blockers.push('role guidance and support readiness');
+  return blockers.length ? 'HOLD · Missing ' + blockers.join(', ') + '.' : 'READY FOR REVIEW · ' + published + ' meets the simulated gate. Release approval belongs to the accountable owner.';
+});
+const lessons = [["Capability baseline",0],["Application discovery",1],["Initiative to project",3],["Process hierarchy mapping",4],["Process mining baseline",5],["Process conformance",6],["Process design handoff",7],["Requirement traceability",8],["Extension decision",9],["Integration contract",10],["Test case design",12],["Automated test evidence",13],["Defect to retest",14],["Data migration reconciliation",15],["Selective transition scope",16],["Cutover dependency",17],["Process-led adoption",18],["Adoption measurement",19],["Operational incident handoff",20],["Governed AI assistance",21]];
+const completed = new Set();
+try { for (const i of JSON.parse(localStorage.getItem('connectlab-btm-topics') || '[]')) if (Number.isInteger(i) && i >= 0 && i < lessons.length) completed.add(i); } catch {}
+function updateProgress() {
+  get('progress').value = completed.size;
+  get('progress-label').textContent = completed.size + ' of ' + lessons.length + ' topics validated in this browser';
+}
+for (const [index, [title, caseIndex]] of lessons.entries()) {
+  const [name,,,,,,control, failure, recovery] = cases[caseIndex];
+  const lesson = element('details','');
+  const link = element('a','Open case studio · ' + name);
+  link.href = '#case-' + (caseIndex + 1);
+  link.addEventListener('click', () => {
+    get('search').value = '';
+    get('domain').value = '';
+    filterCases();
+    cards[caseIndex].open = true;
+  });
+  const completion = element('label','');
+  const tick = element('input','');
+  tick.type = 'checkbox';
+  tick.checked = completed.has(index);
+  tick.addEventListener('change', () => {
+    if (tick.checked) completed.add(index); else completed.delete(index);
+    try { localStorage.setItem('connectlab-btm-topics', JSON.stringify([...completed])); } catch {}
+    updateProgress();
+  });
+  completion.append(tick,' Mark as validated');
+  lesson.append(element('summary',(index+1) + '. ' + title),element('p','Practice: verify that ' + control.charAt(0).toLowerCase() + control.slice(1) + '. Then test the exception: ' + failure + '. ' + recovery + '.'),link,completion);
+  get('lessons').append(lesson);
+}
+updateProgress();
+for (const area of new Set(cases.map(item => item[1]))) get('domain').append(new Option(area, area));
+function template(item) {
+  const [name,area,source,target,object,key,control,failure,recovery,sap] = item;
+  return ['# Practice build · ' + name,'Transformation area: ' + area,
+  '## Architecture decision','Source: ' + source,'Target: ' + target,'Data: ' + object,'Business key: ' + key,
+  'Transport and reason for choosing it:','One alternative and its trade-offs:','SAP implementation example: ' + sap,
+  '## Build and evidence','Expected control: ' + control,'Reference payload or diagram:','Successful run and evidence:',
+  'Failure to demonstrate: ' + failure,'Expected recovery: ' + recovery,'Actual recovery and replay result:',
+  'Reconciliation and approval evidence:','## Thought process','What assumption changed after testing?','What risk is still open and who owns it?',
+  '## Live presentation','Demo link:','Three-minute walkthrough: decision, failure and recovery, evidence.'].join('\n');
+}
+let selectedCase = cases[0];
+get('brief').value = template(selectedCase);
+const cards = cases.map((item,index) => {
+  const [name,area,source,target,object,key,control,failure,recovery,sap] = item;
+  const card = element('details','');
+  card.id = 'case-' + (index + 1);
+  const steps = element('ol','');
+  steps.className = 'flow';
+  for (const step of [source + ' · Prepare ' + object + ' using ' + key + '.', 'Integration · Validate: ' + control + '.', target + ' · Capture an acknowledgement or apply controlled recovery: ' + recovery + '.']) steps.append(element('li',step));
+  const outcome = element('p','Choose the failure input first, then recover and replay.');
+  outcome.className = 'status';
+  outcome.setAttribute('aria-live','polite');
+  const testLabel = element('label','Test input');
+  const input = element('select','');
+  input.append(new Option('Control passes','pass'),new Option('Inject failure · ' + failure,'fail'));
+  testLabel.append(input);
+  const test = element('button','Submit case record');
+  test.type = 'button';
+  let accepted = false;
+  test.addEventListener('click', () => {
+    if (accepted) {
+      outcome.textContent = input.value === 'pass'
+        ? 'REPLAY SUPPRESSED · Existing acknowledgement for the same ' + key + '.'
+        : 'CONFLICT · A changed record uses the same accepted key. Review the original acknowledgement.';
+    } else if (input.value === 'fail') {
+      outcome.textContent = 'REJECTED · ' + failure + '\\nRECOVERY · ' + recovery + '. Switch the input to Control passes and resubmit.';
+    } else {
+      accepted = true;
+      outcome.textContent = 'ACCEPTED · ' + control + '\\nEvidence: ' + target + ' acknowledged the record. Submit it again to test replay.';
+    }
+  });
+  const reset = element('button','Reset case');
+  reset.type = 'button';
+  reset.addEventListener('click', () => {
+    accepted = false;
+    input.value = 'pass';
+    outcome.textContent = 'Ready. Choose an input and submit.';
+  });
+  const brief = element('button','Start practice brief');
+  brief.type = 'button';
+  brief.addEventListener('click', () => {
+    if (get('brief').value !== template(selectedCase) && !window.confirm('Replace your edited brief with the selected case?')) return;
+    selectedCase = item;
+    get('brief').value = template(item);
+    get('brief').focus();
+  });
+  card.append(element('summary',String(index+1).padStart(2,'0') + ' · ' + name + ' — ' + area),steps,element('p','SAP example · ' + sap),testLabel,test,reset,brief,outcome);
+  get('case-list').append(card);
+  return card;
+});
+function filterCases() {
+  const term = get('search').value.trim().toLowerCase();
+  const domain = get('domain').value;
+  let count = 0;
+  cards.forEach((card,i) => {
+    card.hidden = !cases[i].join(' ').toLowerCase().includes(term) || Boolean(domain && cases[i][1] !== domain);
+    if (!card.hidden) count++;
+  });
+  get('case-count').textContent = count + ' of ' + cases.length + ' studios';
+}
+get('search').addEventListener('input', filterCases);
+get('domain').addEventListener('change', filterCases);
+filterCases();
+get('download').addEventListener('click', () => {
+  const link = element('a','');
+  const url = URL.createObjectURL(new Blob([get('brief').value], {type:'text/markdown'}));
+  link.href = url;
+  link.download = 'Transformation-' + selectedCase[0].toLowerCase().replace(/[^a-z0-9]+/g,'-') + '-practice.md';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+get('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(get('brief').value);
+    get('share-status').textContent = 'Brief copied. Paste it into your member platform or workshop thread with your demo link.';
+  } catch {
+    get('brief').select();
+    get('share-status').textContent = 'Brief selected. Copy it manually or use Download practice brief.';
+  }
+});
+</script></html>
