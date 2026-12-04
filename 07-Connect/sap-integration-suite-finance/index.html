@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAP S/4HANA Finance Integration | ConnectLab 07</title>
+<style>
+:root{font:16px/1.55 system-ui;color:#183124;background:#f3f7ee;--green:#245a37;--line:#ccdac3}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(120deg,#163d2a,#37682f);color:white;padding:2.5rem max(1rem,calc((100% - 1060px)/2))}header a{color:#edffc8}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.08;margin:.35em 0}header p{max-width:46rem}nav{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem}main{max-width:1100px;margin:auto;padding:1rem}section,.panel{border:1px solid var(--line);border-radius:12px;padding:clamp(.85rem,3vw,1.5rem);background:white;margin-bottom:1rem}h2,h3{line-height:1.2;margin-top:0}a{color:#215d31}label{display:block;font-weight:650;margin-top:.6rem}select,input,textarea,button{font:inherit}select,input:not([type=checkbox]),textarea{width:100%;padding:.45rem;border:1px solid #859c80;border-radius:6px;color:inherit;background:white}button{margin:.5rem .4rem .2rem 0;padding:.55rem .8rem;border:0;border-radius:6px;background:var(--green);color:white;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #94641a;outline-offset:3px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:1rem}.panel,details{background:#f8fbf5}details{border:1px solid var(--line);border-radius:8px;padding:.7rem;margin:.5rem 0}summary{font-weight:700;cursor:pointer}.flow{padding:0;list-style:none}.flow li{position:relative;border-left:4px solid #36713e;padding:.5rem .7rem;background:#eaf3e5;border-radius:6px}.flow li+li{margin-top:1.3rem}.flow li+li::before{content:"↓";position:absolute;top:-1.4rem;left:50%;color:#245a37;font-weight:bold}.status{padding:.65rem;background:#eaf3e5;border-radius:6px;min-height:3rem;white-space:pre-wrap;overflow-wrap:anywhere}dl{margin:.5rem 0}dt{font-weight:bold}dd{margin:0 0 .5rem}.muted{color:#425946}footer{text-align:center;padding:1rem}progress{width:100%;accent-color:#245a37}
+</style>
+<header><a href="../">ConnectLab 07</a> · <a href="../sap-integration-suite-successfactors/">HR integration lab</a>
+<h1>SAP S/4HANA Finance Integration</h1><p>Follow an external journal from source approval to ledger posting and period close. Then apply the same architecture method to 22 finance scenarios.</p>
+<nav aria-label="Finance lab sections"><a href="#visual-library">Visual Library</a><a href="#curriculum">20 topics</a><a href="#simulations">Simulations</a><a href="#studios">22 Case Studios</a><a href="#tour">Build Tour</a><a href="#practice">Practice &amp; Present</a><a href="#references">SAP references</a></nav></header>
+<main>
+<section id="visual-library"><h2>Architecture Visual Library</h2><p>OmniVerse Energy uses these flows to trace a posting from the source through finance operations.</p><div class="grid">
+<article class="panel"><h3>External journal to ledger</h3><ol class="flow"><li>Source application approves journal and assigns a stable reference.</li><li>Integration validates account mappings and balanced totals.</li><li>SAP S/4HANA validates the posting and records the accounting document.</li><li>Finance reconciles source totals to document evidence.</li></ol><a href="#journal">Try journal validation</a></article>
+<article class="panel"><h3>Payroll to Finance</h3><ol class="flow"><li>SAP S/4HANA Finance owns cost centers and validity dates.</li><li>Employee Central consumes cost centers for effective-dated worker assignments.</li><li>Payroll approves results and prepares posting data.</li><li>SAP S/4HANA Finance posts and reconciles by run reference.</li></ol><a href="../sap-integration-suite-successfactors/#visual-library">Explore the HR side</a></article>
+<article class="panel"><h3>Supplier invoice to payment</h3><ol class="flow"><li>Supplier sends the invoice and purchase-order reference.</li><li>Accounts payable validates receipt, invoice and tolerance.</li><li>Approved AP items enter the payment process.</li><li>Treasury reconciles bank acknowledgement to the issued instruction.</li></ol><a href="#case-3">Explore the supplier invoice studio</a></article>
+<article class="panel"><h3>Rejection and controlled replay</h3><ol class="flow"><li>Integration submits an approved reference and captures status.</li><li>Known rejection goes to the owner. Unknown outcome requires a target status check.</li><li>Correct the issue and retry only after reconciliation confirms the original did not post.</li><li>Record the final document and suppress an identical replay.</li></ol><a href="#posting">Try posting and replay</a></article>
+<article class="panel"><h3>Ledger to financial close</h3><ol class="flow"><li>Source teams hand over approved transaction totals.</li><li>Finance reconciles exceptions by entity, currency and period.</li><li>Close owner reviews open items and evidence.</li><li>Controller approves the reporting handoff.</li></ol><a href="#reconcile">Try close reconciliation</a></article>
+</div></section>
+<section id="curriculum"><h2>20-topic learning navigator</h2><p id="progress-label" aria-live="polite"></p><progress id="progress" value="0" max="20" aria-label="Validated finance topics"></progress><div id="lessons"></div></section>
+<section id="simulations"><h2>Three browser simulations</h2><p>Use fictional amounts in INR. The examples model general controls and reset on reload.</p><div class="grid">
+<form class="panel" id="journal"><h3>1. Journal validation</h3><label for="debit">Debit amount</label><input id="debit" type="number" required min=".01" step=".01" value="45000"><label for="credit">Credit amount</label><input id="credit" type="number" required min=".01" step=".01" value="44000"><button>Validate journal</button><p id="journal-result" class="status" aria-live="polite">Start with an unbalanced journal, then correct the credit.</p></form>
+<form class="panel" id="posting"><h3>2. Posting and replay</h3><label for="ref">Source reference</label><input id="ref" value="OV-JE-001" required maxlength="40"><label for="period">Posting period</label><select id="period"><option>Closed</option><option>Open</option></select><button>Post validated journal</button><p id="posting-result" class="status" aria-live="polite">Validate the journal first. Try the closed period, then open and replay.</p></form>
+<form class="panel" id="reconcile"><h3>3. Close reconciliation</h3><label for="expected">Expected source total</label><input id="expected" type="number" min="0" step=".01" required value="45000"><button>Reconcile against ledger</button><p id="reconcile-result" class="status" aria-live="polite">Compare the source total with documents posted in this session.</p></form>
+</div></section>
+<section id="studios"><h2>22 Finance Case Studios</h2>
+<p>Choose any scenario. Apply the shared control architecture with a standard integration, API, event, or file as appropriate. The SAP example is one implementation option.</p>
+<div class="grid"><div><label for="search">Search cases</label><input id="search" type="search" placeholder="Try payroll, tax, or invoice"></div><div><label for="domain">Finance area</label><select id="domain"><option value="">All finance areas</option></select></div></div>
+<p id="case-count" aria-live="polite"></p><div id="case-list"></div></section>
+<section id="tour"><h2>Build Tour · External journal to close</h2>
+<ol><li>Identify the owning system, target edition, communication scenario, and supported journal API. Compare synchronous and asynchronous confirmation requirements.</li><li>Define the company, posting date, currency, account assignment, source reference, and debit/credit lines. Validate the mapping and authorization in an approved sandbox.</li><li>Send one balanced synthetic entry and capture target evidence. For the asynchronous SAP example, inspect the Application Interface Framework monitor and verify the resulting document separately.</li><li>Test a closed period and an unbalanced journal. Reconcile a timeout against target evidence before deciding whether to resubmit.</li><li>Match the source total and posted amount by company, period and currency. Document who owns exceptions and signs off.</li></ol></section>
+<section id="practice"><h2>Practice, share and present</h2>
+<p>Build your selected case in a sandbox or reproduce its controls in a mock integration. Use the practice brief to explain why you chose the design, what failed, and how you proved recovery. Keep all data synthetic.</p>
+<label for="brief">Practice build and thought process</label><textarea id="brief" rows="14"></textarea>
+<button id="download" type="button">Download practice brief</button><button id="copy" type="button">Copy for sharing</button>
+<p id="share-status" aria-live="polite">Post the completed brief and your sandbox demo link in the member platform or workshop thread. In the live session, explain your decision, demonstrate the failure and recovery, and show the reconciliation evidence.</p></section>
+<section id="references"><h2>SAP references</h2><ul><li><a href="https://help.sap.com/docs/SAP_S4HANA_CLOUD/b978f98fc5884ff2aeb10c8fdeb8a43b/22a267e571e948499fda007a65b27c64.html">Journal Entry – Post (Asynchronous), SAP S/4HANA Cloud Public Edition</a></li><li><a href="https://api.sap.com/api/JOURNALENTRYCREATEREQUESTCONFI/overview">Journal Entry – Post (Synchronous), SAP Business Accelerator Hub</a></li></ul><p>Validate the interface, authorization and supported scope for your release and edition.</p></section>
+</main><footer>SuccessLabs Academy · SuperLabs 07</footer>
+<script>
+const cases = [["External journal","Record to Report","Source application","General ledger","Journal header and debit/credit lines","company + source reference","Debit and credit totals match","Unbalanced journal","Correct the lines and resubmit the rejected journal","SAP S/4HANA Journal Entry API where supported"],["Payroll posting","HR to Finance","Payroll engine","General ledger","Approved payroll posting batch","company + payroll run","Posting period is open","Closed posting period","Obtain Finance approval for the appropriate period and retry","Employee Central Payroll → SAP S/4HANA Finance"],["Supplier invoice","Accounts Payable","Supplier portal","Accounts payable","Supplier invoice and purchase-order reference","supplier + invoice number + company","Invoice, receipt and order match within tolerance","Quantity exceeds goods receipt","Route to AP for resolution before posting","SAP Business Network → S/4HANA Supplier Invoice"],["Supplier credit memo","Accounts Payable","Supplier portal","Accounts payable","Credit memo and original invoice reference","supplier + credit memo number","Original invoice reference resolves","Original invoice missing","Resolve the reference with AP before applying the credit","SAP S/4HANA Supplier Invoice scenario"],["Payment proposal","Treasury","Accounts payable","Payment platform","Approved payment instruction","company + payment instruction ID","Dual approval recorded","Second approval missing","Hold payment until the authorized approver signs off","SAP S/4HANA payment processing"],["Bank acknowledgement","Treasury","Bank gateway","Treasury platform","Bank payment status","bank + instruction ID","Acknowledgement correlates to an issued instruction","Unknown instruction ID","Investigate the orphan status and retain the original instruction","SAP Multi-Bank Connectivity where applicable"],["Bank statement","Treasury","Bank","Cash application","Statement lines and balances","bank account + statement number","Opening balance plus movement equals closing balance","Statement control total differs","Request a corrected statement and reconcile before release","SAP S/4HANA Bank Statement Processing"],["Customer invoice","Accounts Receivable","Billing platform","Accounts receivable","Customer invoice with tax and due date","company + billing document","Customer and company mapping exist","Unmapped customer","Correct mapping and confirm the invoice has not already posted","SAP S/4HANA billing and accounting"],["Cash application","Accounts Receivable","Bank","Accounts receivable","Receipt and remittance allocation","bank account + transaction ID","Remittance references an eligible open item","Ambiguous invoice match","Send to the cash application exception queue","SAP Cash Application or S/4HANA bank statement matching"],["Customer refund","Accounts Receivable","Customer service","Payment platform","Approved customer refund","company + refund ID","Refund is within the approved credit balance","Refund exceeds the balance","Route to AR to correct the amount and obtain approval","SAP S/4HANA customer accounting and payment processing"],["Expense reimbursement","Accounts Payable","Expense platform","Accounts payable","Approved expense report","company + expense report ID","Approval and expense account mapping are present","Unmapped expense category","Correct the account mapping before retrying","SAP Concur → SAP S/4HANA"],["Cost center replication","Master Data","Finance master data","HR platform","Cost center and validity interval","company + cost center + valid from","Cost center is valid on the assignment date","Cost center starts after assignment","Compare effective dates and coordinate correction with HR","SAP S/4HANA Finance → SuccessFactors Employee Central"],["Profit center mapping","Master Data","Master data service","Finance ledger","Profit center and reporting hierarchy","controlling area + profit center + valid from","Reporting parent exists and is valid","Missing hierarchy parent","Load the approved parent relationship first","SAP S/4HANA profit center and hierarchy management"],["Exchange rate feed","Master Data","Rate provider","Finance ledger","Currency pair, rate type and effective date","rate type + currency pair + date","Rate type and direction are explicit","Rate direction inverted","Confirm quotation convention and check sample conversion","SAP S/4HANA exchange rate maintenance"],["Fixed asset acquisition","Assets","Purchasing","Asset accounting","Capital purchase and asset assignment","company + acquisition reference","Asset master is available and eligible","Asset master blocked","Resolve asset status before capitalization","SAP S/4HANA Asset Accounting"],["Depreciation reconciliation","Assets","Asset subledger","General ledger","Period depreciation totals","company + ledger + fiscal period","Subledger totals reconcile to ledger","Ledger variance remains","Trace depreciation run and investigate missing documents","SAP S/4HANA Asset Accounting and GL"],["Intercompany balancing","Close","Entity A ledger","Entity B ledger","Intercompany receivable and payable pair","entity pair + transaction ID","Amounts, currency and counterparties reconcile","Counterparty entry missing","Request matching entry or investigate cut-off difference","SAP S/4HANA intercompany reconciliation"],["Consolidation submission","Close","Local ledger","Consolidation platform","Trial balance and reporting dimensions","entity + ledger + reporting period","Required reporting dimensions are complete","Missing consolidation mapping","Resolve mapping and revalidate entity submission","SAP S/4HANA for group reporting"],["Tax determination","Tax","Order platform","Tax service","Transaction jurisdiction and classification","company + transaction + version","Required tax classification is present","Missing product classification","Route to tax owner and repeat determination after approval","SAP S/4HANA and approved tax engine"],["Electronic invoice clearance","Tax","Billing platform","Clearance service","Electronic invoice and authority response","jurisdiction + invoice reference","Authority response is accepted and correlated","Clearance rejection","Correct the rejected document following the jurisdictional process","SAP Document and Reporting Compliance where applicable"],["Revenue recognition","Record to Report","Contract billing","Revenue accounting","Contract obligation and fulfillment event","contract + obligation + event ID","Fulfillment evidence maps to an obligation","Obligation lookup fails","Reconcile contract mapping before releasing the event","SAP S/4HANA revenue accounting scenario"],["Close task evidence","Close","Finance operations","Close management","Task status and reconciliation evidence","company + period + task ID","Evidence and prerequisite review completed","Upstream reconciliation incomplete","Assign the exception to the upstream owner and hold sign-off","SAP Advanced Financial Closing where applicable"]];
+const get = id => document.getElementById(id);
+function element(tag, text) {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  return item;
+}
+const ledger = new Map();
+const amount = id => Math.round(Number(get(id).value) * 100);
+const format = cents => new Intl.NumberFormat('en-IN', {style:'currency', currency:'INR'}).format(cents / 100);
+let validated = null;
+for (const id of ['debit','credit']) get(id).addEventListener('input', () => {
+  validated = null;
+  get('journal-result').textContent = 'Amounts changed. Validate the updated journal.';
+});
+function onSubmit(id, run) {
+  get(id).addEventListener('submit', event => {
+    event.preventDefault();
+    get(id + '-result').textContent = run();
+  });
+}
+onSubmit('journal', () => {
+  const debit = amount('debit');
+  const credit = amount('credit');
+  if (![debit, credit].every(Number.isSafeInteger)) return 'Enter amounts within the supported precision.';
+  validated = debit === credit ? debit : null;
+  return validated === null ? 'REJECTED · Difference ' + format(Math.abs(debit-credit)) : 'VALIDATED · Balanced at ' + format(validated);
+});
+onSubmit('posting', () => {
+  const ref = get('ref').value.trim().toUpperCase();
+  if (!ref) return 'Enter a source reference.';
+  if (validated === null) return 'Validate a balanced journal first.';
+  const posted = ledger.get(ref);
+  if (posted) return posted.cents === validated ? 'REPLAY SUPPRESSED · Existing document ' + posted.id : 'CONFLICT · Reference already posted with a different amount.';
+  if (get('period').value === 'Closed') return 'REJECTED · Posting period is closed. No document created.';
+  const id = 'SIM-FI-' + String(ledger.size + 1).padStart(3,'0');
+  ledger.set(ref, {id, cents:validated});
+  return 'POSTED · ' + id + ' · ' + format(validated);
+});
+onSubmit('reconcile', () => {
+  const posted = [...ledger.values()].reduce((total, item) => total + item.cents, 0);
+  const expected = amount('expected');
+  return (posted === expected ? 'RECONCILED' : 'EXCEPTION · Difference ' + format(Math.abs(expected-posted))) + '\nExpected: ' + format(expected) + '\nPosted: ' + format(posted) + ' across ' + ledger.size + ' document(s)';
+});
+const lessons = [
+['Interface discovery',0],['Financial posting contracts',0],['Posting period and approval',1],['Account assignment mapping',12],['Accounts payable',2],['Supplier credit controls',3],['Payment approval',4],['Bank acknowledgements',5],['Statement reconciliation',6],['Accounts receivable',7],['Cash allocation',8],['Expense integration',10],['Finance and HR master data',11],['Foreign currency',13],['Asset accounting',14],['Intercompany reconciliation',16],['Consolidation handoff',17],['Tax and e-invoicing',19],['Revenue accounting',20],['Close readiness and sign-off',21]
+];
+const completed = new Set();
+try { for (const i of JSON.parse(localStorage.getItem('connectlab-finance-topics') || '[]')) if (Number.isInteger(i) && i >= 0 && i < lessons.length) completed.add(i); } catch {}
+function updateProgress() {
+  get('progress').value = completed.size;
+  get('progress-label').textContent = completed.size + ' of ' + lessons.length + ' topics validated in this browser';
+}
+for (const [index, [title, caseIndex]] of lessons.entries()) {
+  const [name,,,,,,control, failure, recovery] = cases[caseIndex];
+  const lesson = element('details','');
+  const link = element('a','Open case studio · ' + name);
+  link.href = '#case-' + (caseIndex + 1);
+  link.addEventListener('click', () => {
+    get('search').value = '';
+    get('domain').value = '';
+    filterCases();
+    cards[caseIndex].open = true;
+  });
+  const completion = element('label','');
+  const tick = element('input','');
+  tick.type = 'checkbox';
+  tick.checked = completed.has(index);
+  tick.addEventListener('change', () => {
+    if (tick.checked) completed.add(index); else completed.delete(index);
+    try { localStorage.setItem('connectlab-finance-topics', JSON.stringify([...completed])); } catch {}
+    updateProgress();
+  });
+  completion.append(tick,' Mark as validated');
+  lesson.append(element('summary',(index+1) + '. ' + title),element('p','Practice: verify that ' + control.charAt(0).toLowerCase() + control.slice(1) + '. Then test the exception: ' + failure + '. ' + recovery + '.'),link,completion);
+  get('lessons').append(lesson);
+}
+updateProgress();
+for (const area of new Set(cases.map(item => item[1]))) get('domain').append(new Option(area, area));
+function template(item) {
+  const [name,area,source,target,object,key,control,failure,recovery,sap] = item;
+  return ['# Practice build · ' + name,'Finance area: ' + area,
+  '## Architecture decision','Source: ' + source,'Target: ' + target,'Data: ' + object,'Business key: ' + key,
+  'Transport and reason for choosing it:','One alternative and its trade-offs:','SAP implementation example: ' + sap,
+  '## Build and evidence','Expected control: ' + control,'Reference payload or diagram:','Successful run and evidence:',
+  'Failure to demonstrate: ' + failure,'Expected recovery: ' + recovery,'Actual recovery and replay result:',
+  'Reconciliation and approval evidence:','## Thought process','What assumption changed after testing?','What risk is still open and who owns it?',
+  '## Live presentation','Demo link:','Three-minute walkthrough: decision, failure and recovery, evidence.'].join('\n');
+}
+let selectedCase = cases[0];
+get('brief').value = template(selectedCase);
+const cards = cases.map((item,index) => {
+  const [name,area,source,target,object,key,control,failure,recovery,sap] = item;
+  const card = element('details','');
+  card.id = 'case-' + (index + 1);
+  const steps = element('ol','');
+  steps.className = 'flow';
+  for (const step of [source + ' · Prepare ' + object + ' using ' + key + '.', 'Integration · Validate: ' + control + '.', target + ' · Capture an acknowledgement or apply controlled recovery: ' + recovery + '.']) steps.append(element('li',step));
+  const outcome = element('p','Choose the failure input first, then recover and replay.');
+  outcome.className = 'status';
+  outcome.setAttribute('aria-live','polite');
+  const testLabel = element('label','Test input');
+  const input = element('select','');
+  input.append(new Option('Control passes','pass'),new Option('Inject failure · ' + failure,'fail'));
+  testLabel.append(input);
+  const test = element('button','Submit case record');
+  test.type = 'button';
+  let accepted = false;
+  test.addEventListener('click', () => {
+    if (accepted) {
+      outcome.textContent = input.value === 'pass'
+        ? 'REPLAY SUPPRESSED · Existing acknowledgement for the same ' + key + '.'
+        : 'CONFLICT · A changed record uses the same accepted key. Review the original acknowledgement.';
+    } else if (input.value === 'fail') {
+      outcome.textContent = 'REJECTED · ' + failure + '\\nRECOVERY · ' + recovery + '. Switch the input to Control passes and resubmit.';
+    } else {
+      accepted = true;
+      outcome.textContent = 'ACCEPTED · ' + control + '\\nEvidence: ' + target + ' acknowledged the record. Submit it again to test replay.';
+    }
+  });
+  const reset = element('button','Reset case');
+  reset.type = 'button';
+  reset.addEventListener('click', () => {
+    accepted = false;
+    input.value = 'pass';
+    outcome.textContent = 'Ready. Choose an input and submit.';
+  });
+  const brief = element('button','Start practice brief');
+  brief.type = 'button';
+  brief.addEventListener('click', () => {
+    if (get('brief').value !== template(selectedCase) && !window.confirm('Replace your edited brief with the selected case?')) return;
+    selectedCase = item;
+    get('brief').value = template(item);
+    get('brief').focus();
+  });
+  card.append(element('summary',String(index+1).padStart(2,'0') + ' · ' + name + ' — ' + area),steps,element('p','SAP example · ' + sap),testLabel,test,reset,brief,outcome);
+  get('case-list').append(card);
+  return card;
+});
+function filterCases() {
+  const term = get('search').value.trim().toLowerCase();
+  const domain = get('domain').value;
+  let count = 0;
+  cards.forEach((card,i) => {
+    card.hidden = !cases[i].join(' ').toLowerCase().includes(term) || Boolean(domain && cases[i][1] !== domain);
+    if (!card.hidden) count++;
+  });
+  get('case-count').textContent = count + ' of ' + cases.length + ' studios';
+}
+get('search').addEventListener('input', filterCases);
+get('domain').addEventListener('change', filterCases);
+filterCases();
+get('download').addEventListener('click', () => {
+  const link = element('a','');
+  const url = URL.createObjectURL(new Blob([get('brief').value], {type:'text/markdown'}));
+  link.href = url;
+  link.download = 'Finance-' + selectedCase[0].toLowerCase().replace(/[^a-z0-9]+/g,'-') + '-practice.md';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+get('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(get('brief').value);
+    get('share-status').textContent = 'Brief copied. Paste it into your member platform or workshop thread with your demo link.';
+  } catch {
+    get('brief').select();
+    get('share-status').textContent = 'Brief selected. Copy it manually or use Download practice brief.';
+  }
+});
+</script></html>
