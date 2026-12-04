@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Supply Chain Management Integration | ConnectLab 07</title>
+<style>
+:root{font:16px/1.55 system-ui;color:#183124;background:#f3f7ee;--green:#245a37;--line:#ccdac3}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(120deg,#163d2a,#37682f);color:white;padding:2.5rem max(1rem,calc((100% - 1060px)/2))}header a{color:#edffc8}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.08;margin:.35em 0}header p{max-width:46rem}nav{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem}main{max-width:1100px;margin:auto;padding:1rem}section,.panel{border:1px solid var(--line);border-radius:12px;padding:clamp(.85rem,3vw,1.5rem);background:white;margin-bottom:1rem}h2,h3{line-height:1.2;margin-top:0}a{color:#215d31}label{display:block;font-weight:650;margin-top:.6rem}select,input,textarea,button{font:inherit}select,input:not([type=checkbox]),textarea{width:100%;padding:.45rem;border:1px solid #859c80;border-radius:6px;color:inherit;background:white}button{margin:.5rem .4rem .2rem 0;padding:.55rem .8rem;border:0;border-radius:6px;background:var(--green);color:white;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #94641a;outline-offset:3px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:1rem}.panel,details{background:#f8fbf5}details{border:1px solid var(--line);border-radius:8px;padding:.7rem;margin:.5rem 0}summary{font-weight:700;cursor:pointer}.flow{padding:0;list-style:none}.flow li{position:relative;border-left:4px solid #36713e;padding:.5rem .7rem;background:#eaf3e5;border-radius:6px}.flow li+li{margin-top:1.3rem}.flow li+li::before{content:"↓";position:absolute;top:-1.4rem;left:50%;color:#245a37;font-weight:bold}.status{padding:.65rem;background:#eaf3e5;border-radius:6px;min-height:3rem;white-space:pre-wrap;overflow-wrap:anywhere}dl{margin:.5rem 0}dt{font-weight:bold}dd{margin:0 0 .5rem}.muted{color:#425946}footer{text-align:center;padding:1rem}progress{width:100%;accent-color:#245a37}
+</style>
+<header><a href="../">ConnectLab 07</a> · <a href="../sap-integration-suite-procurement/">Procurement integration lab</a>
+<h1>Supply Chain Management Integration</h1><p>Follow a demand signal from planning through inventory allocation, warehouse execution and shipment at OmniVerse Energy. Apply the same integration principles across 22 scenarios.</p>
+<nav aria-label="Finance lab sections"><a href="#visual-library">Visual Library</a><a href="#curriculum">20 topics</a><a href="#simulations">Simulations</a><a href="#studios">22 Case Studios</a><a href="#tour">Build Tour</a><a href="#practice">Practice &amp; Present</a><a href="#references">SAP references</a></nav></header>
+<main>
+<section id="visual-library"><h2>Architecture Visual Library</h2><p>Trace where each planning or execution record originates, which system acts on it, and where reconciliation happens.</p><div class="grid"><article class="panel"><h3>Demand to replenishment</h3><ol class="flow"><li>Demand planning publishes a versioned forecast.</li><li>SAP IBP evaluates stock, demand and inbound supply.</li><li>ERP receives approved planning results for execution.</li></ol></article><article class="panel"><h3>Production order to confirmation</h3><ol class="flow"><li>SAP S/4HANA releases an effective production order.</li><li>SAP Digital Manufacturing records yield, scrap and consumption.</li><li>ERP reconciles confirmations against the original operations.</li></ol></article><article class="panel"><h3>Inbound receipt to available inventory</h3><ol class="flow"><li>Supplier sends a shipment notice.</li><li>SAP EWM receives and inspects stock, then confirms putaway.</li><li>ERP inventory updates after the relevant receipt and stock status are confirmed.</li></ol></article><article class="panel"><h3>Outbound delivery to goods issue</h3><ol class="flow"><li>ERP releases delivery lines to warehouse execution.</li><li>SAP EWM confirms actual picks and resolves shortages.</li><li>Goods issue updates inventory. Transport execution tracks the shipment separately.</li></ol></article><article class="panel"><h3>Freight plan to proof of delivery</h3><ol class="flow"><li>SAP TM plans freight from transport demand.</li><li>Carrier sends departure and arrival milestones.</li><li>Fulfillment reconciles proof of delivery and routes shortages or damage.</li></ol></article></div><p><a href="#simulations">Try the plan-to-ship simulations</a> · <a href="../sap-integration-suite-procurement/#visual-library">Explore supplier shipment and buying handoffs</a></p></section>
+<section id="curriculum"><h2>20-topic learning navigator</h2><p id="progress-label" aria-live="polite"></p><progress id="progress" value="0" max="20" aria-label="Validated supply chain topics"></progress><div id="lessons"></div></section>
+<section id="simulations"><h2>Three connected simulations</h2><p>Use the synthetic OmniVerse Energy demand for maintenance spare parts. Expected inbound stock informs planning, and allocation uses physical stock. Start a new run by recalculating the plan before allocation.</p><div class="grid">
+<form class="panel" id="plan"><h3>1. Plan replenishment</h3><label for="demand">Demand</label><input id="demand" type="number" required min="0" max="1000000" step="1" value="100"><label for="stock">Physical stock</label><input id="stock" type="number" required min="0" max="1000000" step="1" value="60"><label for="inbound">Expected inbound</label><input id="inbound" type="number" required min="0" max="1000000" step="1" value="20"><button>Calculate plan</button><p id="plan-result" class="status" aria-live="polite">Calculate the replenishment gap before allocating stock.</p></form>
+<form class="panel" id="allocate"><h3>2. Allocate warehouse stock</h3><label for="requested">Requested allocation</label><input id="requested" type="number" required min="0" max="1000000" step="1" value="100"><button>Allocate stock</button><p id="allocate-result" class="status" aria-live="polite">Try allocating 100 units with only 60 physically available.</p></form>
+<form class="panel" id="ship"><h3>3. Confirm shipment</h3><label for="shipment-ref">Shipment confirmation reference</label><input id="shipment-ref" value="OV-SHIP-001" required maxlength="40"><label for="shipped">Shipped quantity</label><input id="shipped" type="number" required min="0" max="1000000" step="1" value="60"><button>Confirm goods issue</button><p id="ship-result" class="status" aria-live="polite">Ship the allocated quantity, then replay the confirmation.</p></form>
+</div></section>
+<section id="studios"><h2>22 Supply Chain Case Studios</h2>
+<p>Choose any scenario. Apply the shared control architecture with a standard integration, API, event, or file as appropriate. The SAP example is one implementation option.</p>
+<div class="grid"><div><label for="search">Search cases</label><input id="search" type="search" placeholder="Try inventory, warehouse, or transport"></div><div><label for="domain">Supply chain area</label><select id="domain"><option value="">All supply chain areas</option></select></div></div>
+<p id="case-count" aria-live="polite"></p><div id="case-list"></div></section>
+<section id="tour"><h2>Build Tour · Plan to ship</h2><ol><li>Identify the planning, ERP, warehouse and transport owners. Confirm supported deployment paths and release prerequisites.</li><li>Map product, location, unit, demand version and delivery-item keys. Compare expected inbound with available-to-allocate stock.</li><li>Transfer a synthetic planning proposal and reconcile its reference in ERP before releasing an outbound delivery.</li><li>Simulate partial allocation and confirm goods issue for the picked quantity. Replay the confirmation and compare the original document reference.</li><li>Reconcile demand, allocation, shipped quantity and remaining open demand. Record the incident owner and recovery evidence.</li></ol></section>
+<section id="practice"><h2>Practice, share and present</h2>
+<p>Build your selected case in a sandbox or reproduce its controls in a mock integration. Use the practice brief to explain why you chose the design, what failed, and how you proved recovery. Keep all data synthetic.</p>
+<label for="brief">Practice build and thought process</label><textarea id="brief" rows="14"></textarea>
+<button id="download" type="button">Download practice brief</button><button id="copy" type="button">Copy for sharing</button>
+<p id="share-status" aria-live="polite">Post the completed brief and your sandbox demo link in the member platform or workshop thread. In the live session, explain your decision, demonstrate the failure and recovery, and show the reconciliation evidence.</p></section>
+<section id="references"><h2>SAP references</h2><ul><li><a href="https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/343592b029c94595896e51477ca08505/a4ed76f3d902423f89cb5899b56cb5a0.html">SAP IBP real-time integration with SAP S/4HANA or SAP ECC</a></li><li><a href="https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/c1fb60cb1e9c49d99ada277ae57e9e6c/9151b78fc26342b4b2324da4c15ca7a9.html">Transfer planning results to external systems</a></li><li><a href="https://help.sap.com/docs/sap-digital-manufacturing/integration-guide/technical-integration-with-sap-s-4hana-or-sap-erp">SAP Digital Manufacturing technical integration</a></li></ul><p>Validate supported scope for the product edition, release and deployment before implementation.</p></section>
+</main><footer>SuccessLabs Academy · SuperLabs 07</footer>
+<script>
+const cases = [["Product-location replication","Master Data","ERP product master","Planning system","Product, location and unit of measure","product + location + version","Planning units and location mapping exist","Unknown unit at destination","Correct conversion and replay","SAP S/4HANA to SAP IBP"],["Bill of material synchronization","Master Data","Engineering system","Production planning","BOM components and revision","plant + BOM + revision","Revision is effective at production date","Future revision used on current order","Select the effective revision and revalidate","SAP S/4HANA and SAP Digital Manufacturing"],["Demand forecast ingestion","Planning","Forecast system","Supply planning","Demand dates, quantities and forecast version","product + location + week + version","Forecast bucket and unit reconcile","Weekly and daily buckets are mixed","Normalize granularity and reload affected buckets","SAP IBP demand planning"],["Replenishment proposal","Planning","Supply planning","ERP planning","Approved supply proposal","planning run + proposal ID","Proposal reflects demand, stock and approved inbound supply","Proposal double-counts incoming stock","Reconcile inbound quantities before release","SAP IBP planning result transfer"],["Capacity exception","Planning","Supply planning","Production scheduling","Resource load and capacity limit","resource + time bucket + plan version","Required hours fit available capacity","Work center overload","Reschedule or approve alternate capacity","SAP IBP and SAP S/4HANA production planning"],["Availability and reservation","Inventory","Order management","Inventory system","Order demand and reservable quantity","order + item + request version","Reservation fits currently available stock","Concurrent demand consumes available stock","Recheck availability and communicate partial allocation","SAP S/4HANA availability check"],["Stock transfer order","Inventory","Sending plant","Receiving plant","Stock transfer and in-transit balance","transfer + item","Shipment and receipt reference the same transfer line","Receipt references wrong plant","Correct destination reference and reconcile transit stock","SAP S/4HANA stock transport order"],["Inventory adjustment","Inventory","Counting application","Inventory ledger","Count and authorized adjustment","site + count document + line","Variance has documented approval","Adjustment exceeds authorization","Assign review and post only the approved difference","SAP S/4HANA physical inventory"],["Batch traceability","Quality","Production execution","Quality and inventory","Batch genealogy and movement references","plant + material + batch + event","Component batches link to finished batch","Missing consumed lot","Quarantine the affected batch until genealogy is complete","SAP S/4HANA batch management"],["Inspection disposition","Quality","Quality system","Warehouse execution","Inspection result and usage decision","site + inspection lot + version","Release state matches approved disposition","Blocked batch offered for picking","Hold stock and reconcile disposition","SAP S/4HANA Quality Management and SAP EWM"],["Production order dispatch","Manufacturing","ERP production","Shop floor execution","Released production order and operations","plant + order + revision","Order and work center mappings are valid","Unknown work center","Correct mapping and dispatch approved revision","SAP S/4HANA to SAP Digital Manufacturing"],["Production confirmation","Manufacturing","Shop floor execution","ERP production","Yield, scrap and activity confirmation","order + operation + confirmation ID","Confirmed quantities reconcile to the operation","Duplicate confirmation","Check target confirmation before controlled replay","SAP Digital Manufacturing to SAP S/4HANA"],["Component consumption","Manufacturing","Shop floor execution","Inventory ledger","Consumed components and quantities","order + operation + consumption ID","Component is valid for the released order","Wrong component batch issued","Reverse or correct through approved inventory process","SAP Digital Manufacturing and SAP S/4HANA"],["Inbound shipment","Warehouse","Supplier network","Warehouse execution","Advance ship notice and packaging","supplier + shipment ID","Shipment references open delivery lines","Shipment exceeds expected quantity","Route variance to receiving before check-in","SAP Business Network to ERP and SAP EWM where supported"],["Putaway confirmation","Warehouse","Warehouse execution","Inventory ledger","Putaway status and stock location","warehouse + warehouse task","Task and accepted bin match","Destination bin invalid","Correct bin through the warehouse task process","SAP EWM putaway"],["Outbound delivery distribution","Warehouse","Order fulfillment","Warehouse execution","Delivery lines and picking instructions","delivery + line + version","Delivery version and quantities match","Stale delivery revision","Reconcile current revision before resetting the pick request","SAP S/4HANA and SAP EWM"],["Short pick and substitution","Warehouse","Warehouse execution","Order fulfillment","Actual picked quantity and reason","delivery + line + pick task","Actual quantity and approved substitution are reflected","Unapproved substitute scanned","Keep line short and obtain approval or backorder","SAP EWM picking"],["Freight order planning","Transport","Delivery planning","Transportation management","Freight demand, schedule and carrier","freight order + revision","Carrier capacity and dates fit demand","Carrier cannot cover departure window","Replan with qualified carrier or adjust schedule","SAP Transportation Management"],["Goods issue confirmation","Transport","Warehouse execution","Inventory ledger","Shipment issue event and item quantities","site + shipment confirmation ID","Goods issue fits picked quantity and posts once","Duplicate shipment confirmation","Correlate existing goods issue and suppress identical replay","SAP EWM outbound goods issue"],["Carrier milestones","Transport","Carrier platform","Transportation management","Departure and delivery status events","carrier + shipment + event ID","Milestones fit shipment chronology","Delivery event received before departure","Retain event and reconcile sequence with carrier","SAP Transportation Management and carrier integration"],["Proof of delivery","Transport","Carrier platform","Order fulfillment","Delivered quantities and proof reference","shipment + stop + proof ID","Confirmed quantity aligns with shipment and claims","Customer reports damaged quantity","Route discrepancy and capture signed evidence","SAP S/4HANA proof of delivery scenario"],["Returns and disposition","Reverse Logistics","Customer returns system","Warehouse and inventory","Return authorization and inspected disposition","return + line + inspection version","Return and disposition match the received item","Wrong serial or batch returned","Quarantine and assign return exception owner","SAP S/4HANA returns and SAP EWM"]];
+const get = id => document.getElementById(id);
+function element(tag, text) {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  return item;
+}
+const shipments = new Map();
+let plan = null;
+let allocation = null;
+const quantity = id => Number(get(id).value);
+function onSubmit(id, run) {
+  get(id).addEventListener('submit', event => {
+    event.preventDefault();
+    get(id + '-result').textContent = run();
+  });
+}
+onSubmit('plan', () => {
+  if (allocation !== null) return 'This run already has an allocation. Reload the page to start a new run.';
+  plan = {demand:quantity('demand'), stock:quantity('stock'), inbound:quantity('inbound')};
+  const gap = Math.max(0,plan.demand-plan.stock-plan.inbound);
+  return 'PLAN · Replenishment proposal: ' + gap + ' units. Physical stock: ' + plan.stock + '. Expected inbound: ' + plan.inbound + '.';
+});
+onSubmit('allocate', () => {
+  if (!plan) return 'Calculate the plan first.';
+  if (allocation !== null) return 'Allocation already exists for this run: ' + allocation + ' units.';
+  const request = quantity('requested');
+  if (request <= 0 || request > plan.demand) return 'REJECTED · Request must be positive and within planned demand.';
+  const reserved = Math.min(request,plan.stock);
+  if (!reserved) return 'SHORTAGE · No physical stock to allocate.';
+  allocation = reserved;
+  return (reserved < request ? 'PARTIAL' : 'ALLOCATED') + ' · ' + reserved + ' units reserved. Unallocated demand: ' + (plan.demand-reserved) + '.';
+});
+onSubmit('ship', () => {
+  const ref = get('shipment-ref').value.trim().toUpperCase();
+  const count = quantity('shipped');
+  if (!ref || count <= 0) return 'Enter a confirmation reference and positive quantity.';
+  const existing = shipments.get(ref);
+  if (existing) return existing.count === count ? 'REPLAY SUPPRESSED · Existing goods issue ' + existing.document : 'CONFLICT · Confirmation reference already used for another quantity.';
+  const issued = [...shipments.values()].reduce((sum,shipment) => sum + shipment.count,0);
+  if (allocation === null || count > allocation-issued) return 'REJECTED · Quantity exceeds the unshipped allocation, or no allocation exists.';
+  const document = 'SIM-GI-' + String(shipments.size+1).padStart(3,'0');
+  shipments.set(ref,{count,document});
+  return 'ISSUED · ' + document + ' · ' + count + ' units. Open demand: ' + (plan.demand-issued-count) + ' units.';
+});
+const lessons = [["Product-location replication",0],["Bill of material synchronization",1],["Demand forecast ingestion",2],["Replenishment proposal",3],["Capacity exception",4],["Availability and reservation",5],["Stock transfer order",6],["Inventory adjustment",7],["Batch traceability",8],["Inspection disposition",9],["Production order dispatch",10],["Production confirmation",11],["Component consumption",12],["Inbound shipment",13],["Putaway confirmation",14],["Outbound delivery distribution",15],["Short pick and substitution",16],["Freight order planning",17],["Goods issue confirmation",18],["Carrier milestones",19]];
+const completed = new Set();
+try { for (const i of JSON.parse(localStorage.getItem('connectlab-supply-chain-topics') || '[]')) if (Number.isInteger(i) && i >= 0 && i < lessons.length) completed.add(i); } catch {}
+function updateProgress() {
+  get('progress').value = completed.size;
+  get('progress-label').textContent = completed.size + ' of ' + lessons.length + ' topics validated in this browser';
+}
+for (const [index, [title, caseIndex]] of lessons.entries()) {
+  const [name,,,,,,control, failure, recovery] = cases[caseIndex];
+  const lesson = element('details','');
+  const link = element('a','Open case studio · ' + name);
+  link.href = '#case-' + (caseIndex + 1);
+  link.addEventListener('click', () => {
+    get('search').value = '';
+    get('domain').value = '';
+    filterCases();
+    cards[caseIndex].open = true;
+  });
+  const completion = element('label','');
+  const tick = element('input','');
+  tick.type = 'checkbox';
+  tick.checked = completed.has(index);
+  tick.addEventListener('change', () => {
+    if (tick.checked) completed.add(index); else completed.delete(index);
+    try { localStorage.setItem('connectlab-supply-chain-topics', JSON.stringify([...completed])); } catch {}
+    updateProgress();
+  });
+  completion.append(tick,' Mark as validated');
+  lesson.append(element('summary',(index+1) + '. ' + title),element('p','Practice: verify that ' + control.charAt(0).toLowerCase() + control.slice(1) + '. Then test the exception: ' + failure + '. ' + recovery + '.'),link,completion);
+  get('lessons').append(lesson);
+}
+updateProgress();
+for (const area of new Set(cases.map(item => item[1]))) get('domain').append(new Option(area, area));
+function template(item) {
+  const [name,area,source,target,object,key,control,failure,recovery,sap] = item;
+  return ['# Practice build · ' + name,'Supply chain area: ' + area,
+  '## Architecture decision','Source: ' + source,'Target: ' + target,'Data: ' + object,'Business key: ' + key,
+  'Transport and reason for choosing it:','One alternative and its trade-offs:','SAP implementation example: ' + sap,
+  '## Build and evidence','Expected control: ' + control,'Reference payload or diagram:','Successful run and evidence:',
+  'Failure to demonstrate: ' + failure,'Expected recovery: ' + recovery,'Actual recovery and replay result:',
+  'Reconciliation and approval evidence:','## Thought process','What assumption changed after testing?','What risk is still open and who owns it?',
+  '## Live presentation','Demo link:','Three-minute walkthrough: decision, failure and recovery, evidence.'].join('\n');
+}
+let selectedCase = cases[0];
+get('brief').value = template(selectedCase);
+const cards = cases.map((item,index) => {
+  const [name,area,source,target,object,key,control,failure,recovery,sap] = item;
+  const card = element('details','');
+  card.id = 'case-' + (index + 1);
+  const steps = element('ol','');
+  steps.className = 'flow';
+  for (const step of [source + ' · Prepare ' + object + ' using ' + key + '.', 'Integration · Validate: ' + control + '.', target + ' · Capture an acknowledgement or apply controlled recovery: ' + recovery + '.']) steps.append(element('li',step));
+  const outcome = element('p','Choose the failure input first, then recover and replay.');
+  outcome.className = 'status';
+  outcome.setAttribute('aria-live','polite');
+  const testLabel = element('label','Test input');
+  const input = element('select','');
+  input.append(new Option('Control passes','pass'),new Option('Inject failure · ' + failure,'fail'));
+  testLabel.append(input);
+  const test = element('button','Submit case record');
+  test.type = 'button';
+  let accepted = false;
+  test.addEventListener('click', () => {
+    if (accepted) {
+      outcome.textContent = input.value === 'pass'
+        ? 'REPLAY SUPPRESSED · Existing acknowledgement for the same ' + key + '.'
+        : 'CONFLICT · A changed record uses the same accepted key. Review the original acknowledgement.';
+    } else if (input.value === 'fail') {
+      outcome.textContent = 'REJECTED · ' + failure + '\\nRECOVERY · ' + recovery + '. Switch the input to Control passes and resubmit.';
+    } else {
+      accepted = true;
+      outcome.textContent = 'ACCEPTED · ' + control + '\\nEvidence: ' + target + ' acknowledged the record. Submit it again to test replay.';
+    }
+  });
+  const reset = element('button','Reset case');
+  reset.type = 'button';
+  reset.addEventListener('click', () => {
+    accepted = false;
+    input.value = 'pass';
+    outcome.textContent = 'Ready. Choose an input and submit.';
+  });
+  const brief = element('button','Start practice brief');
+  brief.type = 'button';
+  brief.addEventListener('click', () => {
+    if (get('brief').value !== template(selectedCase) && !window.confirm('Replace your edited brief with the selected case?')) return;
+    selectedCase = item;
+    get('brief').value = template(item);
+    get('brief').focus();
+  });
+  card.append(element('summary',String(index+1).padStart(2,'0') + ' · ' + name + ' — ' + area),steps,element('p','SAP example · ' + sap),testLabel,test,reset,brief,outcome);
+  get('case-list').append(card);
+  return card;
+});
+function filterCases() {
+  const term = get('search').value.trim().toLowerCase();
+  const domain = get('domain').value;
+  let count = 0;
+  cards.forEach((card,i) => {
+    card.hidden = !cases[i].join(' ').toLowerCase().includes(term) || Boolean(domain && cases[i][1] !== domain);
+    if (!card.hidden) count++;
+  });
+  get('case-count').textContent = count + ' of ' + cases.length + ' studios';
+}
+get('search').addEventListener('input', filterCases);
+get('domain').addEventListener('change', filterCases);
+filterCases();
+get('download').addEventListener('click', () => {
+  const link = element('a','');
+  const url = URL.createObjectURL(new Blob([get('brief').value], {type:'text/markdown'}));
+  link.href = url;
+  link.download = 'Supply-Chain-' + selectedCase[0].toLowerCase().replace(/[^a-z0-9]+/g,'-') + '-practice.md';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+get('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(get('brief').value);
+    get('share-status').textContent = 'Brief copied. Paste it into your member platform or workshop thread with your demo link.';
+  } catch {
+    get('brief').select();
+    get('share-status').textContent = 'Brief selected. Copy it manually or use Download practice brief.';
+  }
+});
+</script></html>
