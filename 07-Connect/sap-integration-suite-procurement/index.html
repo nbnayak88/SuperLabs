@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Procurement &amp; Spend Integration | ConnectLab 07</title>
+<style>
+:root{font:16px/1.55 system-ui;color:#183124;background:#f3f7ee;--green:#245a37;--line:#ccdac3}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(120deg,#163d2a,#37682f);color:white;padding:2.5rem max(1rem,calc((100% - 1060px)/2))}header a{color:#edffc8}h1{font-size:clamp(2rem,6vw,4rem);line-height:1.08;margin:.35em 0}header p{max-width:46rem}nav{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem}main{max-width:1100px;margin:auto;padding:1rem}section,.panel{border:1px solid var(--line);border-radius:12px;padding:clamp(.85rem,3vw,1.5rem);background:white;margin-bottom:1rem}h2,h3{line-height:1.2;margin-top:0}a{color:#215d31}label{display:block;font-weight:650;margin-top:.6rem}select,input,textarea,button{font:inherit}select,input:not([type=checkbox]),textarea{width:100%;padding:.45rem;border:1px solid #859c80;border-radius:6px;color:inherit;background:white}button{margin:.5rem .4rem .2rem 0;padding:.55rem .8rem;border:0;border-radius:6px;background:var(--green);color:white;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #94641a;outline-offset:3px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:1rem}.panel,details{background:#f8fbf5}details{border:1px solid var(--line);border-radius:8px;padding:.7rem;margin:.5rem 0}summary{font-weight:700;cursor:pointer}.flow{padding:0;list-style:none}.flow li{position:relative;border-left:4px solid #36713e;padding:.5rem .7rem;background:#eaf3e5;border-radius:6px}.flow li+li{margin-top:1.3rem}.flow li+li::before{content:"↓";position:absolute;top:-1.4rem;left:50%;color:#245a37;font-weight:bold}.status{padding:.65rem;background:#eaf3e5;border-radius:6px;min-height:3rem;white-space:pre-wrap;overflow-wrap:anywhere}dl{margin:.5rem 0}dt{font-weight:bold}dd{margin:0 0 .5rem}.muted{color:#425946}footer{text-align:center;padding:1rem}progress{width:100%;accent-color:#245a37}
+</style>
+<header><a href="../">ConnectLab 07</a> · <a href="../sap-integration-suite-finance/">Finance integration lab</a>
+<h1>Procurement &amp; Spend Integration</h1><p>Follow an OmniVerse Energy purchase from supplier qualification through order collaboration, receiving, invoicing and settlement. Practice the same controls across 22 scenarios.</p>
+<nav aria-label="Finance lab sections"><a href="#visual-library">Visual Library</a><a href="#curriculum">20 topics</a><a href="#simulations">Simulations</a><a href="#studios">22 Case Studios</a><a href="#tour">Build Tour</a><a href="#practice">Practice &amp; Present</a><a href="#references">SAP references</a></nav></header>
+<main>
+<section id="visual-library"><h2>Architecture Visual Library</h2><p>Follow the system handoffs for OmniVerse Energy’s facility purchasing program.</p><div class="grid"><article class="panel"><h3>Source to contract</h3><ol class="flow"><li>Supplier submits registration and qualification evidence.</li><li>Sourcing team approves the award and its version.</li><li>Contract team publishes authorized terms to purchasing.</li></ol></article><article class="panel"><h3>Order collaboration</h3><ol class="flow"><li>Buyer releases the purchase order in SAP S/4HANA.</li><li>The managed gateway routes supported messages to SAP Business Network.</li><li>Supplier returns confirmation and a ship notice against the current order.</li></ol></article><article class="panel"><h3>Ship notice to receipt</h3><ol class="flow"><li>Supplier submits shipment references and quantities.</li><li>Warehouse verifies delivered quantity and posts a goods receipt.</li><li>Procurement reconciles open quantity and routes discrepancies.</li></ol></article><article class="panel"><h3>Invoice to settlement</h3><ol class="flow"><li>Supplier submits invoice and purchase order references.</li><li>AP checks purchase order, goods receipt and invoice.</li><li>Finance resolves exceptions and reconciles payment status.</li></ol></article><article class="panel"><h3>External services and expense</h3><ol class="flow"><li>SAP Fieldglass captures an approved statement of work or SAP Concur captures an approved expense report.</li><li>The supported integration transfers approved data to ERP.</li><li>The service owner or AP reconciles the ERP reference and approved amount.</li></ol></article></div><p><a href="#simulations">Try the purchase-to-pay simulation</a> · <a href="../sap-integration-suite-finance/#case-3">Explore the Finance-side invoice studio</a></p></section>
+<section id="curriculum"><h2>20-topic learning navigator</h2><p id="progress-label" aria-live="polite"></p><progress id="progress" value="0" max="20" aria-label="Validated procurement topics"></progress><div id="lessons"></div></section>
+<section id="simulations"><h2>Three connected simulations</h2><p>Fictional purchase order OV-PO-100 has 100 units at ₹500 each. The exercise uses zero tolerance, quantity-based matching and one purchase order line.</p><div class="grid">
+<form class="panel" id="order"><h3>1. Confirm the order</h3><label for="confirmed">Confirmed quantity</label><input id="confirmed" type="number" required min="0" max="1000000" step="1" value="80"><button>Record confirmation</button><p id="order-result" class="status" aria-live="polite">Start with a partial confirmation.</p></form>
+<form class="panel" id="receipt"><h3>2. Post the receipt</h3><label for="receipt-ref">Receipt reference</label><input id="receipt-ref" value="OV-GR-001" required maxlength="40"><label for="received">Quantity received</label><input id="received" type="number" required min="0" max="1000000" step="1" value="60"><button>Post receipt</button><p id="receipt-result" class="status" aria-live="polite">Confirm the order before posting a receipt.</p></form>
+<form class="panel" id="invoice"><h3>3. Match the invoice</h3><label for="invoice-ref">Invoice reference</label><input id="invoice-ref" value="OV-INV-001" required maxlength="40"><label for="billed">Invoice quantity</label><input id="billed" type="number" required min="0" max="1000000" step="1" value="80"><label for="price">Invoice unit price (INR)</label><input id="price" type="number" required min="0" max="1000000" step=".01" value="500"><button>Check three-way match</button><p id="invoice-result" class="status" aria-live="polite">Try invoicing 80 units against a 60-unit receipt, then correct the quantity and replay.</p></form>
+</div></section>
+<section id="studios"><h2>22 Procurement Case Studios</h2>
+<p>Choose any scenario. Apply the shared control architecture with a standard integration, API, event, or file as appropriate. The SAP example is one implementation option.</p>
+<div class="grid"><div><label for="search">Search cases</label><input id="search" type="search" placeholder="Try payroll, tax, or invoice"></div><div><label for="domain">Procurement area</label><select id="domain"><option value="">All procurement areas</option></select></div></div>
+<p id="case-count" aria-live="polite"></p><div id="case-list"></div></section>
+<section id="tour"><h2>Build Tour · Purchase order to matched invoice</h2><ol><li>Identify the buyer ERP edition, supplier channel, supported managed gateway scenario and trading-partner identifiers.</li><li>Map order number and version, supplier and company, item, unit of measure, quantity and delivery location. Agree on correlation and replay handling.</li><li>Dispatch a synthetic purchase order. Capture technical delivery and supplier confirmation separately.</li><li>Record a partial receipt. Test an invoice above received quantity, route the discrepancy to AP, then test a corrected submission and replay.</li><li>Reconcile order, confirmation, receipt and invoice references and quantities. Hand the approved invoice to Finance for settlement.</li></ol></section>
+<section id="practice"><h2>Practice, share and present</h2>
+<p>Build your selected case in a sandbox or reproduce its controls in a mock integration. Use the practice brief to explain why you chose the design, what failed, and how you proved recovery. Keep all data synthetic.</p>
+<label for="brief">Practice build and thought process</label><textarea id="brief" rows="14"></textarea>
+<button id="download" type="button">Download practice brief</button><button id="copy" type="button">Copy for sharing</button>
+<p id="share-status" aria-live="polite">Post the completed brief and your sandbox demo link in the member platform or workshop thread. In the live session, explain your decision, demonstrate the failure and recovery, and show the reconciliation evidence.</p></section>
+<section id="references"><h2>SAP references</h2><ul><li><a href="https://help.sap.com/docs/sisgw/sap-ariba-cloud-integration-gateway-overview-guide/order-confirmation">SAP Business Network order confirmation</a></li><li><a href="https://help.sap.com/docs/SAP_FIELDGLASS_INTEGRATION/e05da38e3f5342cf88a0ea142533e08c/fa1ef55cb6e14453a0213e8359acddf8.html">SAP Fieldglass initiated 4R2 workflow</a></li><li><a href="https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/7b24a64d9d0941bda1afa753263d9e39/d23ebfaee1f6406e894c77d6577e793a.html">SAP Business Network order-to-invoice scope</a></li></ul><p>Validate the interface scope, entitlement and supported versions for your deployment.</p></section>
+</main><footer>SuccessLabs Academy · SuperLabs 07</footer>
+<script>
+const cases = [["Supplier registration","Supplier Management","Supplier portal","Supplier master","Registration dossier","registration ID","Required tax and contact fields are complete","Missing legal registration identifier","Return to supplier for correction","SAP Ariba Supplier Lifecycle and Performance"],["Supplier qualification","Supplier Management","Qualification workflow","Supplier master","Category and region qualification","supplier + category + region + version","Qualification covers requested scope","Supplier unqualified for region","Route to category owner before activation","SAP Ariba Supplier Lifecycle and Performance"],["Business partner replication","Master Data","ERP business partner master","Procurement platform","Supplier and purchasing organization","supplier + purchasing organization","Purchasing organization mapping exists","Unknown purchasing organization","Correct organizational mapping and replay","SAP S/4HANA business partner integration"],["Catalog publication","Buying","Supplier catalog","Buying platform","Catalog items, units and validity","catalog + item + version","Unit and price validity are recognized","Unsupported unit of measure","Map the unit and republish approved version","SAP Ariba Buying catalog"],["PunchOut cart return","Buying","Supplier storefront","Buying platform","Cart lines and session reference","session + supplier cart ID","Cart belongs to the active session","Expired cart session","Restart shopping and regenerate cart","SAP Ariba Buying PunchOut"],["Sourcing event award","Sourcing","Sourcing platform","Contract workspace","Approved award lines","event + award version + line","Award approval is complete","Award changed after approval","Obtain approval for the new award version","SAP Ariba Sourcing"],["Contract release","Contracts","Contract workspace","Purchasing ERP","Signed contract lines and validity","contract + revision + item","Release date falls within contract validity","Expired agreement","Route to contract owner for remediation","SAP Ariba Contracts and SAP S/4HANA"],["Requisition approval","Buying","Guided buying","Purchasing ERP","Approved requisition and account assignment","requisition + line + revision","Approval and account assignment are valid","Cost center inactive at request date","Resolve assignment and repeat approval if needed","SAP Ariba Buying and SAP S/4HANA"],["Purchase order dispatch","Order Collaboration","Purchasing ERP","Supplier network","Released purchase order","buyer + order + version","Order is approved and supplier is routable","Supplier routing ID missing","Correct partner mapping and resend","SAP S/4HANA → SAP Business Network via managed gateway"],["Order change and cancellation","Order Collaboration","Purchasing ERP","Supplier network","Order revision or cancellation","buyer + order + version","Revision is newer than accepted revision","Out-of-order revision","Reconcile status and send the current approved revision","SAP Business Network order collaboration"],["Order confirmation","Order Collaboration","Supplier network","Purchasing ERP","Confirmed quantity and delivery date","supplier + confirmation ID + line","Confirmed lines map to current order","Confirmation references stale order revision","Ask supplier to confirm against current order","SAP Business Network order confirmation"],["Advance ship notice","Receiving","Supplier network","Warehouse receiving","Shipment and packaging details","supplier + shipment ID","Shipment lines reference open order quantities","Shipment quantity exceeds open order","Route discrepancy to buyer before receipt planning","SAP Business Network ship notice"],["Goods receipt","Receiving","Warehouse receiving","Purchasing ERP","Posted receipt and quantity","site + receipt + line","Receipt fits the remaining order quantity","Receipt exceeds open quantity","Verify physical count and obtain authorized correction","SAP S/4HANA goods receipt"],["Return to supplier","Receiving","Warehouse receiving","Supplier collaboration","Returns authorization and quantity","site + return + line","Return refers to eligible received quantity","Return exceeds original receipt","Correct return quantity and reference","SAP S/4HANA returns process"],["Service entry acceptance","Services","Service delivery owner","Purchasing ERP","Service entry sheet and acceptance","order + service entry + version","Acceptance and service limit are valid","Missing service acceptance","Route to service owner before invoicing","SAP S/4HANA service entry"],["Statement of work","Services","External workforce platform","Purchasing ERP","Approved statement of work and purchase request","SOW + approved revision","ERP request references the current approved scope","Unapproved scope revision","Obtain approval and reconcile ERP reference","SAP Fieldglass 4R2 scenario where applicable"],["Contingent worker time","Services","External workforce platform","Billing workflow","Approved time and rate card reference","worker assignment + period + version","Time approval and rate card are valid","Hours exceed approved threshold","Review with assignment owner before release","SAP Fieldglass time and expense"],["Supplier invoice three-way match","Invoice & Settlement","Supplier network","Accounts payable","Order, receipt and invoice references","supplier + invoice number + company","Invoice quantity and price match within tolerance","Invoice exceeds received quantity","Obtain receipt evidence or corrected invoice","SAP Business Network and SAP S/4HANA invoice integration"],["Supplier credit memo","Invoice & Settlement","Supplier network","Accounts payable","Credit and invoice reference","supplier + credit number + company","Credit applies to eligible invoice lines","Original invoice cannot be resolved","Have AP reconcile the reference before applying credit","SAP Business Network invoice collaboration"],["Payment status","Invoice & Settlement","Accounts payable","Supplier portal","Remittance and payment status","company + payment ID","Status maps to an issued payment","Payment acknowledgement lacks correlation","Find the issued payment before updating supplier status","SAP Business Network payment visibility where supported"],["Travel and expense handoff","Spend Analytics","Expense platform","Accounts payable","Approved report and account assignments","entity + expense report ID","Approved expense lines map to the ledger","Unmapped expense type","Correct mapping and reconcile report totals","SAP Concur integration scenario"],["Spend classification","Spend Analytics","Transaction sources","Spend analytics platform","Spend lines and category hierarchy","source + transaction + line","Category mapping and control totals reconcile","Unclassified category or missing line","Resolve taxonomy mapping and rerun affected data","SAP spend analytics scenario"]];
+const get = id => document.getElementById(id);
+function element(tag, text) {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  return item;
+}
+const receipts = new Map();
+const invoices = new Map();
+let confirmed = null;
+const quantity = id => Number(get(id).value);
+const total = records => [...records.values()].reduce((sum, record) => sum + record.quantity, 0);
+const reference = id => get(id).value.trim().toUpperCase();
+function onSubmit(id, run) {
+  get(id).addEventListener('submit', event => {
+    event.preventDefault();
+    get(id + '-result').textContent = run();
+  });
+}
+onSubmit('order', () => {
+  const count = quantity('confirmed');
+  if (count > 100 || count < total(receipts)) return 'REJECTED · Confirmation must cover posted receipts and stay within 100 ordered units.';
+  confirmed = count;
+  return 'CONFIRMED · ' + count + ' units. Unconfirmed: ' + (100-count) + '.';
+});
+onSubmit('receipt', () => {
+  const ref = reference('receipt-ref');
+  const count = quantity('received');
+  if (!ref || count <= 0) return 'Enter a receipt reference and positive quantity.';
+  if (receipts.has(ref)) return receipts.get(ref).quantity === count ? 'REPLAY SUPPRESSED · Receipt ' + ref + ' already posted.' : 'CONFLICT · Receipt reference already has a different quantity.';
+  if (confirmed === null || total(receipts) + count > confirmed) return 'REJECTED · Receipt exceeds the remaining confirmed quantity, or confirmation is missing.';
+  receipts.set(ref, {quantity:count});
+  return 'RECEIVED · ' + count + ' units on ' + ref + '. Total received: ' + total(receipts) + '.';
+});
+onSubmit('invoice', () => {
+  const ref = reference('invoice-ref');
+  const count = quantity('billed');
+  const unitPrice = Math.round(quantity('price') * 100);
+  if (!ref || count <= 0) return 'Enter an invoice reference and positive quantity.';
+  if (invoices.has(ref)) {
+    const invoice = invoices.get(ref);
+    return invoice.quantity === count && invoice.unitPrice === unitPrice ? 'REPLAY SUPPRESSED · Invoice ' + ref + ' already matched.' : 'CONFLICT · Invoice reference already has different details.';
+  }
+  if (unitPrice !== 50000) return 'ON HOLD · Unit price differs from the purchase order.';
+  const available = total(receipts) - total(invoices);
+  if (count > available) return 'ON HOLD · ' + count + ' invoiced units exceed ' + available + ' unmatched received units.';
+  invoices.set(ref, {quantity:count, unitPrice});
+  return 'MATCHED · Invoice ' + ref + ' approved for simulated AP handoff. Amount: ₹' + (count * unitPrice / 100).toLocaleString('en-IN') + '.';
+});
+const lessons = [["Supplier registration",0],["Supplier qualification",1],["Business partner replication",2],["Catalog publication",3],["Sourcing event award",5],["Contract release",6],["Requisition approval",7],["Purchase order dispatch",8],["Order change and cancellation",9],["Order confirmation",10],["Advance ship notice",11],["Goods receipt",12],["Return to supplier",13],["Service entry acceptance",14],["Statement of work",15],["Contingent worker time",16],["Supplier invoice three-way match",17],["Payment status",19],["Travel and expense handoff",20],["Spend classification",21]];
+const completed = new Set();
+try { for (const i of JSON.parse(localStorage.getItem('connectlab-procurement-topics') || '[]')) if (Number.isInteger(i) && i >= 0 && i < lessons.length) completed.add(i); } catch {}
+function updateProgress() {
+  get('progress').value = completed.size;
+  get('progress-label').textContent = completed.size + ' of ' + lessons.length + ' topics validated in this browser';
+}
+for (const [index, [title, caseIndex]] of lessons.entries()) {
+  const [name,,,,,,control, failure, recovery] = cases[caseIndex];
+  const lesson = element('details','');
+  const link = element('a','Open case studio · ' + name);
+  link.href = '#case-' + (caseIndex + 1);
+  link.addEventListener('click', () => {
+    get('search').value = '';
+    get('domain').value = '';
+    filterCases();
+    cards[caseIndex].open = true;
+  });
+  const completion = element('label','');
+  const tick = element('input','');
+  tick.type = 'checkbox';
+  tick.checked = completed.has(index);
+  tick.addEventListener('change', () => {
+    if (tick.checked) completed.add(index); else completed.delete(index);
+    try { localStorage.setItem('connectlab-procurement-topics', JSON.stringify([...completed])); } catch {}
+    updateProgress();
+  });
+  completion.append(tick,' Mark as validated');
+  lesson.append(element('summary',(index+1) + '. ' + title),element('p','Practice: verify that ' + control.charAt(0).toLowerCase() + control.slice(1) + '. Then test the exception: ' + failure + '. ' + recovery + '.'),link,completion);
+  get('lessons').append(lesson);
+}
+updateProgress();
+for (const area of new Set(cases.map(item => item[1]))) get('domain').append(new Option(area, area));
+function template(item) {
+  const [name,area,source,target,object,key,control,failure,recovery,sap] = item;
+  return ['# Practice build · ' + name,'Procurement area: ' + area,
+  '## Architecture decision','Source: ' + source,'Target: ' + target,'Data: ' + object,'Business key: ' + key,
+  'Transport and reason for choosing it:','One alternative and its trade-offs:','SAP implementation example: ' + sap,
+  '## Build and evidence','Expected control: ' + control,'Reference payload or diagram:','Successful run and evidence:',
+  'Failure to demonstrate: ' + failure,'Expected recovery: ' + recovery,'Actual recovery and replay result:',
+  'Reconciliation and approval evidence:','## Thought process','What assumption changed after testing?','What risk is still open and who owns it?',
+  '## Live presentation','Demo link:','Three-minute walkthrough: decision, failure and recovery, evidence.'].join('\n');
+}
+let selectedCase = cases[0];
+get('brief').value = template(selectedCase);
+const cards = cases.map((item,index) => {
+  const [name,area,source,target,object,key,control,failure,recovery,sap] = item;
+  const card = element('details','');
+  card.id = 'case-' + (index + 1);
+  const steps = element('ol','');
+  steps.className = 'flow';
+  for (const step of [source + ' · Prepare ' + object + ' using ' + key + '.', 'Integration · Validate: ' + control + '.', target + ' · Capture an acknowledgement or apply controlled recovery: ' + recovery + '.']) steps.append(element('li',step));
+  const outcome = element('p','Choose the failure input first, then recover and replay.');
+  outcome.className = 'status';
+  outcome.setAttribute('aria-live','polite');
+  const testLabel = element('label','Test input');
+  const input = element('select','');
+  input.append(new Option('Control passes','pass'),new Option('Inject failure · ' + failure,'fail'));
+  testLabel.append(input);
+  const test = element('button','Submit case record');
+  test.type = 'button';
+  let accepted = false;
+  test.addEventListener('click', () => {
+    if (accepted) {
+      outcome.textContent = input.value === 'pass'
+        ? 'REPLAY SUPPRESSED · Existing acknowledgement for the same ' + key + '.'
+        : 'CONFLICT · A changed record uses the same accepted key. Review the original acknowledgement.';
+    } else if (input.value === 'fail') {
+      outcome.textContent = 'REJECTED · ' + failure + '\\nRECOVERY · ' + recovery + '. Switch the input to Control passes and resubmit.';
+    } else {
+      accepted = true;
+      outcome.textContent = 'ACCEPTED · ' + control + '\\nEvidence: ' + target + ' acknowledged the record. Submit it again to test replay.';
+    }
+  });
+  const reset = element('button','Reset case');
+  reset.type = 'button';
+  reset.addEventListener('click', () => {
+    accepted = false;
+    input.value = 'pass';
+    outcome.textContent = 'Ready. Choose an input and submit.';
+  });
+  const brief = element('button','Start practice brief');
+  brief.type = 'button';
+  brief.addEventListener('click', () => {
+    if (get('brief').value !== template(selectedCase) && !window.confirm('Replace your edited brief with the selected case?')) return;
+    selectedCase = item;
+    get('brief').value = template(item);
+    get('brief').focus();
+  });
+  card.append(element('summary',String(index+1).padStart(2,'0') + ' · ' + name + ' — ' + area),steps,element('p','SAP example · ' + sap),testLabel,test,reset,brief,outcome);
+  get('case-list').append(card);
+  return card;
+});
+function filterCases() {
+  const term = get('search').value.trim().toLowerCase();
+  const domain = get('domain').value;
+  let count = 0;
+  cards.forEach((card,i) => {
+    card.hidden = !cases[i].join(' ').toLowerCase().includes(term) || Boolean(domain && cases[i][1] !== domain);
+    if (!card.hidden) count++;
+  });
+  get('case-count').textContent = count + ' of ' + cases.length + ' studios';
+}
+get('search').addEventListener('input', filterCases);
+get('domain').addEventListener('change', filterCases);
+filterCases();
+get('download').addEventListener('click', () => {
+  const link = element('a','');
+  const url = URL.createObjectURL(new Blob([get('brief').value], {type:'text/markdown'}));
+  link.href = url;
+  link.download = 'Procurement-' + selectedCase[0].toLowerCase().replace(/[^a-z0-9]+/g,'-') + '-practice.md';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+get('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(get('brief').value);
+    get('share-status').textContent = 'Brief copied. Paste it into your member platform or workshop thread with your demo link.';
+  } catch {
+    get('brief').select();
+    get('share-status').textContent = 'Brief selected. Copy it manually or use Download practice brief.';
+  }
+});
+</script></html>
