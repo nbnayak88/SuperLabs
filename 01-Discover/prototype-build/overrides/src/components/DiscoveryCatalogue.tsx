@@ -1,22 +1,22 @@
-import { useMemo, useState } from "react";
-import { ArrowUpRight, LayoutGrid, Search, Table2, X } from "lucide-react";
+import { useMemo, useRef, useState } from "react";
+import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
+import { LayoutGrid, PlayCircle, Search, Table2, X } from "lucide-react";
 import catalogueMd from "../../labs/catalogues/sap-product-tours.md?raw";
 import { DOMAINS, parseCatalogueMarkdown, type CatalogueImportItem } from "@/lib/productCatalogue";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { TourViewer } from "@/components/TourViewer";
 
 // Verified tour pages only; "Additional official references" are not counted as tours.
 const TOURS = parseCatalogueMarkdown(catalogueMd).items.filter((i) => i.is_tour);
 const ALL = "All domains";
 const short = (domain: string) => domain.replace(/^Agentic\s+/, "");
 
-function Launch({ tour }: { tour: CatalogueImportItem }) {
+function Launch({ tour, onOpen }: { tour: CatalogueImportItem; onOpen: (id: string) => void }) {
   return (
-    <Button asChild size="sm" className="h-8 whitespace-nowrap px-3 text-xs">
-      <a href={tour.url} target="_blank" rel="noopener noreferrer" aria-label={`Explore Product Tour: ${tour.product_name} (opens in a new tab)`}>
-        Explore Product Tour
-        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-      </a>
+    <Button size="sm" data-launch={tour.ref_id} onClick={() => onOpen(tour.ref_id)} aria-label={`Explore Product Tour: ${tour.product_name}`} className="h-8 whitespace-nowrap px-3 text-xs">
+      Explore Product Tour
+      <PlayCircle className="h-3.5 w-3.5" aria-hidden="true" />
     </Button>
   );
 }
@@ -25,6 +25,29 @@ export function DiscoveryCatalogue() {
   const [query, setQuery] = useState("");
   const [domain, setDomain] = useState(ALL);
   const [view, setView] = useState<"grid" | "table">("grid");
+
+  // The open tour is an internal route (?tour=ID): browser Back closes the viewer and stays in the portal.
+  const [params, setParams] = useSearchParams();
+  const location = useLocation();
+  const navigate = useNavigate();
+  const section = useRef<HTMLElement>(null);
+  const openTour = TOURS.find((t) => t.ref_id === params.get("tour"));
+  const open = (id: string) => {
+    setParams({ tour: id }, { state: { fromCatalogue: true }, preventScrollReset: true });
+    requestAnimationFrame(() => section.current?.scrollIntoView({ block: "start" }));
+  };
+  const close = (returnTo: "card" | "top") => {
+    const id = openTour?.ref_id;
+    if ((location.state as { fromCatalogue?: boolean } | null)?.fromCatalogue) navigate(-1);
+    else setParams({}, { replace: true });
+    setTimeout(() => {
+      if (returnTo === "top") section.current?.scrollIntoView({ block: "start" });
+      else {
+        const button = [...(section.current?.querySelectorAll<HTMLElement>(`[data-launch="${id}"]`) ?? [])].find((e) => e.offsetParent);
+        button?.focus();
+      }
+    }, 80);
+  };
 
   // Tab counts follow the search, so each tab shows what it will actually list.
   const matches = useMemo(() => {
@@ -38,7 +61,10 @@ export function DiscoveryCatalogue() {
   const count = (d: string) => (d === ALL ? matches.length : matches.filter((t) => t.primary_domain === d).length);
 
   return (
-    <section aria-labelledby="catalogue-heading" className="mt-8 rounded-2xl border border-border bg-card/80 p-4 shadow-sm backdrop-blur sm:p-5">
+    <section ref={section} aria-labelledby="catalogue-heading" className="mt-8 scroll-mt-24 rounded-2xl border border-border bg-card p-4 shadow-sm sm:p-5">
+      {openTour && <TourViewer key={openTour.ref_id} tour={openTour} onClose={() => close("card")} onBack={() => close("top")} />}
+      {/* Kept mounted while a tour is open, so filters, view and scroll position survive. */}
+      <div className={cn(openTour && "hidden")}>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h2 id="catalogue-heading" className="text-2xl font-bold text-foreground">Product Discovery Catalogue</h2>
@@ -109,7 +135,7 @@ export function DiscoveryCatalogue() {
               <p className="mt-1 flex-1 text-xs leading-relaxed text-muted-foreground">{t.learning_focus}</p>
               <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
                 <span className="text-[11px] text-muted-foreground">{t.experience_type}</span>
-                <Launch tour={t} />
+                <Launch tour={t} onOpen={open} />
               </div>
             </li>
           ))}
@@ -130,12 +156,12 @@ export function DiscoveryCatalogue() {
                   <td className="whitespace-nowrap px-3 py-2 font-mono text-muted-foreground">{t.ref_id}</td>
                   <td className="px-3 py-2 font-semibold text-foreground">
                     {t.product_name}
-                    <div className="mt-2 sm:hidden"><Launch tour={t} /></div>
+                    <div className="mt-2 sm:hidden"><Launch tour={t} onOpen={open} /></div>
                   </td>
                   <td className="px-3 py-2 text-muted-foreground">{short(t.primary_domain)}</td>
                   <td className="px-3 py-2 text-muted-foreground">{t.learning_focus}</td>
                   <td className="px-3 py-2 text-muted-foreground">{t.experience_type}</td>
-                  <td className="hidden bg-card px-3 py-2 shadow-[-6px_0_8px_-8px_rgba(0,0,0,0.4)] sm:sticky sm:right-0 sm:table-cell"><Launch tour={t} /></td>
+                  <td className="hidden bg-card px-3 py-2 shadow-[-6px_0_8px_-8px_rgba(0,0,0,0.4)] sm:sticky sm:right-0 sm:table-cell"><Launch tour={t} onOpen={open} /></td>
                 </tr>
               ))}
             </tbody>
@@ -144,9 +170,9 @@ export function DiscoveryCatalogue() {
       )}
 
       <p className="mt-3 text-[11px] text-muted-foreground">
-        Catalogue snapshot, 8 December 2026. Domain grouping is SuccessLabs Academy's learning taxonomy, not an official SAP
-        categorisation or endorsement. Tours open on the provider's site; access and availability may vary.
+        Explore product tours directly within the portal. Availability depends on provider embedding support.
       </p>
+      </div>
     </section>
   );
 }
