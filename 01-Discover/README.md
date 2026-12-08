@@ -30,8 +30,31 @@ Every future activity should define: challenge, target audience and level, prere
 
 Add `activities/`, `templates/`, `simulations/`, `assessments/`, `content-packs/`, and `examples/` as real assets are built. Domain, sector, product and vendor context should be supplied through interchangeable content packs.
 
+## Prototype
+
+**GitHub Pages:** https://nbnayak88.github.io/SuperLabs/01-Discover/  
+**Production site:** https://discover.successlabsacademy.com  
+**Source:** the private `nbnayak88/stratify-paths` repository
+
+This folder holds the built prototype (`index.html`, `assets/`, `data/`). Do not edit those files by hand.
+
+### Rebuild
+
+```sh
+./prototype-build/build.sh /path/to/stratify-paths
+```
+
+Then commit and push this folder.
+
+### How the prototype differs from production
+
+- No backend: polls, surveys and collaboration notes are saved only in the visitor's browser.
+- Admin passcode is `prototype`. It protects nothing.
+- Hash URLs (`#/labs`), Comfortaa font, current SuccessLabs logo.
+- Marked `noindex` and labelled "Prototype".
+
 ## Scope and status
 
-This README is a **foundation scaffold**, not a claim that a functioning application, playable simulation, certification or deployment has been implemented. Consult the linked Notion page for authoritative lab-specific intent, rulebooks and delivery details.
+The prototype above is for design and testing. It is not a certification or production deployment. Other activities described here are still to be built.
 
 [← SuperLabs 20 directory](../README.md)
