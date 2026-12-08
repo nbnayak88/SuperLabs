@@ -10,6 +10,22 @@
 | Blocked by provider | 3 |
 | Source page not found | 1 |
 
+## Official videos in place of a tour (HCM pilot)
+
+These play in YouTube's embedded player. They are videos, not the interactive tours, so the counts above are unchanged. They come from SAP's verified channels [SAP](https://www.youtube.com/@SAP) and [SAP Help and Learning](https://www.youtube.com/@SAPHelpandLearning), and were matched on title and description; nobody has reviewed their content in full.
+
+| ID | Video |
+|---|---|
+| SAP-T001 | [Employee Central](https://youtu.be/IEHEEi7GTzs), [Employee Central Payroll](https://youtu.be/5Ve5LaRD4CQ) (time is not covered) |
+| SAP-T002 | [Joule in SuccessFactors HCM](https://youtu.be/z-5r5aOkddY) |
+| SAP-T003 | [Talent Management](https://youtu.be/zHY3_JF4xlY) |
+| SAP-T004 | No suitable video found on those channels |
+| SAP-T005 | [Enterprise Service Management](https://youtu.be/mFVYNqB1JkY) |
+| SAP-T006 | No suitable video found on those channels |
+| SAP-T007 | [Business Data Cloud people analytics](https://youtu.be/xnO1OJrqulc) |
+
+Before production: check the [YouTube API Services policies](https://developers.google.com/youtube/terms/developer-policies) against the membership model and privacy notice. The player's own links can open YouTube in a new tab.
+
 ## Method and limits
 
 - Response headers (`X-Frame-Options`, CSP `frame-ancestors`) were read for all 71 source addresses from a desktop Chrome browser. This is a point-in-time check from one location.

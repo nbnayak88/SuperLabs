@@ -53,7 +53,7 @@ Then commit and push this folder.
 - Hash URLs (`#/labs`), Comfortaa font, current SuccessLabs logo.
 - Marked `noindex` and labelled "Prototype".
 - Adds the Product Discovery Catalogue (`prototype-build/overrides/src/components/DiscoveryCatalogue.tsx`), fed by `labs/catalogues/sap-product-tours.md` in the source repository. Not yet in production.
-- Tours open in an in-portal viewer. No tour is embedded yet: see [Inline Tour Compatibility](./Inline_Tour_Compatibility.md). Enable one in `prototype-build/overrides/src/data/tour-embed-status.ts` only after the provider authorises it.
+- Tours open in an in-portal viewer. Five HCM entries play official SAP videos from YouTube (video data goes to YouTube). No interactive tour is embedded yet: see [Inline Tour Compatibility](./Inline_Tour_Compatibility.md). Enable one in `prototype-build/overrides/src/data/tour-embed-status.ts` only after the provider authorises it.
 
 ## Product Discovery Catalogue
 

@@ -3,6 +3,7 @@ import { ArrowLeft, Info, Maximize2, Minimize2, X } from "lucide-react";
 import { DOMAIN_STREAMS, type CatalogueImportItem } from "@/lib/productCatalogue";
 import { CHECKED_ON, TOUR_EMBED, type InlineStatus } from "@/data/tour-embed-status";
 import { DOMAIN_BRIEFS } from "@/data/tour-briefs";
+import { TOUR_VIDEOS } from "@/data/tour-videos";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -26,6 +27,9 @@ export function TourViewer({ tour, onClose, onBack }: Props) {
   const record = TOUR_EMBED[tour.ref_id] ?? { status: "permission-unconfirmed" as const, evidence: "Not yet checked." };
   const embedUrl = record.status === "supported" ? record.embedUrl : undefined;
   const brief = DOMAIN_BRIEFS[tour.primary_domain];
+  const videos = embedUrl ? [] : TOUR_VIDEOS[tour.ref_id] ?? [];
+  const [selected, setSelected] = useState(0);
+  const video = videos[selected];
 
   useEffect(() => heading.current?.focus({ preventScroll: true }), []);
 
@@ -50,7 +54,7 @@ export function TourViewer({ tour, onClose, onBack }: Props) {
     <div
       role="region"
       aria-label={`Tour viewer: ${tour.product_name}`}
-      className={cn("flex flex-col gap-3", expanded && "fixed inset-x-0 bottom-0 z-40 overflow-y-auto bg-card p-3 sm:p-5")}
+      className={cn("flex flex-col gap-3", expanded && "fixed inset-x-0 bottom-0 z-[60] overflow-y-auto bg-card p-3 sm:p-5")}
       style={expanded ? { top } : undefined}
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -91,6 +95,35 @@ export function TourViewer({ tour, onClose, onBack }: Props) {
             <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
             {UNAVAILABLE[record.status === "supported" ? "permission-unconfirmed" : record.status]}
           </p>
+          {video && (
+            <div className="mt-4">
+              <h3 className="text-base font-bold text-foreground">Official SAP video</h3>
+              <p className="text-xs text-muted-foreground">A recorded video, not the interactive product tour.</p>
+              {videos.length > 1 && (
+                <div className="mt-2 flex gap-2" role="group" aria-label="Choose a video">
+                  {videos.map((v, i) => (
+                    <Button key={v.id} size="sm" variant={i === selected ? "default" : "outline"} aria-pressed={i === selected} onClick={() => setSelected(i)}>{v.label}</Button>
+                  ))}
+                </div>
+              )}
+              <div className={cn("mx-auto mt-3 aspect-video min-h-[200px] w-full overflow-hidden rounded-lg bg-black", expanded ? "max-w-[calc((100vh-320px)*16/9)] max-md:max-w-none" : "max-w-3xl")}>
+                {/* YouTube's own player links stay usable, as its developer policies require. The player cannot navigate the portal. */}
+                <iframe
+                  key={video.id}
+                  src={`https://www.youtube-nocookie.com/embed/${video.id}?rel=0`}
+                  title={video.title}
+                  sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox"
+                  allow="encrypted-media; picture-in-picture; fullscreen"
+                  allowFullScreen
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  className="h-full w-full border-0"
+                />
+              </div>
+              <p className="mt-2 text-[11px] text-muted-foreground">
+                {video.title} · {video.channel} on YouTube{video.published ? ` · ${video.published}` : ""}
+              </p>
+            </div>
+          )}
           <h3 className="mt-4 text-base font-bold text-foreground">Discovery brief</h3>
           <p className="text-xs text-muted-foreground">Written by SuccessLabs Academy for this domain. It is not the provider's product tour.</p>
           <div className="mt-4 grid gap-5 md:grid-cols-3">
