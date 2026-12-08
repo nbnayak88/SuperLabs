@@ -1,17 +1,11 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, Info, Maximize2, Minimize2, X } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Maximize2, Minimize2, X } from "lucide-react";
 import { DOMAIN_STREAMS, type CatalogueImportItem } from "@/lib/productCatalogue";
-import { CHECKED_ON, TOUR_EMBED, type InlineStatus } from "@/data/tour-embed-status";
+import { CHECKED_ON, TOUR_EMBED } from "@/data/tour-embed-status";
 import { DOMAIN_BRIEFS } from "@/data/tour-briefs";
 import { TOUR_VIDEOS } from "@/data/tour-videos";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-
-const UNAVAILABLE: Record<Exclude<InlineStatus, "supported">, string> = {
-  blocked: "Inline tour unavailable — provider does not permit embedding.",
-  "permission-unconfirmed": "Inline tour unavailable — embedding permission not confirmed.",
-  unavailable: "Inline tour unavailable — the provider's source page was not found.",
-};
 
 interface Props {
   tour: CatalogueImportItem;
@@ -91,12 +85,8 @@ export function TourViewer({ tour, onClose, onBack }: Props) {
         </div>
       ) : (
         <div className="rounded-xl border border-border bg-background p-4 sm:p-6">
-          <p role="status" className="flex items-start gap-2 rounded-lg border border-amber-400/60 bg-amber-100/60 px-3 py-2 text-sm font-semibold text-amber-900">
-            <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-            {UNAVAILABLE[record.status === "supported" ? "permission-unconfirmed" : record.status]}
-          </p>
           {video && (
-            <div className="mt-4">
+            <div>
               <h3 className="text-base font-bold text-foreground">Official SAP video</h3>
               <p className="text-xs text-muted-foreground">A recorded video, not the interactive product tour.</p>
               {videos.length > 1 && (
@@ -122,6 +112,11 @@ export function TourViewer({ tour, onClose, onBack }: Props) {
               <p className="mt-2 text-[11px] text-muted-foreground">
                 {video.title} · {video.channel} on YouTube{video.published ? ` · ${video.published}` : ""}
               </p>
+              <Button asChild size="sm" variant="outline" className="mt-3">
+                <a href={tour.url} target="_blank" rel="noopener noreferrer" aria-label={`Open original product tour: ${tour.product_name} (opens in a new tab)`}>
+                  Open original product tour<ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+              </Button>
             </div>
           )}
           <h3 className="mt-4 text-base font-bold text-foreground">Discovery brief</h3>

@@ -4,6 +4,8 @@
 
 **Inline-supported tours: 0 of 71.**
 
+**Learner behaviour:** SAP-T001, T002, T003, T005 and T007 play a video in the portal, with a button for the original tour. The other 66 open the provider's page in a new tab, including SAP-T031, which returned "not found" on 8 December 2026.
+
 | Status | Tours |
 |---|---:|
 | Permission not confirmed | 67 |

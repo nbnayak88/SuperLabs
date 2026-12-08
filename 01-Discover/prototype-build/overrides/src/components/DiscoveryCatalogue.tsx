@@ -1,18 +1,33 @@
 import { useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
-import { LayoutGrid, PlayCircle, Search, Table2, X } from "lucide-react";
+import { ArrowUpRight, LayoutGrid, PlayCircle, Search, Table2, X } from "lucide-react";
 import catalogueMd from "../../labs/catalogues/sap-product-tours.md?raw";
 import { DOMAINS, parseCatalogueMarkdown, type CatalogueImportItem } from "@/lib/productCatalogue";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { TourViewer } from "@/components/TourViewer";
+import { TOUR_EMBED } from "@/data/tour-embed-status";
+import { TOUR_VIDEOS } from "@/data/tour-videos";
 
 // Verified tour pages only; "Additional official references" are not counted as tours.
 const TOURS = parseCatalogueMarkdown(catalogueMd).items.filter((i) => i.is_tour);
 const ALL = "All domains";
 const short = (domain: string) => domain.replace(/^Agentic\s+/, "");
 
+// Plays inside the portal only with a video or an authorised embed. Everything else opens the provider's page.
+const playsInline = (id: string) => Boolean(TOUR_VIDEOS[id]?.length || (TOUR_EMBED[id]?.status === "supported" && TOUR_EMBED[id]?.embedUrl));
+
 function Launch({ tour, onOpen }: { tour: CatalogueImportItem; onOpen: (id: string) => void }) {
+  if (!playsInline(tour.ref_id)) {
+    return (
+      <Button asChild size="sm" className="h-8 whitespace-nowrap px-3 text-xs">
+        <a data-launch={tour.ref_id} href={tour.url} target="_blank" rel="noopener noreferrer" aria-label={`Explore Product Tour: ${tour.product_name} (opens in a new tab)`}>
+          Explore Product Tour
+          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+        </a>
+      </Button>
+    );
+  }
   return (
     <Button size="sm" data-launch={tour.ref_id} onClick={() => onOpen(tour.ref_id)} aria-label={`Explore Product Tour: ${tour.product_name}`} className="h-8 whitespace-nowrap px-3 text-xs">
       Explore Product Tour
@@ -31,7 +46,7 @@ export function DiscoveryCatalogue() {
   const location = useLocation();
   const navigate = useNavigate();
   const section = useRef<HTMLElement>(null);
-  const openTour = TOURS.find((t) => t.ref_id === params.get("tour"));
+  const openTour = TOURS.find((t) => t.ref_id === params.get("tour") && playsInline(t.ref_id));
   const open = (id: string) => {
     setParams({ tour: id }, { state: { fromCatalogue: true }, preventScrollReset: true });
     requestAnimationFrame(() => section.current?.scrollIntoView({ block: "start" }));
@@ -171,6 +186,7 @@ export function DiscoveryCatalogue() {
 
       <p className="mt-3 text-[11px] text-muted-foreground">
         Explore product tours directly within the portal. Availability depends on provider embedding support.
+        Where a tour cannot play here, it opens on the provider's site in a new tab.
       </p>
       </div>
     </section>
