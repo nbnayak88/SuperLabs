@@ -39,7 +39,6 @@ edit("index.html", [
   [/<title>[^<]*<\/title>/, '<title>Discover Lab (Prototype)</title>\n    <meta name="robots" content="noindex" />'],
   [/<meta name="author"[^>]*>/, '<meta name="author" content="SuccessLabs Academy" />'],
   [/\s*<meta (property|name)="(og:image|twitter:image|twitter:site)"[^>]*>/g, ""],
-  ["</body>", '<div style="position:fixed;left:12px;bottom:12px;z-index:60;font:600 11px Comfortaa,sans-serif;background:#0f172a;color:#fff;padding:6px 10px;border-radius:999px;pointer-events:none">Prototype · notes stay in this browser; videos load from YouTube</div>\n  </body>'],
 ]);
 // Product Discovery Catalogue: after the tab content (Quote of the Day), before the PCF framework. Discover only.
 edit("src/components/RILHero.tsx", [
