@@ -120,7 +120,7 @@ export function DiscoveryCatalogue() {
             <thead className="sticky top-0 bg-muted text-muted-foreground">
               <tr>
                 {["ID", "Product", "Domain", "Learning focus", "Type", "Action"].map((h) => (
-                  <th key={h} scope="col" className={cn("px-3 py-2 font-semibold", h === "Action" && "sticky right-0 bg-muted")}>{h}</th>
+                  <th key={h} scope="col" className={cn("px-3 py-2 font-semibold", h === "Action" && "hidden sm:table-cell sm:sticky sm:right-0 sm:bg-muted")}>{h}</th>
                 ))}
               </tr>
             </thead>
@@ -128,11 +128,14 @@ export function DiscoveryCatalogue() {
               {shown.map((t) => (
                 <tr key={t.ref_id} className="border-t border-border align-middle">
                   <td className="whitespace-nowrap px-3 py-2 font-mono text-muted-foreground">{t.ref_id}</td>
-                  <td className="px-3 py-2 font-semibold text-foreground">{t.product_name}</td>
+                  <td className="px-3 py-2 font-semibold text-foreground">
+                    {t.product_name}
+                    <div className="mt-2 sm:hidden"><Launch tour={t} /></div>
+                  </td>
                   <td className="px-3 py-2 text-muted-foreground">{short(t.primary_domain)}</td>
                   <td className="px-3 py-2 text-muted-foreground">{t.learning_focus}</td>
                   <td className="px-3 py-2 text-muted-foreground">{t.experience_type}</td>
-                  <td className="sticky right-0 bg-card px-3 py-2 shadow-[-6px_0_8px_-8px_rgba(0,0,0,0.4)]"><Launch tour={t} /></td>
+                  <td className="hidden bg-card px-3 py-2 shadow-[-6px_0_8px_-8px_rgba(0,0,0,0.4)] sm:sticky sm:right-0 sm:table-cell"><Launch tour={t} /></td>
                 </tr>
               ))}
             </tbody>
