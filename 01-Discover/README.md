@@ -53,6 +53,17 @@ Then commit and push this folder.
 - Hash URLs (`#/labs`), Comfortaa font, current SuccessLabs logo.
 - Marked `noindex` and labelled "Prototype".
 
+## Product Discovery Catalogue
+
+The Product Innovation Lab maintains a vendor-neutral discovery catalogue for the six active Agentic enterprise domains, seeded with **71 distinct SAP tour references**.
+
+| Resource | Purpose |
+|---|---|
+| [Product Tour Catalogue](./SuccessLabs_SAP_Product_Tour_Catalogue.md) | Official tour links, unique IDs, domain-wise reference tables and source notes |
+| [Architecture And Integration Principles](./Product_Discovery_Catalogue_Principles.md) | Taxonomy, learning experience, data model, governance and the complete Lovable implementation prompt |
+
+The catalogue is a reference resource, not a claim that an existing portal integration or all interactive journeys have been tested. Other SuperLabs and any existing product-tour applications remain unchanged.
+
 ## Scope and status
 
 The prototype above is for design and testing. It is not a certification or production deployment. Other activities described here are still to be built.
