@@ -41,3 +41,8 @@ edit("index.html", [
   [/\s*<meta (property|name)="(og:image|twitter:image|twitter:site)"[^>]*>/g, ""],
   ["</body>", '<div style="position:fixed;left:12px;bottom:12px;z-index:60;font:600 11px Comfortaa,sans-serif;background:#0f172a;color:#fff;padding:6px 10px;border-radius:999px;pointer-events:none">Prototype · data stays in this browser</div>\n  </body>'],
 ]);
+// Product Discovery Catalogue: after the tab content (Quote of the Day), before the PCF framework. Discover only.
+edit("src/components/RILHero.tsx", [
+  ['import { ProductTour } from "@/components/ProductTour";', 'import { ProductTour } from "@/components/ProductTour";\nimport { DiscoveryCatalogue } from "@/components/DiscoveryCatalogue";'],
+  ["{/* Scroll hint */}", '{LAB_IDENTITY.slug === "discover" && <DiscoveryCatalogue />}\n\n        {/* Scroll hint */}'],
+]);

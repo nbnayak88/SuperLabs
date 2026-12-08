@@ -52,6 +52,7 @@ Then commit and push this folder.
 - Admin passcode is `prototype`. It protects nothing.
 - Hash URLs (`#/labs`), Comfortaa font, current SuccessLabs logo.
 - Marked `noindex` and labelled "Prototype".
+- Adds the Product Discovery Catalogue (`prototype-build/overrides/src/components/DiscoveryCatalogue.tsx`), fed by `labs/catalogues/sap-product-tours.md` in the source repository. Not yet in production.
 
 ## Product Discovery Catalogue
 

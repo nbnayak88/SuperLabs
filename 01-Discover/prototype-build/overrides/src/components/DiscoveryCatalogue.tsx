@@ -1,0 +1,149 @@
+import { useMemo, useState } from "react";
+import { ArrowUpRight, LayoutGrid, Search, Table2, X } from "lucide-react";
+import catalogueMd from "../../labs/catalogues/sap-product-tours.md?raw";
+import { DOMAINS, parseCatalogueMarkdown, type CatalogueImportItem } from "@/lib/productCatalogue";
+import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+
+// Verified tour pages only; "Additional official references" are not counted as tours.
+const TOURS = parseCatalogueMarkdown(catalogueMd).items.filter((i) => i.is_tour);
+const ALL = "All domains";
+const short = (domain: string) => domain.replace(/^Agentic\s+/, "");
+
+function Launch({ tour }: { tour: CatalogueImportItem }) {
+  return (
+    <Button asChild size="sm" className="h-8 whitespace-nowrap px-3 text-xs">
+      <a href={tour.url} target="_blank" rel="noopener noreferrer" aria-label={`Explore Product Tour: ${tour.product_name} (opens in a new tab)`}>
+        Explore Product Tour
+        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+      </a>
+    </Button>
+  );
+}
+
+export function DiscoveryCatalogue() {
+  const [query, setQuery] = useState("");
+  const [domain, setDomain] = useState(ALL);
+  const [view, setView] = useState<"grid" | "table">("grid");
+
+  // Tab counts follow the search, so each tab shows what it will actually list.
+  const matches = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return TOURS;
+    return TOURS.filter((t) =>
+      [t.ref_id, t.product_name, t.learning_focus, t.primary_domain, t.experience_type].join(" ").toLowerCase().includes(q),
+    );
+  }, [query]);
+  const shown = domain === ALL ? matches : matches.filter((t) => t.primary_domain === domain);
+  const count = (d: string) => (d === ALL ? matches.length : matches.filter((t) => t.primary_domain === d).length);
+
+  return (
+    <section aria-labelledby="catalogue-heading" className="mt-8 rounded-2xl border border-border bg-card/80 p-4 shadow-sm backdrop-blur sm:p-5">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h2 id="catalogue-heading" className="text-2xl font-bold text-foreground">Product Discovery Catalogue</h2>
+          <p className="mt-1 text-sm text-muted-foreground">
+            {TOURS.length} SAP product tours across {DOMAINS.length} enterprise domains
+          </p>
+        </div>
+        <div className="flex gap-1 rounded-lg border border-border p-1" role="group" aria-label="Catalogue view">
+          {([["grid", "Grid", LayoutGrid], ["table", "Table", Table2]] as const).map(([id, label, Icon]) => (
+            <Button key={id} size="sm" variant={view === id ? "default" : "ghost"} aria-pressed={view === id} onClick={() => setView(id)} className="h-8 px-3 text-xs">
+              <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+              {label}
+            </Button>
+          ))}
+        </div>
+      </div>
+
+      <div className="relative mt-4">
+        <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
+        <input
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          aria-label="Search product tours"
+          placeholder="Search tours by product, learning focus or ID…"
+          className="h-10 w-full rounded-lg border border-input bg-card pl-9 pr-9 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring/30"
+        />
+        {query && (
+          <button onClick={() => setQuery("")} aria-label="Clear search" className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-1 hover:bg-muted">
+            <X className="h-3.5 w-3.5 text-muted-foreground" />
+          </button>
+        )}
+      </div>
+
+      <div className="mt-3 flex flex-wrap gap-1" role="group" aria-label="Filter by domain">
+        {[ALL, ...DOMAINS].map((d) => (
+          <button
+            key={d}
+            onClick={() => setDomain(d)}
+            aria-pressed={domain === d}
+            className={cn(
+              "rounded-lg px-3 py-1.5 text-xs font-medium transition-all sm:text-sm",
+              domain === d ? "bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow" : "text-muted-foreground hover:bg-muted hover:text-foreground",
+            )}
+          >
+            {short(d)} <span className="opacity-75">({count(d)})</span>
+          </button>
+        ))}
+      </div>
+
+      <p className="mt-3 text-xs text-muted-foreground" aria-live="polite">
+        Showing {shown.length} of {TOURS.length} tours
+      </p>
+
+      {shown.length === 0 ? (
+        <div className="py-10 text-center text-sm text-muted-foreground">
+          <p>No tours match this search and domain.</p>
+          <Button variant="outline" size="sm" className="mt-3" onClick={() => { setQuery(""); setDomain(ALL); }}>Reset filters</Button>
+        </div>
+      ) : view === "grid" ? (
+        <ul className="mt-2 grid max-h-[640px] gap-3 overflow-y-auto p-1 sm:grid-cols-2 lg:grid-cols-3">
+          {shown.map((t) => (
+            <li key={t.ref_id} className="flex flex-col rounded-xl border border-border bg-card p-4 shadow-sm">
+              <div className="flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
+                <span className="rounded-full bg-secondary px-2 py-0.5 font-semibold text-secondary-foreground">{short(t.primary_domain)}</span>
+                <span className="font-mono">{t.ref_id}</span>
+              </div>
+              <h3 className="mt-2 text-sm font-bold leading-snug text-foreground">{t.product_name}</h3>
+              <p className="mt-1 flex-1 text-xs leading-relaxed text-muted-foreground">{t.learning_focus}</p>
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
+                <span className="text-[11px] text-muted-foreground">{t.experience_type}</span>
+                <Launch tour={t} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <div className="mt-2 max-h-[640px] overflow-auto rounded-xl border border-border bg-card">
+          <table className="w-full min-w-[760px] text-left text-xs">
+            <thead className="sticky top-0 bg-muted text-muted-foreground">
+              <tr>
+                {["ID", "Product", "Domain", "Learning focus", "Type", "Action"].map((h) => (
+                  <th key={h} scope="col" className={cn("px-3 py-2 font-semibold", h === "Action" && "sticky right-0 bg-muted")}>{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {shown.map((t) => (
+                <tr key={t.ref_id} className="border-t border-border align-middle">
+                  <td className="whitespace-nowrap px-3 py-2 font-mono text-muted-foreground">{t.ref_id}</td>
+                  <td className="px-3 py-2 font-semibold text-foreground">{t.product_name}</td>
+                  <td className="px-3 py-2 text-muted-foreground">{short(t.primary_domain)}</td>
+                  <td className="px-3 py-2 text-muted-foreground">{t.learning_focus}</td>
+                  <td className="px-3 py-2 text-muted-foreground">{t.experience_type}</td>
+                  <td className="sticky right-0 bg-card px-3 py-2 shadow-[-6px_0_8px_-8px_rgba(0,0,0,0.4)]"><Launch tour={t} /></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+
+      <p className="mt-3 text-[11px] text-muted-foreground">
+        Catalogue snapshot, 8 December 2026. Domain grouping is SuccessLabs Academy's learning taxonomy, not an official SAP
+        categorisation or endorsement. Tours open on the provider's site; access and availability may vary.
+      </p>
+    </section>
+  );
+}
