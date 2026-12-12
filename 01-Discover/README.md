@@ -1,10 +1,10 @@
-# Product Innovation Lab (PIL)
+# Product Discovery Lab (PDL)
 
 **Lab intent:** Discover  
 **Lab number:** 01  
 **GitHub folder:** `01-Discover`  
-**Official lab name:** Product Innovation Lab  
-**Acronym:** PIL  
+**Official lab name:** Product Discovery Lab  
+**Acronym:** PDL  
 **Notion reference:** https://app.notion.com/p/c40ce6de608982de9c4181deb8b456af  
 **Planned subdomain:** https://discover.successlabsacademy.com
 
@@ -12,7 +12,7 @@
 
 ## Purpose
 
-The **Product Innovation Lab** operationalizes the intent **Discover** through applied, evidence-based learning, experimentation, and reusable enterprise delivery practices.
+The **Product Discovery Lab** operationalizes the intent **Discover** through applied, evidence-based learning, experimentation, and reusable enterprise delivery practices.
 
 ## Learning and delivery loop
 
@@ -57,7 +57,7 @@ Then commit and push this folder.
 
 ## Product Discovery Catalogue
 
-The Product Innovation Lab maintains a vendor-neutral discovery catalogue for the six active Agentic enterprise domains, seeded with **71 distinct SAP tour references**.
+The Product Discovery Lab maintains a vendor-neutral discovery catalogue for the six active Agentic enterprise domains, seeded with **71 distinct SAP tour references**.
 
 | Resource | Purpose |
 |---|---|
