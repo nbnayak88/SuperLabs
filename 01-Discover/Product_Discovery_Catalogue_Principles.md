@@ -1,6 +1,6 @@
 # Product Discovery Catalogue — Architecture And Integration Principles
 
-**Lab:** Product Innovation Lab (PIL) · SuperLab 01 — Discover  
+**Lab:** Product Discovery Lab (PDL) · SuperLab 01 — Discover  
 **Owner:** SuccessLabs Academy  
 **Status:** Approved catalogue scope and implementation brief; portal implementation is not implied.  
 **Source of truth:** [SAP Product Tour Catalogue](./SuccessLabs_SAP_Product_Tour_Catalogue.md)
@@ -65,7 +65,7 @@ Additional official references without a verified dedicated tour belong in a sep
 - Connect product discovery to processes, data, decisions, integrations and architecture.
 - Offer a safe experiment or reflection prompt and allow comparative exploration across vendors and sectors.
 - Keep the catalogue independent of membership entitlement; respect existing portal access controls.
-- Use the Product Innovation Lab learning loop: frame, explore, create, validate, reflect.
+- Use the Product Discovery Lab learning loop: frame, explore, create, validate, reflect.
 - Distinguish guided tours from working product systems and hands-on configuration.
 - Keep learners inside the portal: the tour is an in-portal experience, not an outbound link. Preserve domain, stream, filters and progress when the viewer is closed.
 
@@ -77,7 +77,7 @@ Use this complete brief alongside the attached [Markdown catalogue](./SuccessLab
 
 ### Preserve the existing portal
 
-Inspect the current portal architecture, navigation, routes, database schema, membership controls and reusable UI components before implementation. Integrate the Product Discovery Catalogue into the existing Product Innovation Lab / discovery experience and relevant enterprise-domain pages, reusing the established taxonomy and UI. Do not create a separate application, duplicate existing modules, redesign unrelated pages, replace existing navigation or change membership entitlements. Minimize unnecessary Lovable credit consumption.
+Inspect the current portal architecture, navigation, routes, database schema, membership controls and reusable UI components before implementation. Integrate the Product Discovery Catalogue into the existing Product Discovery Lab / discovery experience and relevant enterprise-domain pages, reusing the established taxonomy and UI. Do not create a separate application, duplicate existing modules, redesign unrelated pages, replace existing navigation or change membership entitlements. Minimize unnecessary Lovable credit consumption.
 
 ### Import and categorize
 
