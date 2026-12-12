@@ -6,7 +6,7 @@
 
 | # | Intent / Folder | Official Lab Full Name | Acronym | Planned subdomain |
 |---|---|---|---|---|
-| 01 | [Discover](./01-Discover/) | Product Innovation Lab | PIL | [discover](https://discover.successlabsacademy.com) |
+| 01 | [Discover](./01-Discover/) | Product Discovery Lab | PDL | [discover](https://discover.successlabsacademy.com) |
 | 02 | [Flow](./02-Flow/) | Process Excellence Lab | PEL | [flow](https://flow.successlabsacademy.com) |
 | 03 | [Design](./03-Design/) | Strategy & Architecture Lab | SAL | [design](https://design.successlabsacademy.com) |
 | 04 | [Run](./04-Run/) | Operations Optimization Lab | OOL | [run](https://run.successlabsacademy.com) |
