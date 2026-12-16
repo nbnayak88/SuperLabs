@@ -39,3 +39,7 @@ The complete lab remains a **foundation scaffold**, not a claim that a functioni
 ## Simulation Library pilot
 
 [Open the Simulation Library](https://nbnayak88.github.io/SuperLabs/02-Flow/simulations/) — discover published simulations by domain, architecture, capability, sector, level and platform. The registry references existing academy-owned pages rather than duplicating their engines. This is a live gallery pilot, not a fully deployed lab platform.
+
+## HR content pack
+
+[HR process library index](./content-packs/HR/process-library/README.md): 159 SAP SuccessFactors HR processes (15 areas) mapped to the 12 HR streams, as a Notion-ready table, with a [CSV](./content-packs/HR/process-library/processes.csv) for a Notion database. Live replay pages: https://nbnayak88.github.io/hcm-capability-academy/process-replay/
