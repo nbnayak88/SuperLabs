@@ -6,7 +6,7 @@
       "id": "SL02-FI01-GL",
       "lab_id": "SL02",
       "title": "General Ledger",
-      "description": "Explore posting, display, line-item changes, reversal and clearing in five interactive BPMN journeys.",
+      "description": "Explore five full-width interactive BPMN journeys with guided scenarios, animated tokens, exception paths and downloadable BPMN models.",
       "format": "bpmn",
       "domains": [
         "finance"
@@ -24,7 +24,7 @@
       "source": {
         "repository": "nbnayak88/finance-capability-academy",
         "path": "FI01-AFR1-Architecting-Autonomous-Financial-Close/process-excellence-lab/general-ledger/index.html",
-        "blob_sha": "709b22da518c81965a102c30ba7d6950665a0f06"
+        "blob_sha": "a45aa2e4446ca66cc2cab8619cbfa539a477562d"
       },
       "qa_status": "qa-validated",
       "reviewed_on": "2026-12-16",
