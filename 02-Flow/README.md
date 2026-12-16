@@ -46,14 +46,15 @@ The complete lab remains a **foundation scaffold**, not a claim that a functioni
 
 ## Flow packages
 
-Process flow pages, redrawn in SuccessLabs Academy format and grouped by best fit. Each package folder has its own README with the page list.
+Process flow pages, redrawn in SuccessLabs Academy format. Each domain package is organised by the 12 streams of its Capability Academy, and each package folder has its own README with the page list.
 
 | Package | Content |
 |---|---|
-| [`finance/`](finance/) | SAP S/4HANA Finance scope items |
-| [`procurement/`](procurement/) | SAP S/4HANA Sourcing and Procurement scope items |
-| [`scm/`](scm/) | SAP S/4HANA Supply Chain, Manufacturing, R&D/Engineering and Asset Management scope items |
-| [`cx/`](cx/) | SAP S/4HANA Sales and Service scope items |
-| [`btm/`](btm/) | SAP S/4HANA platform, data and IT management scope items |
+| [`finance/`](finance/) | Finance streams FI01 to FI12 |
+| [`procurement/`](procurement/) | Procurement streams PROC01 to PROC12 |
+| [`scm/`](scm/) | Supply chain streams SCM01 to SCM12 |
+| [`cx/`](cx/) | Customer experience streams CRM01 to CRM12 |
+| [`btm/`](btm/) | Business transformation streams BTM01 to BTM12 |
+| [`products/`](products/) | One page for each SAP product named in a scope item title |
 
 Source: SAP Best Practices Content Library for SAP S/4HANA 2020, © SAP SE.

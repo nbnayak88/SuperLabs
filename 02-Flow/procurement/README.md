@@ -1,23 +1,34 @@
 # Procurement flow package
 
-Process flows for SAP S/4HANA Procurement, redrawn in SuccessLabs Academy format and grouped into pages. Part of the Flow lab (`02-Flow`).
+Process flows for SAP S/4HANA Procurement, redrawn in SuccessLabs Academy format and organised by the 12 streams of the Procurement Capability Academy. Part of the Flow lab (`02-Flow`).
 
-**SAP areas covered:** Sourcing and Procurement
+| Stream | Page | Scope items | Processes |
+|---|---|---|---|
+| PROC02 Intelligent Supplier Sourcing | [`proc02-intelligent-supplier-sourcing/`](proc02-intelligent-supplier-sourcing/) | 3ZF Central Sourcing, 1XF Request for Price, 1L2 Supplier Quote Automation with SAP Ariba Commerce Automation | 3 |
+| PROC03 Contract Excellence | [`proc03-contract-excellence/`](proc03-contract-excellence/) | 2ME Central Purchase Contracts, BMD Purchase Contract, 2R7 Purchasing Rebate Processing, 1XV SAP S/4HANA for Enterprise Contract Management | 6 |
+| PROC04 Supplier Relationship Excellence | [`proc04-supplier-relationship-excellence/`](proc04-supplier-relationship-excellence/) | 19E Supplier Classification and Segmentation | 1 |
+| PROC05 Autonomous Procure-to-Pay | [`proc05-autonomous-procure-to-pay/`](proc05-autonomous-procure-to-pay/) | 19C Activity Management in Procurement, 2XT Central Purchasing, 1XI Central Requisitioning, 2TW Complementary Procurement Functions, BNX Consumable Purchasing, 2TX Direct Procurement with Inbound Delivery, J45 Procurement of Direct Materials, 2XU Procurement of Materials with Variant Configuration, 41F Procurement of Pipeline Materials, 22Z Procurement of Services, 2XW Proposal of New Catalog Item, 18J Requisitioning, 2NY Scheduling Agreement for Consignment Procurement, 2NX Scheduling Agreement for Subcontracting Procurement, BMR Scheduling Agreements in Procurement, BMY Subcontracting, 2LG Supplier Consignment | 22 |
+| PROC06 Resilient Supply Operations | [`proc06-resilient-supply-operations/`](proc06-resilient-supply-operations/) | BLF Batch Management, BLL Serial Number Management | 2 |
+| PROC07 Supplier Quality and Performance Excellence | [`proc07-supplier-quality-and-performance-excellence/`](proc07-supplier-quality-and-performance-excellence/) | SL4 Supplier Evaluation and Performance Monitoring | 3 |
+| PROC12 Connected Procurement Enterprises | [`proc12-connected-procurement-enterprises/`](proc12-connected-procurement-enterprises/) | J82 Automated Purchase-to-Pay with SAP Ariba Commerce Automation, 22K Contingent Workforce Procurement via SAP Fieldglass, 2NV Guided Buying Capability with SAP Ariba Buying, 3EN Guided Buying for Central Procurement with SAP Ariba Buying | 5 |
 
-| Page | Scope items | Processes |
-|---|---|---|
-| [`s4hana-procurement-flows-01/`](s4hana-procurement-flows-01/) | 19C Activity Management in Procurement, J82 Automated Purchase-to-Pay with SAP Ariba Commerce Automation, BLF Batch Management, 2ME Central Purchase Contracts, 2XT Central Purchasing, 1XI Central Requisitioning, 3ZF Central Sourcing, 2TW Complementary Procurement Functions, BNX Consumable Purchasing, 22K Contingent Workforce Procurement via SAP Fieldglass, 2TX Direct Procurement with Inbound Delivery, 2NV Guided Buying Capability with SAP Ariba Buying, 3EN Guided Buying for Central Procurement with SAP Ariba Buying, J45 Procurement of Direct Materials, 2XU Procurement of Materials with Variant Configuration, 41F Procurement of Pipeline Materials, 22Z Procurement of Services, 2XW Proposal of New Catalog Item, BMD Purchase Contract, 2R7 Purchasing Rebate Processing, 1XF Request for Price, 18J Requisitioning, 1XV SAP S/4HANA for Enterprise Contract Management, 2NY Scheduling Agreement for Consignment Procurement, 2NX Scheduling Agreement for Subcontracting Procurement, BMR Scheduling Agreements in Procurement, BLL Serial Number Management, BMY Subcontracting | 36 |
-| [`s4hana-procurement-flows-02/`](s4hana-procurement-flows-02/) | 19E Supplier Classification and Segmentation, 2LG Supplier Consignment, SL4 Supplier Evaluation and Performance Monitoring, 1L2 Supplier Quote Automation with SAP Ariba Commerce Automation | 6 |
+**Total:** 42 processes on 7 pages.
 
-**Total:** 42 processes on 2 pages.
+## Streams without flows
 
-Each page has a colour picker, read-aloud, PNG/JPG/PDF/draw.io/BPMN downloads and the Success AI assistant. `data.js` in each folder is the editable source for the page.
+The SAP S/4HANA Content Library has no scope items that fit these streams, so no page is published. Nothing has been written to fill them.
+
+- PROC01 Autonomous Procurement Strategy
+- PROC08 Spend Optimization Excellence
+- PROC09 Risk and Sustainable Procurement
+- PROC10 Procurement Intelligence
+- PROC11 AI-Powered Procurement Enterprises
 
 ## Not published
 
-These diagrams in the source library could not be turned into a clean page, so they are left out:
+Processes whose source diagram had no sequence flows, no content, or could not be laid out cleanly are left out: 1S0-01 Match Invoices with Payments, 4MT Advanced Payment Management for Non-SAP System, 1Z1 SAP Digital Payments - PayPal, BKP-02 and BKP-03 Accelerated Customer Returns Management, J78-04 Reconcile Cash Flows - Intraday Memo Records, 1A0 Sourcing with SAP Ariba Sourcing.
 
-- 1A0 - XX - Sourcing with SAP Ariba Sourcing: layout could not be made clean
+Each page has a colour picker, read-aloud, PNG/JPG/PDF/draw.io/BPMN downloads and the Success AI assistant. `data.js` in each folder is the editable source for the page.
 
 ## Source
 
