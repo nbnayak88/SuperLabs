@@ -66,6 +66,10 @@ The Product Discovery Lab maintains a vendor-neutral discovery catalogue for the
 
 The catalogue is a reference resource, not a claim that an existing portal integration or all interactive journeys have been tested. Other SuperLabs and any existing product-tour applications remain unchanged.
 
+## Featured Learning Activity
+
+- [OmniVerse Energy — Talent Intelligence Hub Enhanced Product Journey](https://nbnayak88.github.io/SuperLabs/01-Discover/activities/omniverse-energy-talent-intelligence-hub/) — seven original missions and 21 learning positions, with direct links to the official SAP journeys. [Walkthrough and source evidence](./activities/omniverse-energy-talent-intelligence-hub/WALKTHROUGH.md). Independent learning prototype; no SAP interface replication or embedding.
+
 ## Scope and status
 
 The prototype above is for design and testing. It is not a certification or production deployment. Other activities described here are still to be built.
