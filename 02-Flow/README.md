@@ -58,3 +58,18 @@ Process flow pages, redrawn in SuccessLabs Academy format. Each domain package i
 | [`products/`](products/) | One page for each SAP product named in a scope item title |
 
 Source: SAP Best Practices Content Library for SAP S/4HANA 2020, © SAP SE.
+
+## Process list
+
+All 705 process diagrams across the domains, as a table: [`PROCESS-LIST.md`](PROCESS-LIST.md), with a [CSV](process-list.csv).
+
+| Domain | Streams with flows | Pages | Process diagrams (BPMN) |
+|---|---|---|---|
+| Finance | 11 | 17 | 320 |
+| Procurement | 7 | 7 | 42 |
+| Supply Chain | 10 | 11 | 125 |
+| Customer Experience | 6 | 6 | 51 |
+| Business Transformation | 2 | 2 | 8 |
+| Human Resources | 9 | 15 | 159 |
+| Leadership | 0 | 0 | 0 (no flows yet) |
+| **Total** | | | **705** |
