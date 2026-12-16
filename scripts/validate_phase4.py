@@ -36,3 +36,6 @@ for a in academies:
     print(f"PASS {code}: 12 mapped streams and 12 starter activities")
 assert total==84
 print("PASS all seven domains, 84 streams, 84 starter activities, 20 canonical labs")
+
+from validate_simulations import validate as validate_simulations
+validate_simulations()

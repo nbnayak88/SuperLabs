@@ -32,6 +32,10 @@ Add `activities/`, `templates/`, `simulations/`, `assessments/`, `content-packs/
 
 ## Scope and status
 
-This README is a **foundation scaffold**, not a claim that a functioning application, playable simulation, certification or deployment has been implemented. Consult the linked Notion page for authoritative lab-specific intent, rulebooks and delivery details.
+The complete lab remains a **foundation scaffold**, not a claim that a functioning application, playable simulation, certification or deployment has been implemented. Consult the linked Notion page for authoritative lab-specific intent, rulebooks and delivery details.
 
 [← SuperLabs 20 directory](../README.md)
+
+## Simulation Library pilot
+
+[Open the Simulation Library](https://nbnayak88.github.io/SuperLabs/02-Flow/simulations/) — discover published simulations by domain, architecture, capability, sector, level and platform. The registry references existing academy-owned pages rather than duplicating their engines. This is a live gallery pilot, not a fully deployed lab platform.

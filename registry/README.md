@@ -19,3 +19,6 @@ This directory is the machine-readable source of truth for 20 shared SuperLabs. 
 
 ## Next phase
 Create the HR12 cross-mapping in Learning Township referencing these canonical IDs. Pilot HR02 with an existing Presales Precision Lab content pack. No HR stream folder changes are required in Phase 1.
+
+## Simulation Library
+`simulations.json` is the canonical, cross-lab asset registry. Stable IDs reference SL01–SL20 and existing source pages. Start with the SL02 gallery at [02-Flow/simulations](../02-Flow/simulations/). Add records rather than copying simulation applications; run `python scripts/validate_simulations.py` before publishing. See the [contribution guide](../02-Flow/simulations/README.md).

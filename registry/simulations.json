@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "successlabs-simulation-library",
+  "simulations": [
+    {
+      "id": "SL02-FI01-GL",
+      "lab_id": "SL02",
+      "title": "General Ledger",
+      "description": "Explore posting, display, line-item changes, reversal and clearing in five interactive BPMN journeys.",
+      "format": "bpmn",
+      "domains": [
+        "finance"
+      ],
+      "architecture": [
+        "business",
+        "application"
+      ],
+      "sector": "energy",
+      "capability": "FI01",
+      "level": "Ultimate",
+      "platform": "SAP S/4HANA Finance",
+      "case_study": "OmniVerse Energy",
+      "url": "https://nbnayak88.github.io/finance-capability-academy/FI01-AFR1-Architecting-Autonomous-Financial-Close/process-excellence-lab/general-ledger/",
+      "source": {
+        "repository": "nbnayak88/finance-capability-academy",
+        "path": "FI01-AFR1-Architecting-Autonomous-Financial-Close/process-excellence-lab/general-ledger/index.html",
+        "blob_sha": "709b22da518c81965a102c30ba7d6950665a0f06"
+      },
+      "qa_status": "qa-validated",
+      "reviewed_on": "2026-12-16",
+      "social_image": "https://nbnayak88.github.io/finance-capability-academy/FI01-AFR1-Architecting-Autonomous-Financial-Close/process-excellence-lab/general-ledger/social-preview.jpg"
+    },
+    {
+      "id": "SL02-PAY-EXIT",
+      "lab_id": "SL02",
+      "title": "Post-exit payroll BPMN",
+      "description": "Replay five connected pools and compare delayed replication, synchronized termination and pre-release assurance.",
+      "format": "bpmn",
+      "domains": [
+        "hr",
+        "bizx"
+      ],
+      "architecture": [
+        "business",
+        "application",
+        "integration",
+        "data"
+      ],
+      "sector": "cross-industry",
+      "capability": null,
+      "level": null,
+      "platform": "SAP SuccessFactors · SAP S/4HANA · SAP Signavio",
+      "case_study": null,
+      "url": "https://nbnayak88.github.io/autonomous-btm/learning/signavio-continuous-assurance/demo/post-exit-payroll/",
+      "source": {
+        "repository": "nbnayak88/autonomous-btm",
+        "path": "learning/signavio-continuous-assurance/demo/post-exit-payroll/index.html",
+        "blob_sha": "afd8166cd6417c91131c873914423be41d5d4cb4"
+      },
+      "qa_status": "link-checked",
+      "reviewed_on": "2026-12-16",
+      "social_image": null
+    },
+    {
+      "id": "SL02-BTM-MAINT",
+      "lab_id": "SL02",
+      "title": "Maintenance work order simulation",
+      "description": "Experiment with safety officers, crews and activity durations to investigate bottlenecks and staffing capacity.",
+      "format": "process-optimization",
+      "domains": [
+        "bizx"
+      ],
+      "architecture": [
+        "business",
+        "application",
+        "data"
+      ],
+      "sector": "energy",
+      "capability": null,
+      "level": null,
+      "platform": "Data-driven teaching simulator",
+      "case_study": "OmniVerse Energy",
+      "url": "https://nbnayak88.github.io/btm-capability-academy/process-lab/apps/simulation.html",
+      "source": {
+        "repository": "nbnayak88/btm-capability-academy",
+        "path": "process-lab/apps/simulation.html",
+        "blob_sha": "d5026462e5912817edf2edede8743f51b3a68a3c"
+      },
+      "qa_status": "link-checked",
+      "reviewed_on": "2026-12-16",
+      "social_image": null
+    },
+    {
+      "id": "SL02-SCM09-SCT",
+      "lab_id": "SL02",
+      "title": "Sustainability control tower",
+      "description": "Complete six missions in a synthetic-data control tower, including water formulas, data import and assurance.",
+      "format": "process-control",
+      "domains": [
+        "supplychain"
+      ],
+      "architecture": [
+        "business",
+        "application",
+        "data"
+      ],
+      "sector": "energy",
+      "capability": "SCM09",
+      "level": "Ultimate",
+      "platform": "SAP Sustainability Control Tower (teaching demo)",
+      "case_study": "OmniVerse Energy",
+      "url": "https://nbnayak88.github.io/scm-capability-academy/SCM09-ASD9-Architecting-Sustainable-Supply-Chains/01-SCM09-ENE-energy/05-Ultimate/bootcamp/omniverse-sustainability-control-tower/simulator/demo/",
+      "source": {
+        "repository": "nbnayak88/scm-capability-academy",
+        "path": "SCM09-ASD9-Architecting-Sustainable-Supply-Chains/01-SCM09-ENE-energy/05-Ultimate/bootcamp/omniverse-sustainability-control-tower/simulator/demo/index.html",
+        "blob_sha": "a4a9b8f4d83eb81033484f749b455b1fbbc793c1"
+      },
+      "qa_status": "link-checked",
+      "reviewed_on": "2026-12-16",
+      "social_image": null
+    }
+  ]
+}
