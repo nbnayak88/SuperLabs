@@ -55,6 +55,5 @@ Process flow pages, redrawn in SuccessLabs Academy format and grouped by best fi
 | [`scm/`](scm/) | SAP S/4HANA Supply Chain, Manufacturing, R&D/Engineering and Asset Management scope items |
 | [`cx/`](cx/) | SAP S/4HANA Sales and Service scope items |
 | [`btm/`](btm/) | SAP S/4HANA platform, data and IT management scope items |
-| [`leadership/`](leadership/) | SAP SuccessFactors HR process library and S/4HANA Human Resources |
 
-Source: SAP Best Practices Content Library for SAP S/4HANA 2020 and SAP SuccessFactors Process Library, © SAP SE.
+Source: SAP Best Practices Content Library for SAP S/4HANA 2020, © SAP SE.
