@@ -43,3 +43,18 @@ The complete lab remains a **foundation scaffold**, not a claim that a functioni
 ## HR content pack
 
 [HR process library index](./content-packs/HR/process-library/README.md): 159 SAP SuccessFactors HR processes (15 areas) mapped to the 12 HR streams, as a Notion-ready table, with a [CSV](./content-packs/HR/process-library/processes.csv) for a Notion database. Live replay pages: https://nbnayak88.github.io/hcm-capability-academy/process-replay/
+
+## Flow packages
+
+Process flow pages, redrawn in SuccessLabs Academy format and grouped by best fit. Each package folder has its own README with the page list.
+
+| Package | Content |
+|---|---|
+| [`finance/`](finance/) | SAP S/4HANA Finance scope items |
+| [`procurement/`](procurement/) | SAP S/4HANA Sourcing and Procurement scope items |
+| [`scm/`](scm/) | SAP S/4HANA Supply Chain, Manufacturing, R&D/Engineering and Asset Management scope items |
+| [`cx/`](cx/) | SAP S/4HANA Sales and Service scope items |
+| [`btm/`](btm/) | SAP S/4HANA platform, data and IT management scope items |
+| [`leadership/`](leadership/) | SAP SuccessFactors HR process library and S/4HANA Human Resources |
+
+Source: SAP Best Practices Content Library for SAP S/4HANA 2020 and SAP SuccessFactors Process Library, © SAP SE.
