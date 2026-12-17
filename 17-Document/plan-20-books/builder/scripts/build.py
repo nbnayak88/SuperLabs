@@ -91,6 +91,19 @@ def front(s):
         out.append((P['title'], 'roman', h))
     return out
 
+import re as _re2
+def tc(t):
+    """Capitalise the first letter of every word (entities and apostrophes left alone)."""
+    return _re2.sub(r"(?<![&\w'\u2019])([a-z])", lambda m: m.group(1).upper(), t)
+
+def tcb(html):
+    """Title-case headings, contents rows and bold lead-ins inside one block of HTML."""
+    f = lambda m: m.group(1) + _re2.sub(r'>([^<>]+)<', lambda k: '>' + tc(k.group(1)) + '<', '>' + m.group(2) + '<')[1:-1] + m.group(3)
+    for pat in (r'(<h[23][^>]*>)(.*?)(</h[23]>)', r'(<span>)(.*?)(</span>)', r'(<div class="u keepnext"><i>.*?</i><b>)(.*?)(</b>)',
+                r'(<li><b>)(.*?)(</b>)', r'(<div class="wf keepnext"><b>)(.*?)(</b>)'):
+        html = _re2.sub(pat, f, html, flags=_re2.S)
+    return html
+
 def sections(s, base):
     """Each section starts on a new page: (running header, numbering style, [html blocks])."""
     out = []
@@ -106,7 +119,7 @@ def sections(s, base):
     for key, title in [('outcomes','Learning outcomes'),('agenda','Agenda'),('prerequisites','Prerequisites'),('bring','What to bring')]:
         if s.get(key):
             g.append(f'<h3 class="keepnext">{title}</h3>')
-            g.append(table({'head':['Unit','Focus','Time'],'rows':s[key]}) if key == 'agenda' else ul(s[key]))
+            g.append(table({'head':['Unit','Focus','Time'],'rows':[[r[0], tc(str(r[1]))] + list(r[2:]) for r in s[key]]}) if key == 'agenda' else ul(s[key]))
     out.append(('Program at a glance', 'roman', g))
     if s.get('practice'):
         out.append(('Daily practice', 'roman', ['<h2>Your daily practice</h2>', '<p>Begin every session with four short lines: an affirmation, a visualization, a gratitude and an intent. Say them aloud, then start the work. This is a principle we follow in every SuccessLabs Academy book.</p>', practice(s['practice'], 'For this book')]))
@@ -156,7 +169,12 @@ def sections(s, base):
           '<div><h3>My biggest takeaway</h3><div class="lines"></div></div>']
     body.append(('Next steps', 'arabic', b))
     out.append(('Contents', 'roman', toc))
-    return out + body
+    out = [(tc(x[0]), x[1], [tcb(b) for b in x[2]]) + tuple(x[3:]) for x in out]
+    nb = []
+    for x in body:
+        if x[0] in ('Glossary', 'Next steps'): nb.append((tc(x[0]), x[1], [tcb(b) for b in x[2]]) + tuple(x[3:]))
+        else: nb.append((tc(x[0]), x[1], x[2]) + tuple(tc(y) for y in x[3:]))
+    return out + nb
 
 
 QS_JS = r'''
@@ -250,7 +268,7 @@ def main():
     import re as _re; year = E((_re.search(r'20\d\d', str(s['version'])) or [str(s['version'])[:4]])[0] if not _re.search(r'20\d\d', str(s['version'])) else _re.search(r'20\d\d', str(s['version'])).group(0))
     meta = ''.join(f'<div><dt>{a}</dt><dd>{E(str(s[k]))}</dd></div>' for k, a in [('code','Program code'),('version','Version'),('duration','Lab duration')])
     cover = (f'<section class="page cover" id="p1"><div class="brand"><img src="{logo}" alt="SuccessLabs Academy"></div><div class="ct">'
-             f'<div class="tag">{E(s["program"].upper())} · PARTICIPANT HANDBOOK</div><h1>{E(s["title"])}</h1><p>{E(s.get("subtitle","Labs and solutions"))}</p>{('<div class="tl">'+E(s['tagline'])+'</div>') if s.get('tagline') else ''}<dl>{meta}</dl></div>'
+             f'<div class="tag">{E(s["program"].upper())} · PARTICIPANT HANDBOOK</div><h1>{E(tc(s["title"]))}</h1><p>{E(tc(s.get("subtitle","Labs and solutions")))}</p>{('<div class="tl">'+E(s['tagline'])+'</div>') if s.get('tagline') else ''}<dl>{meta}</dl></div>'
              f'<div class="art">{hero}</div><div class="strip">LEARN • ARCHITECT • TRANSFORM • LEAD</div></section>')
     tpls = ''.join(f'<template id="h{i}">{band(i,"head")}</template><template id="f{i}">{band(i,"foot")}</template>' for i in range(4))
     tpls += (f'<template id="pagetpl"><section class="page"><div class="run"><img src="{logo}" alt="SuccessLabs Academy"><span></span></div><main></main>'
