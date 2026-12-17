@@ -143,8 +143,20 @@ def sections(s, base):
             b.append(ul(lab['steps'], 'ol'))                       # steps run unbroken
             b += [table(t) for t in lab.get('tables', [])]         # tables follow the steps
             if lab.get('sim'): b += [H3('Simulation: click through it on paper'), table({'caption':'Walk each screen in order. Cover the last column, act, then check.','head':['Screen','What you see','What you do','What should happen'],'rows':[[str(i)]+list(r) for i,r in enumerate(lab['sim'],1)]})]
+            if lab.get('worked'): b += [H3('Worked example (invented data)'), table(lab['worked'])]
+            if lab.get('mistakes'): b += [H3('Common mistakes'), ul(lab['mistakes'])]
+            if lab.get('exercises'): b += [H3('Practice exercises'), ul([q for q,a in lab['exercises']],'ol'), f'<p class="small"><i>Answers: Solution {n}.</i></p>']
+            if lab.get('quiz'): b += [H3('Quick check'), ul([q for q,a in lab['quiz']],'ol')]
             if lab.get('practice_ex'): b += [H3('Practice exercise'), f'<p>{E(lab["practice_ex"])} <i>(Answer: Solution {n}.)</i></p>']
             if lab.get('training'): b += [H3('Training plan by role'), table({'head':['Role','What they practise','Time'],'rows':lab['training']})]
+            if lab.get('sheet'):
+                sh=lab['sheet']; b += [H3('Your entry sheet'), '<table class="sheet"><caption>'+E(sh['caption'])+'</caption><thead><tr>'+''.join(f'<th>{E(h)}</th>' for h in sh['head'])+'</tr></thead><tbody>'+''.join('<tr>'+'<td>&nbsp;</td>'*len(sh['head'])+'</tr>' for _ in range(sh.get('rows',10)))+'</tbody></table>']
+                b += [H3('Your second entry sheet: repeat on a different case'), '<table class="sheet"><caption>'+E(sh['caption'].rstrip('.')+', second case.')+'</caption><thead><tr>'+''.join(f'<th>{E(h)}</th>' for h in sh['head'])+'</tr></thead><tbody>'+''.join('<tr>'+'<td>&nbsp;</td>'*len(sh['head'])+'</tr>' for _ in range(sh.get('rows',10)))+'</tbody></table>']
+                lh=['Date','What I changed','Why','Tested by','Signed']
+                b += [H3('Your review log'), '<table class="sheet"><caption>Record each review of this lab: what you changed and who checked it.</caption><thead><tr>'+''.join(f'<th>{E(h)}</th>' for h in lh)+'</tr></thead><tbody>'+''.join('<tr>'+'<td>&nbsp;</td>'*len(lh)+'</tr>' for _ in range(sh.get('rows',10)))+'</tbody></table>']
+                ck=['Done','Step','Date','Initials']
+                b += [H3('Your step checklist and sign-off'), '<table class="sheet"><caption>Tick each step as you finish it, and sign when the lab is complete.</caption><thead><tr>'+''.join(f'<th>{E(h)}</th>' for h in ck)+'</tr></thead><tbody>'+''.join('<tr><td>&#9744;</td><td>'+E(str(x))+'</td><td>&nbsp;</td><td>&nbsp;</td></tr>' for x in lab.get('steps',[]))+'<tr><td>&#9744;</td><td>Checkpoint passed</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&#9744;</td><td>Reviewed by a colleague</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>']
+                b += [H3('Your notes: what I learned, what to do next'), '<table class="sheet notes"><tbody>'+''.join('<tr><td>&nbsp;</td></tr>' for _ in range(16))+'</tbody></table>']
             b += [figure(f, base) for f in lab.get('figures', [])]
             if lab.get('hint'): b.append(note('Hint', lab['hint']))
             if lab.get('caution'): b.append(note('Caution', lab['caution'], 'warn'))
@@ -154,6 +166,9 @@ def sections(s, base):
             if lab.get('reflection', True): b.append('<div class="optional"><h3>Reflection</h3><div class="lines"></div></div>')
             body.append((f'Unit {u}: {unit["title"]}', 'arabic', b, f'Lab {n}: {lab["title"]}'))
             sol = lab.get('solution')
+            if not sol and (lab.get('exercises') or lab.get('quiz')):
+                sol = {'intro':'Model answers. Your wording will differ; check the shape, not the words.','steps':[f'Exercise {i}: {a}' for i,(q,a) in enumerate(lab.get('exercises',[]),1)]+[f'Quick check {i}: {a}' for i,(q,a) in enumerate(lab.get('quiz',[]),1)]}
+                if lab.get('why'): sol['why']=lab['why']
             if sol:
                 toc += [row(f'sol{n}', f'Solution {n}: {lab["title"]}')]
                 b = [f'<span id="sol{n}"></span>' + opener(u, 'Solution', n, lab)]
@@ -299,7 +314,7 @@ def main():
              '.lines{background:repeating-linear-gradient(#fff 0 8.2mm,#b9cbb0 8.2mm 8.6mm,#fff 8.6mm 9mm)}main>.u{display:flex;gap:4mm;margin-top:5mm;border-bottom:2px solid #9be22d;padding-bottom:1.5mm}.u i{font-style:normal;color:#3f9b1f;font-weight:700;min-width:20mm}'
              '.run img{width:17mm;height:17mm}main>*{display:flow-root}main>table{display:table}main>ol,main>ul{display:block}'
              'caption{text-align:left;font-size:8.5pt;color:#4d5c68}.tocrow{display:flex;justify-content:space-between;padding:2mm 3mm 2mm 24mm;color:inherit;text-decoration:none;background:#f4faec;margin-top:1px}'
-             '.tocrow em{font-style:normal}figure img{display:block;max-width:100%;max-height:110mm;margin:auto}h2,h3{break-after:avoid}td{overflow-wrap:anywhere}')
+             '.tocrow em{font-style:normal}figure img{display:block;max-width:100%;max-height:110mm;margin:auto}h2,h3{break-after:avoid}td{overflow-wrap:anywhere}table.notes td{height:12mm;border-width:0 0 1px 0}table.sheet td{height:13mm;border:1px solid #b9c9a6}table.sheet th{border:1px solid #b9c9a6}')
     QSJS = QS_JS.replace('__Q__', json.dumps(s.get('quotes') or QUOTES, ensure_ascii=False)).replace('__S__', json.dumps(s.get('shlokas') or SHLOKAS, ensure_ascii=False))
     doc = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
            f'<title>{E(s["title"])} | SuccessLabs Academy</title><style>{fonts()}{CSS}{extra}</style></head><body><div id="book">{cover}</div>{tpls}<script class="keep">{QSJS}</script><script>{PAGINATE}</script></body></html>')
