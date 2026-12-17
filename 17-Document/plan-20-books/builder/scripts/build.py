@@ -293,7 +293,7 @@ def main():
              '.run img{width:17mm;height:17mm}main>*{display:flow-root}main>table{display:table}main>ol,main>ul{display:block}'
              'caption{text-align:left;font-size:8.5pt;color:#4d5c68}.tocrow{display:flex;justify-content:space-between;padding:2mm 3mm 2mm 24mm;color:inherit;text-decoration:none;background:#f4faec;margin-top:1px}'
              '.tocrow em{font-style:normal}figure img{display:block;max-width:100%;max-height:110mm;margin:auto}h2,h3{break-after:avoid}td{overflow-wrap:anywhere}')
-    QSJS = QS_JS.replace('__Q__', json.dumps(QUOTES, ensure_ascii=False)).replace('__S__', json.dumps(SHLOKAS, ensure_ascii=False))
+    QSJS = QS_JS.replace('__Q__', json.dumps(s.get('quotes') or QUOTES, ensure_ascii=False)).replace('__S__', json.dumps(s.get('shlokas') or SHLOKAS, ensure_ascii=False))
     doc = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
            f'<title>{E(s["title"])} | SuccessLabs Academy</title><style>{fonts()}{CSS}{extra}</style></head><body><div id="book">{cover}</div>{tpls}<script class="keep">{QSJS}</script><script>{PAGINATE}</script></body></html>')
     name = re.sub(r'[^A-Za-z0-9]+', '_', f'SLA {s["program"]} {s["title"]}').strip('_')

@@ -752,7 +752,7 @@
   "letter": {
    "title": "A note from the Founder",
    "paras": [
-    "Dear learner,",
+    "Dear Learner,",
     "Look at any great city and you will find a river beside it. The Nile, the Indus, the Ganga, the Tigris and the Yellow River did not just give water. They taught people to plan, to share, to trade and to settle. Civilization began where work learned to flow. Every enterprise today is a river of the same kind: orders, requests and decisions moving from hand to hand. Most of us stand on the bank and see only the splash of a single transaction. This book asks you to walk upstream and downstream, and to see the whole river.",
     "The sage sits by the water and does not fight it. He watches, he understands its nature, and then he acts with the least effort. A good consultant is the same: always in flow, never rushed, never stuck. Mihaly Csikszentmihalyi gave that state its modern name in his bestseller, Flow, and showed that people do their finest work when attention, skill and purpose meet. A process in flow and a person in flow are one idea seen from two sides.",
     "So this Flowbook is simple and direct. Map the process as it really is. Simplify it by removing what waits, repeats or only pleases the system. Accelerate it by letting the work carry itself. We discover and understand what already exists; we do not build a product. SAP is our worked example, and the method is product-agnostic, principle-oriented and evergreen, so it serves Microsoft, Google, Amazon or whatever you meet next. We revise it every six months.",
@@ -866,5 +866,262 @@
    ""
   ],
   "site": "successlabsacademy.com"
- }
+ },
+ "quotes": [
+  "The river never argues with the rock; it simply finds the way around.",
+  "Draw the work before you judge the worker.",
+  "A process is a promise kept, step by step, to someone waiting at the end.",
+  "Waiting is the most expensive step nobody wrote down.",
+  "What you cannot see, you cannot improve; so draw it.",
+  "Make the right way the shortest way.",
+  "Every handoff is a small bridge. Build it well or remove it.",
+  "Speed is what remains when waste has gone.",
+  "The best process feels like nothing at all.",
+  "Count the waits, not the efforts.",
+  "A tidy map of a broken process is still a broken process.",
+  "Ask the people who do the work; they have walked the river.",
+  "Simplify until a newcomer can explain it back to you.",
+  "Flow is attention, skill and purpose meeting in one place.",
+  "Calm hands move work faster than hurried ones.",
+  "Before you add a step, ask which one it replaces.",
+  "Measure first. Opinions are cheap and baselines are not.",
+  "A bottleneck is a teacher standing in plain sight.",
+  "Rework is the process telling you what it forgot.",
+  "Value is what the customer would gladly pay for; the rest is the cost of our habits.",
+  "Zoom out to the whole journey, then zoom in to the single wait.",
+  "One clear owner is worth ten committees.",
+  "The silo is not a wall; it is a window nobody opened.",
+  "Small, steady improvements run deeper than grand redesigns.",
+  "Let the work pull, and the pushing will stop.",
+  "Good flow is quiet, and its absence is loud.",
+  "The map is not the territory, but you cannot cross without one.",
+  "Stand where the work stands, and the answer will stand beside you.",
+  "Remove the friction and the talent will do the rest.",
+  "A pilot is a question asked in the smallest possible room.",
+  "Hold the gain: what is not checked slowly drifts back.",
+  "The customer sees the whole river, not your section of it.",
+  "Patience with people, impatience with waste.",
+  "Every sector has its own water, but the current obeys the same laws.",
+  "Clarity is the first speed-up.",
+  "Do less, in the right order, and the day lengthens.",
+  "Find where the work pools, and begin there.",
+  "An honest number is kinder than a comfortable story.",
+  "Teach the method, and the method will outlast the project.",
+  "Order in the process brings peace to the people.",
+  "When many hands touch one task, one mind must see the whole.",
+  "Learn the current before you build the dam.",
+  "What flows well is rarely noticed, and rarely forgotten.",
+  "Simple does not mean easy; it means someone did the hard thinking.",
+  "Care for the end user at every bend of the river.",
+  "The aim of a better process is a better day for someone.",
+  "Look upstream for the cause and downstream for the effect.",
+  "Ease is built; it does not happen by chance.",
+  "Share your map and watch the ideas multiply."
+ ],
+ "shlokas": [
+  [
+   "आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत्",
+   "āpūryamāṇam acala-pratiṣṭhaṃ samudram āpaḥ praviśanti yadvat",
+   "As waters enter the full and steady sea, so desires enter the calm mind.",
+   "Bhagavad Gita 2.70"
+  ],
+  [
+   "परोपकाराय वहन्ति नद्यः",
+   "paropakārāya vahanti nadyaḥ",
+   "Rivers flow for the good of others.",
+   "Subhashita"
+  ],
+  [
+   "आलस्यं हि मनुष्याणां शरीरस्थो महारिपुः",
+   "ālasyaṃ hi manuṣyāṇāṃ śarīrastho mahāripuḥ",
+   "Idleness is the great enemy that lives in the body.",
+   "Subhashita"
+  ],
+  [
+   "क्षणशः कणशश्चैव विद्यामर्थं च साधयेत्",
+   "kṣaṇaśaḥ kaṇaśaś caiva vidyām arthaṃ ca sādhayet",
+   "Gain knowledge and wealth moment by moment, grain by grain.",
+   "Subhashita"
+  ],
+  [
+   "उद्यमः साहसं धैर्यं बुद्धिः शक्तिः पराक्रमः",
+   "udyamaḥ sāhasaṃ dhairyaṃ buddhiḥ śaktiḥ parākramaḥ",
+   "Effort, courage, patience, wisdom, strength and valour: where these dwell, help follows.",
+   "Subhashita"
+  ],
+  [
+   "संगच्छध्वं संवदध्वं सं वो मनांसि जानताम्",
+   "saṃgacchadhvaṃ saṃvadadhvaṃ saṃ vo manāṃsi jānatām",
+   "Move together, speak together, let your minds be of one knowing.",
+   "Rigveda 10.191.2"
+  ],
+  [
+   "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+   "ā no bhadrāḥ kratavo yantu viśvataḥ",
+   "Let noble thoughts come to us from every side.",
+   "Rigveda 1.89.1"
+  ],
+  [
+   "एकं सद्विप्रा बहुधा वदन्ति",
+   "ekaṃ sad viprā bahudhā vadanti",
+   "The truth is one; the wise speak of it in many ways.",
+   "Rigveda 1.164.46"
+  ],
+  [
+   "पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते",
+   "pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam udacyate",
+   "That is whole, this is whole; from wholeness comes wholeness.",
+   "Isha Upanishad"
+  ],
+  [
+   "कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः",
+   "kurvann eveha karmāṇi jijīviṣec chataṃ samāḥ",
+   "Doing your work, may you wish to live a hundred years.",
+   "Isha Upanishad 2"
+  ],
+  [
+   "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः",
+   "yad yad ācarati śreṣṭhas tat tad evetaro janaḥ",
+   "Whatever the best person does, others follow.",
+   "Bhagavad Gita 3.21"
+  ],
+  [
+   "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु",
+   "yuktāhāra-vihārasya yukta-ceṣṭasya karmasu",
+   "For one balanced in food, rest and action, yoga ends sorrow.",
+   "Bhagavad Gita 6.17"
+  ],
+  [
+   "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता",
+   "yathā dīpo nivātastho neṅgate sopamā smṛtā",
+   "Like a lamp in a windless place, the steady mind does not flicker.",
+   "Bhagavad Gita 6.19"
+  ],
+  [
+   "न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति",
+   "na hi kalyāṇa-kṛt kaścid durgatiṃ tāta gacchati",
+   "One who does good never comes to a bad end.",
+   "Bhagavad Gita 6.40"
+  ],
+  [
+   "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ",
+   "sukha-duḥkhe same kṛtvā lābhālābhau jayājayau",
+   "Treat pleasure and pain, gain and loss, victory and defeat alike.",
+   "Bhagavad Gita 2.38"
+  ],
+  [
+   "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः",
+   "yatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanur-dharaḥ",
+   "Where the Lord of yoga and the archer stand together, there are fortune and victory.",
+   "Bhagavad Gita 18.78"
+  ],
+  [
+   "श्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञः परन्तप",
+   "śreyān dravyamayād yajñāj jñāna-yajñaḥ parantapa",
+   "The offering of knowledge is greater than any offering of things.",
+   "Bhagavad Gita 4.33"
+  ],
+  [
+   "सर्वं परवशं दुःखं सर्वमात्मवशं सुखम्",
+   "sarvaṃ paravaśaṃ duḥkhaṃ sarvam ātmavaśaṃ sukham",
+   "All that depends on others is sorrow; all within one's own control is joy.",
+   "Manusmriti 4.160"
+  ],
+  [
+   "सत्यं ब्रूयात्प्रियं ब्रूयात्",
+   "satyaṃ brūyāt priyaṃ brūyāt",
+   "Speak the truth, and speak it kindly.",
+   "Manusmriti 4.138"
+  ],
+  [
+   "धर्मो रक्षति रक्षितः",
+   "dharmo rakṣati rakṣitaḥ",
+   "Righteousness protects those who protect it.",
+   "Manusmriti 8.15"
+  ],
+  [
+   "स्वदेशे पूज्यते राजा विद्वान्सर्वत्र पूज्यते",
+   "svadeśe pūjyate rājā vidvān sarvatra pūjyate",
+   "A king is honoured at home; a learned person everywhere.",
+   "Subhashita"
+  ],
+  [
+   "ज्ञानं भारः क्रियां विना",
+   "jñānaṃ bhāraḥ kriyāṃ vinā",
+   "Knowledge without action is only a burden.",
+   "Subhashita"
+  ],
+  [
+   "शनैः पन्थाः शनैः कन्था शनैः पर्वतलङ्घनम्",
+   "śanaiḥ panthāḥ śanaiḥ kanthā śanaiḥ parvata-laṅghanam",
+   "Slowly the road, slowly the cloth, slowly the mountain is crossed.",
+   "Subhashita"
+  ],
+  [
+   "कालः पचति भूतानि कालः संहरते प्रजाः",
+   "kālaḥ pacati bhūtāni kālaḥ saṃharate prajāḥ",
+   "Time ripens all beings; time gathers them in.",
+   "Mahabharata"
+  ],
+  [
+   "शरीरमाद्यं खलु धर्मसाधनम्",
+   "śarīram ādyaṃ khalu dharma-sādhanam",
+   "The body is the first instrument of all good work.",
+   "Kumarasambhava 5.33"
+  ],
+  [
+   "तत्त्वमसि",
+   "tat tvam asi",
+   "You are That.",
+   "Chandogya Upanishad"
+  ],
+  [
+   "मा गृधः कस्यस्विद्धनम्",
+   "mā gṛdhaḥ kasya svid dhanam",
+   "Do not covet what belongs to another.",
+   "Isha Upanishad 1"
+  ],
+  [
+   "चरन्वै मधु विन्दति चरन्स्वादुमुदुम्बरम्",
+   "caran vai madhu vindati caran svādum udumbaram",
+   "The one who keeps moving finds honey and sweet fruit.",
+   "Aitareya Brahmana"
+  ],
+  [
+   "अलसस्य कुतो विद्या अविद्यस्य कुतो धनम्",
+   "alasasya kuto vidyā avidyasya kuto dhanam",
+   "How can the idle learn, and how can the unlearned prosper?",
+   "Subhashita"
+  ],
+  [
+   "यथा खनन्खनित्रेण नरो वार्यधिगच्छति",
+   "yathā khanan khanitreṇa naro vāry adhigacchati",
+   "As a digger reaches water with a spade, so a student reaches knowledge by service.",
+   "Manusmriti 2.218"
+  ],
+  [
+   "नास्त्युद्यमसमो बन्धुः कुर्वाणो नावसीदति",
+   "nāsty udyama-samo bandhuḥ kurvāṇo nāvasīdati",
+   "There is no friend like effort; one who strives does not fall.",
+   "Subhashita"
+  ],
+  [
+   "सन्तोषं परमास्थाय सुखार्थी संयतो भवेत्",
+   "santoṣaṃ param āsthāya sukhārthī saṃyato bhavet",
+   "One who seeks happiness should hold contentment and restraint.",
+   "Manusmriti 4.12"
+  ],
+  [
+   "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः",
+   "nainaṃ chindanti śastrāṇi nainaṃ dahati pāvakaḥ",
+   "Weapons do not cut the self, nor does fire burn it.",
+   "Bhagavad Gita 2.23"
+  ],
+  [
+   "शुभं करोति कल्याणम्",
+   "śubhaṃ karoti kalyāṇam",
+   "Auspicious action brings well-being.",
+   "Prayer"
+  ]
+ ]
 }
