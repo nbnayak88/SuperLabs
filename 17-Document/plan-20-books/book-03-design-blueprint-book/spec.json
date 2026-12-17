@@ -1,0 +1,1075 @@
+{
+ "program": "Workshop",
+ "title": "Design Blueprint Book",
+ "subtitle": "See the whole enterprise before you design a single part.",
+ "code": "SLA-20B-03",
+ "version": "1H.2027",
+ "duration": "Self-paced field book",
+ "summary": "The Design Blueprint Book is the signature book of the Strategy and Architecture Lab. It is about understanding the architecture of enterprises that already exist, designing a clear target state and refining it step by step. It is not about building a product. SAP is used as the worked example, for instance a capability map and a clean-core decision for SAP S/4HANA, with SAP LeanIX as one example of architecture tooling, but the book is product-agnostic, principle-oriented and evergreen: the same method works for Microsoft, Google, Amazon or any other product. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Architecture Tour, Design Day and Design Week) are coming soon, and will be built one by one in the coming days.",
+ "outcomes": [
+  "Read a blueprint and see the business, data, application and technology layers.",
+  "Build a capability map and write decisions down as short decision records.",
+  "Model the current state, design the target state and assess the gaps.",
+  "Plan a roadmap in safe transition states and govern it with review.",
+  "See how the same architecture pattern appears across the 11 GICS sectors."
+ ],
+ "agenda": [
+  [
+   "1",
+   "Start here",
+   "45 min"
+  ],
+  [
+   "2",
+   "Core concepts",
+   "2 hours"
+  ],
+  [
+   "3",
+   "The Blueprint method",
+   "3 hours"
+  ],
+  [
+   "4",
+   "Tools, templates and practice",
+   "1 hour"
+  ],
+  [
+   "5",
+   "Industry lens",
+   "2 hours"
+  ],
+  [
+   "6",
+   "Global benchmarks",
+   "1 hour"
+  ]
+ ],
+ "prerequisites": [
+  "No special tools or system access. Paper, a pen and one real enterprise you know are enough.",
+  "SAP is the worked example. You can substitute any product or platform you want to understand."
+ ],
+ "bring": [
+  "Printed or digital Blueprint Book, a pen, plain paper, sticky notes, one enterprise or team you know well and a colleague as practice partner."
+ ],
+ "next7": [
+  "Complete Start here and draw your first one-page architecture."
+ ],
+ "next30": [
+  "Finish the Blueprint method on one real area: current state, target state, gaps, roadmap and review.",
+  "File three decision records and share the capability map with a colleague.",
+  "Watch for the Architecture Tour, Design Day and Design Week, coming soon."
+ ],
+ "blocked": [],
+ "units": [
+  {
+   "title": "Start here",
+   "practice": {
+    "aff": "I look wide before I look deep.",
+    "vis": "See a calm page where a whole enterprise fits on one sheet.",
+    "gra": "I am thankful for the chance to design something that lasts.",
+    "int": "Today I will draw one enterprise as four simple boxes."
+   },
+   "labs": [
+    {
+     "title": "What an architect does",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "say what an architect does, and what an architect does not do.",
+     "steps": [
+      "Choose one existing enterprise or team you know.",
+      "Write three decisions that shape it for years, not weeks.",
+      "Mark who makes each decision today.",
+      "Write one sentence on how an architect would help."
+     ],
+     "checkpoint": [
+      "Three long-lived decisions and one helpful sentence are written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "How to read a blueprint",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "read an architecture diagram and find its layers, boxes and lines.",
+     "steps": [
+      "Open any simple architecture diagram.",
+      "Name what each box is and what each line means.",
+      "Find the legend, the layer names and the date.",
+      "Write one question the diagram does not answer."
+     ],
+     "checkpoint": [
+      "You can explain each box and line, and you hold one open question."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Your first one-page architecture",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "draw a whole enterprise area on a single page.",
+     "steps": [
+      "Pick one area, for example order handling.",
+      "Draw four rows: business, data, application and technology.",
+      "Place two or three boxes in each row.",
+      "Show the main flow with arrows and add a title and date."
+     ],
+     "checkpoint": [
+      "One page shows four layers, a flow and a title."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Core concepts",
+   "practice": {
+    "aff": "I can hold a large design by taking one layer at a time.",
+    "vis": "See the layers stacked clearly, each one lit from the one above.",
+    "gra": "I am thankful for the thinkers who gave us shared words for design.",
+    "int": "Today I will write one principle and one reason behind it."
+   },
+   "labs": [
+    {
+     "title": "Capability maps",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "describe what an enterprise can do, apart from how it does it.",
+     "steps": [
+      "List ten things the enterprise must be able to do, in nouns.",
+      "Group them into four or five areas.",
+      "Mark three as strong, ordinary or weak.",
+      "Check that no capability is named after a system."
+     ],
+     "checkpoint": [
+      "A one-page capability map with strengths marked, no system names inside."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Business, data, application and technology layers",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "tell the four layers apart and link them.",
+     "steps": [
+      "Read the four layers in Table 1.",
+      "Pick one capability from your map.",
+      "Write what data it needs, which application supports it and what technology runs it.",
+      "Mark where the link between layers is weak."
+     ],
+     "checkpoint": [
+      "One capability is traced through all four layers."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false,
+     "tables": [
+      {
+       "caption": "Table 1: Four architecture layers.",
+       "head": [
+        "Layer",
+        "Question it answers",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Business",
+         "What does the enterprise do?",
+         "Process customer orders"
+        ],
+        [
+         "Data",
+         "What does it know?",
+         "Customer, product, order"
+        ],
+        [
+         "Application",
+         "What software helps?",
+         "An ERP such as SAP S/4HANA"
+        ],
+        [
+         "Technology",
+         "What does it run on?",
+         "Cloud platform, network, identity"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Principles and decisions (ADRs)",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "write a decision so that the reason outlives the meeting.",
+     "steps": [
+      "Pick one real decision, such as buy or build.",
+      "Write the context in two lines.",
+      "List two options and the trade-off of each.",
+      "Write the decision, the reason and the date."
+     ],
+     "checkpoint": [
+      "One decision record is complete and readable on its own."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Architecture views and viewpoints",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "show the same system to different readers with different views.",
+     "steps": [
+      "Name three readers: executive, builder and operator.",
+      "Write the one question each reader asks.",
+      "Pick the diagram that answers each question.",
+      "Note what you leave out of each view, on purpose."
+     ],
+     "checkpoint": [
+      "Three readers each have one question and one matching view."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Clean core and extensibility",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "keep the standard product clean and extend it at the edges.",
+     "steps": [
+      "Pick one product, for example SAP S/4HANA.",
+      "List three needs that the standard product does not meet.",
+      "For each, decide: configure, extend at the edge or rethink the need.",
+      "Write why the core stays unchanged."
+     ],
+     "checkpoint": [
+      "Each need has a decision, and the reason for a clean core is written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Roadmaps and transition states",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "move to the target in safe steps.",
+     "steps": [
+      "Draw today and the target on a page.",
+      "Add two stable stops in between.",
+      "Write what is true at each stop.",
+      "Mark the riskiest step and how you would reverse it."
+     ],
+     "checkpoint": [
+      "A roadmap with two safe transition states and one marked risk."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "The Blueprint method",
+   "practice": {
+    "aff": "I draw, I decide, I refine, and I do it with others.",
+    "vis": "See the team around one page, each pointing at the same box and smiling.",
+    "gra": "I am thankful for every colleague who explained how the system really works.",
+    "int": "Today I will write down one decision and one reason."
+   },
+   "labs": [
+    {
+     "title": "Frame the strategy and drivers",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "start from why the enterprise needs to change.",
+     "steps": [
+      "Write the top three business drivers in plain words.",
+      "Link each driver to one capability on your map.",
+      "Write one measure of success for each.",
+      "Share the page with the sponsor and note edits."
+     ],
+     "checkpoint": [
+      "Three drivers, their capabilities and measures are agreed."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Model the current state",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "draw what exists today, honestly.",
+     "steps": [
+      "List the systems and teams in your area.",
+      "Place them on the four layers.",
+      "Draw the main flows and mark manual steps.",
+      "Ask the people who run it to correct the page."
+     ],
+     "checkpoint": [
+      "The current-state page is corrected by the people who run it."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Design the target state",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "draw the future that serves the drivers.",
+     "steps": [
+      "Start from the capability map, not from the systems.",
+      "Choose the simplest set of applications that supports it.",
+      "Draw the target on the four layers.",
+      "Write the three principles that shaped it."
+     ],
+     "checkpoint": [
+      "A target-state page with three principles is drawn."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Assess gaps and options",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "compare today with the target and weigh the ways across.",
+     "steps": [
+      "List the gaps between the two pages.",
+      "For the largest gap, write two or three options.",
+      "Score each option for fit, risk and effort.",
+      "Record the choice as a decision."
+     ],
+     "checkpoint": [
+      "The largest gap has scored options and a recorded choice."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Plan the roadmap",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "turn the chosen options into ordered steps.",
+     "steps": [
+      "List the steps and their dependencies.",
+      "Group them into three waves.",
+      "Name an owner and a measure for each wave.",
+      "Mark the earliest visible win."
+     ],
+     "checkpoint": [
+      "Three waves with owners, measures and one early win."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Govern with review boards",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "keep the design on course with light, regular review.",
+     "steps": [
+      "Write what a project must show the board.",
+      "Agree who sits on the board and how often it meets.",
+      "Write three questions every review asks.",
+      "Define when an exception is allowed."
+     ],
+     "checkpoint": [
+      "A one-page review routine is written and shared."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Tools, templates and practice",
+   "practice": {
+    "aff": "Good tools in steady hands make clear designs.",
+    "vis": "See your canvases filled in, dated and shared, each one understood by a stranger.",
+    "gra": "I am thankful for simple canvases that anyone can pick up.",
+    "int": "Today I will complete one template from start to finish."
+   },
+   "labs": [
+    {
+     "title": "Capability map canvas",
+     "time": "25 min",
+     "level": "Applied",
+     "team": "Pairs",
+     "goal": "practise filling a capability map from a real area.",
+     "steps": [
+      "Open the canvas.",
+      "Write ten capabilities as nouns.",
+      "Group and colour them by strength.",
+      "Swap with a partner and ask them to find one missing capability."
+     ],
+     "checkpoint": [
+      "Your partner reads the map and finds nothing unclear."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Architecture decision record template",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "practise writing a decision record.",
+     "steps": [
+      "Print or open the template.",
+      "Fill in context, options, decision and consequences.",
+      "Add the date and the people consulted.",
+      "Ask a colleague to read it without help from you."
+     ],
+     "checkpoint": [
+      "A colleague understands the decision and its reason."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Target-state diagram starter",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "start a target-state diagram on four layers.",
+     "steps": [
+      "Open the starter page with four empty rows.",
+      "Place boxes for the capabilities that matter most.",
+      "Draw only the flows that serve the drivers.",
+      "Add a legend and a date."
+     ],
+     "checkpoint": [
+      "A clean target-state page with a legend and a date."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Industry lens: all 11 sectors",
+   "practice": {
+    "aff": "The same design thinking can serve a patient, a customer or a city.",
+    "vis": "See one set of layers repeated in a hospital, a bank and a power grid.",
+    "gra": "I am thankful for the people in every sector who keep daily life running.",
+    "int": "Today I will carry one design idea from one sector into another."
+   },
+   "labs": [
+    {
+     "title": "Energy: asset and grid platforms",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how asset, grid and field data join into one platform view.",
+     "steps": [
+      "Pick one asset class, such as substations or pipelines.",
+      "Draw its business, data, application and technology layers.",
+      "Mark where field data stays outside the main system.",
+      "Name the architecture decision that would unify it."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Materials: plant and batch data backbone",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how plant, quality and supply data fit together.",
+     "steps": [
+      "Pick one plant that makes a chemical, metal or packaging product.",
+      "Draw capabilities from raw input to release.",
+      "Mark where batch and quality data live in different places.",
+      "Note one standard that would connect them."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industrials: smart manufacturing",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how machines, planning and quality fit in one design.",
+     "steps": [
+      "Pick one production line.",
+      "Draw the shop-floor, planning and enterprise layers.",
+      "Mark the interface between machine data and enterprise systems.",
+      "Name one clean-core decision for the planning system."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Discretionary: omnichannel",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how stores, web and logistics share one customer view.",
+     "steps": [
+      "Pick one brand with stores and an online shop.",
+      "List the capabilities: catalogue, order, stock and customer.",
+      "Mark which channel holds each one today.",
+      "Draw one target view with a single customer and stock source."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Staples: demand to shelf backbone",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how forecast, supply and shelf data connect.",
+     "steps": [
+      "Pick one fast-moving product.",
+      "Draw capabilities from forecast to shelf replenishment.",
+      "Mark data that arrives late or by hand.",
+      "Name the one decision that shortens the loop."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Health Care: connected patient data",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how patient data moves across clinic, lab and billing.",
+     "steps": [
+      "Pick one patient journey.",
+      "Place records, lab, imaging and billing on the data layer.",
+      "Mark where patient identity can break.",
+      "Write one principle on privacy and one on access."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Financials: core banking modernization",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a core system is replaced in safe steps.",
+     "steps": [
+      "Pick one product, such as savings accounts.",
+      "Draw the capabilities and the current core.",
+      "Plan two transition states with the old and the new side by side.",
+      "Mark the one step that must be reversible."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Information Technology: platform strategy",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a platform serves many teams without becoming a bottleneck.",
+     "steps": [
+      "Pick one internal platform, such as identity or data.",
+      "List its consumers and what each needs.",
+      "Mark where teams work around it.",
+      "Write one principle on self-service and one on standards."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Communication Services: network and subscriber platforms",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how network, product and billing systems fit together.",
+     "steps": [
+      "Pick one service, such as mobile or broadband.",
+      "Draw the network, order and billing capabilities.",
+      "Mark where a customer change touches many systems.",
+      "Name a decision to reduce that spread."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Utilities: grid and customer systems",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how grid operations and customer systems share information.",
+     "steps": [
+      "Pick one outage or connection journey.",
+      "Draw control room, field and customer layers.",
+      "Mark where information is re-typed.",
+      "Name one interface to make standard."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Real Estate: property and asset platforms",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how leasing, maintenance and finance share one property view.",
+     "steps": [
+      "Pick one commercial property.",
+      "List capabilities: leasing, maintenance, billing and reporting.",
+      "Mark where each lives today.",
+      "Draw a target with one property record."
+     ],
+     "checkpoint": [
+      "One area is drawn on four layers, a weak link is marked and a design decision is named, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Global benchmarks",
+   "practice": {
+    "aff": "I learn from the masters and then make it my own.",
+    "vis": "See yourself reading a published framework and noting one idea to apply.",
+    "gra": "I am thankful for those who publish what they learn.",
+    "int": "Today I will separate a claim from its evidence."
+   },
+   "labs": [
+    {
+     "title": "Companies to study",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "learn how leading companies describe their architecture practice.",
+     "steps": [
+      "Pick one: SAP, Microsoft, Amazon Web Services or Siemens.",
+      "Read one public architecture guide or framework from it.",
+      "Separate the claim from the evidence.",
+      "Write one practice you could reuse. Verify current details before you rely on them."
+     ],
+     "checkpoint": [
+      "One lesson is written and the claim and evidence are separated."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industries to benchmark",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "compare one architecture question across two industries.",
+     "steps": [
+      "Pick two: Financials, Energy or Industrials.",
+      "Compare how each handles one capability, such as asset or customer data.",
+      "Note one rule that limits design in each.",
+      "Write one lesson that carries over."
+     ],
+     "checkpoint": [
+      "One carry-over lesson is written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Institutions to follow",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "find trusted references for architecture work.",
+     "steps": [
+      "Pick one: MIT Sloan CISR, Carnegie Mellon SEI, TU Delft or The Open Group.",
+      "Find one public paper, standard or guide.",
+      "Write what it says in two sentences, in your own words.",
+      "Note how you would use it in your next blueprint."
+     ],
+     "checkpoint": [
+      "A reference is chosen and summarised in two sentences."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "aff": "I see the whole before I shape the part, and my designs make the future easier to change.",
+  "vis": "See yourself at a wall, one clear page in front of you, a team nodding as the layers line up.",
+  "gra": "I am thankful for the architects and builders whose careful work I stand upon.",
+  "int": "Today I will draw one layer of one system and name the decision behind it."
+ },
+ "tagline": "Understand. Architect. Refine.",
+ "front": {
+  "letter": {
+   "title": "A note from the Founder",
+   "paras": [
+    "Dear Learner,",
+    "Before there was a city, someone looked at an empty plain and saw streets, wells and homes that did not yet exist. That act of seeing the whole before the part is the oldest form of architecture, and it is the quietest form of leadership. An enterprise is a city built by many hands over many years. Without a plan, it grows by accident. With a plan, it grows by intention.",
+    "The architect does not hold the hammer. The architect holds the picture, and asks: what must this place be able to do, who will live here, and how will it change when we are gone? That is the discipline of the Strategy and Architecture Lab: understand what exists, architect what could be, and refine it with patience.",
+    "This Blueprint Book is a companion for that practice. We are not building a product here. We study enterprises and products that already exist, and draw clearer futures for them. SAP is our worked example because it is a leading product and a rich one to study. The method is product-agnostic, principle-oriented and evergreen, so it serves Microsoft, Google, Amazon or whatever you meet next. We revise it every six months.",
+    "This is what we mean by Architecting Experiences for a Better World: a well-drawn design lets a clinic reach a patient faster, a grid keep the lights on and a bank serve a village. Good structure is a form of kindness.",
+    "Begin each session in stillness. Draw with your own hands. Write your decisions down. And share your blueprint, so that others may build well upon it.",
+    "With gratitude, and faith in you,"
+   ],
+   "name": "Dr. Niladri Bihari Nayak",
+   "role": "Founder and Enterprise Architect, SuccessLabs Academy",
+   "photo": "founder.png"
+  },
+  "maximize": {
+   "title": "How to get the most from this book",
+   "intro": "This is a working book, not a reading book. These eight habits will return the most for the time you give it.",
+   "items": [
+    [
+     "Set your intent first",
+     "Complete the \"This Book Belongs To\" page before anything else. A goal written in your own hand pulls you forward."
+    ],
+    [
+     "Open with the daily practice",
+     "Say your affirmation, visualization, gratitude and intent aloud. It takes one minute and sets the tone for the work."
+    ],
+    [
+     "Follow the rhythm: Understand, Architect, Refine",
+     "Understand what exists today. Architect a clearer target. Refine it through gaps, options and review."
+    ],
+    [
+     "Take one lab at a time",
+     "Finish the checkpoint before you move on. Small, complete steps beat long, rushed ones."
+    ],
+    [
+     "Work on one real area",
+     "Use the same enterprise area through the Blueprint method, so each lab builds on the last."
+    ],
+    [
+     "Draw on paper first",
+     "A pen and a blank page think faster than any tool. Move to software once the idea is clear."
+    ],
+    [
+     "Write decisions down",
+     "A short decision record saves hours of argument later, and teaches the next person."
+    ],
+    [
+     "Share your blueprint",
+     "Show your one-page architecture to a colleague. Teaching it once makes it yours."
+    ]
+   ]
+  },
+  "personal": {
+   "title": "This book belongs to",
+   "intro": "Take three slow breaths and settle. What you write on this page is a promise to yourself. Write it with a calm mind and an open heart.",
+   "fields": [
+    [
+     "Name",
+     "",
+     1
+    ],
+    [
+     "Address",
+     "",
+     2
+    ],
+    [
+     "My goal",
+     "What do I wish to become or achieve by the end of this book?",
+     2
+    ],
+    [
+     "My affirmation",
+     "Write it in the present tense: \"I am...\"",
+     1
+    ],
+    [
+     "My visualization",
+     "See it as already done. Where are you, what do you see, how do you feel?",
+     2
+    ],
+    [
+     "My gratitude",
+     "I am thankful for...",
+     1
+    ],
+    [
+     "My intention",
+     "With a calm mind, I intend to...",
+     2
+    ],
+    [
+     "Date and signature",
+     "",
+     1
+    ]
+   ],
+   "close": "May your effort be steady and your heart at peace."
+  }
+ },
+ "back": {
+  "tag": "ARCHITECTING EXPERIENCES FOR A BETTER WORLD",
+  "mission": [
+   "Whole",
+   "Principled",
+   "Visionary"
+  ],
+  "quote": "A blueprint is a promise about tomorrow, drawn clearly enough that today can keep it.",
+  "quote_by": "Strategy and Architecture Lab",
+  "fields": [
+   "Name",
+   "Phone",
+   "Address",
+   ""
+  ],
+  "site": "successlabsacademy.com"
+ },
+ "quotes": [
+  "See the whole before you shape the part.",
+  "A blueprint is a promise about tomorrow, drawn clearly enough that today can keep it.",
+  "Architecture is the art of deciding what not to decide yet.",
+  "Name the capability before you buy the tool.",
+  "A diagram is a conversation you can hold in your hand.",
+  "Principles are decisions made in advance, with a calm mind.",
+  "Every system is an argument about what matters.",
+  "Draw the layers: what the business does, what it knows, what runs it.",
+  "Good structure feels like freedom, not restriction.",
+  "Strategy picks the destination; architecture builds the road.",
+  "The clean core is a discipline of saying no kindly.",
+  "Write the decision down, and the reason will outlive the meeting.",
+  "A roadmap is a series of safe steps toward a bold place.",
+  "Complexity grows quietly; simplicity must be chosen each day.",
+  "Ask what the enterprise must be able to do, not what it owns.",
+  "The target state is a direction, not a destination you can photograph.",
+  "Make the future easy to change.",
+  "One page that everyone understands beats fifty that no one reads.",
+  "Model the present honestly, or the future will inherit its lies.",
+  "Gaps are not failures; they are the work, made visible.",
+  "An option you have not named is a decision you did not make.",
+  "Governance is care, applied early.",
+  "Standards are the trellis on which creativity climbs.",
+  "Seen from the right height, every tangle has a pattern.",
+  "Build for the next five years and let the next fifty look after themselves.",
+  "Respect the legacy; it kept the lights on while you planned.",
+  "Designing is listening, with a pencil.",
+  "The best architects leave room for those who come next.",
+  "Trade-offs are the architect's native language.",
+  "Draw the line where change should be cheap.",
+  "What you connect carefully, you can replace gracefully.",
+  "A view is a kindness to the reader who has a single question.",
+  "Alignment is built in rooms, not in documents.",
+  "Let drivers lead and technology follow.",
+  "The map of capabilities outlives the map of systems.",
+  "Simple interfaces are signs of clear thinking.",
+  "A good decision record is a letter to your future colleague.",
+  "Between strategy and delivery stands a bridge called design.",
+  "Order is a gift you give to every team that follows.",
+  "To architect is to take responsibility for the long view.",
+  "Patience in the plan saves panic in the build.",
+  "Name the principle and the argument ends sooner.",
+  "Look for what must stay still, so everything else can move.",
+  "Evolution beats revolution when the foundation is sound.",
+  "The right abstraction is a small mercy.",
+  "Every enterprise is a city; plan the streets before the buildings.",
+  "Calm hands draw straight lines.",
+  "A future-state diagram is a hope with a legend.",
+  "Share the blueprint and the building will have many friends."
+ ],
+ "shlokas": [
+  [
+   "तमेव विदित्वाति मृत्युमेति नान्यः पन्था विद्यतेऽयनाय",
+   "tam eva viditvāti mṛtyum eti nānyaḥ panthā vidyate 'yanāya",
+   "Knowing That alone one crosses beyond death; there is no other path.",
+   "Shvetashvatara Upanishad 3.8"
+  ],
+  [
+   "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः",
+   "mātrā-sparśās tu kaunteya śītoṣṇa-sukha-duḥkha-dāḥ",
+   "Contacts with the senses bring heat and cold, pleasure and pain.",
+   "Bhagavad Gita 2.14"
+  ],
+  [
+   "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय",
+   "yoga-sthaḥ kuru karmāṇi saṅgaṃ tyaktvā dhanañjaya",
+   "Established in yoga, perform your actions, letting go of attachment.",
+   "Bhagavad Gita 2.48"
+  ],
+  [
+   "तस्मादसक्तः सततं कार्यं कर्म समाचर",
+   "tasmād asaktaḥ satataṃ kāryaṃ karma samācara",
+   "Therefore, without attachment, always do the work that is to be done.",
+   "Bhagavad Gita 3.19"
+  ],
+  [
+   "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः",
+   "bandhur ātmātmanas tasya yenātmaivātmanā jitaḥ",
+   "The self is a friend to one who has mastered it by the self.",
+   "Bhagavad Gita 6.6"
+  ],
+  [
+   "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्",
+   "yato yato niścarati manaś cañcalam asthiram",
+   "Wherever the restless mind wanders, bring it back to the self.",
+   "Bhagavad Gita 6.26"
+  ],
+  [
+   "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च",
+   "adveṣṭā sarva-bhūtānāṃ maitraḥ karuṇa eva ca",
+   "Free from hatred toward all beings, friendly and compassionate.",
+   "Bhagavad Gita 12.13"
+  ],
+  [
+   "स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः",
+   "sve sve karmaṇy abhirataḥ saṃsiddhiṃ labhate naraḥ",
+   "Devoted to their own work, people reach perfection.",
+   "Bhagavad Gita 18.46"
+  ],
+  [
+   "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्",
+   "anudvega-karaṃ vākyaṃ satyaṃ priya-hitaṃ ca yat",
+   "Speech that does not disturb, and is true, kind and helpful.",
+   "Bhagavad Gita 17.15"
+  ],
+  [
+   "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि",
+   "vidyā-vinaya-sampanne brāhmaṇe gavi hastini",
+   "The wise see with equal eyes the learned, the cow and the elephant.",
+   "Bhagavad Gita 5.18"
+  ],
+  [
+   "मातृदेवो भव पितृदेवो भव आचार्यदेवो भव",
+   "mātṛ-devo bhava pitṛ-devo bhava ācārya-devo bhava",
+   "Honour your mother, your father and your teacher.",
+   "Taittiriya Upanishad 1.11"
+  ],
+  [
+   "यस्य नास्ति स्वयं प्रज्ञा शास्त्रं तस्य करोति किम्",
+   "yasya nāsti svayaṃ prajñā śāstraṃ tasya karoti kim",
+   "What can the scripture do for one who has no judgment of their own?",
+   "Subhashita"
+  ],
+  [
+   "विद्या मित्रं प्रवासेषु भार्या मित्रं गृहेषु च",
+   "vidyā mitraṃ pravāseṣu bhāryā mitraṃ gṛheṣu ca",
+   "Knowledge is a friend on a journey; a spouse is a friend at home.",
+   "Subhashita"
+  ],
+  [
+   "उत्साहो बलवानार्य नास्त्युत्साहात्परं बलम्",
+   "utsāho balavān ārya nāsty utsāhāt paraṃ balam",
+   "Enthusiasm is strength; nothing is stronger than enthusiasm.",
+   "Ramayana"
+  ],
+  [
+   "सा विद्या या विमुक्तये",
+   "sā vidyā yā vimuktaye",
+   "That is true knowledge which sets us free.",
+   "Vishnu Purana"
+  ],
+  [
+   "भद्रं कर्णेभिः शृणुयाम देवाः",
+   "bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ",
+   "May we hear what is good with our ears.",
+   "Rigveda 1.89.8"
+  ],
+  [
+   "यथा शिखा मयूराणां नागानां मणयो यथा",
+   "yathā śikhā mayūrāṇāṃ nāgānāṃ maṇayo yathā",
+   "As the crest on a peacock, as the jewel on a serpent, so is mathematics atop the sciences.",
+   "Vedanga Jyotisha"
+  ],
+  [
+   "सत्सङ्गत्वे निस्सङ्गत्वं निस्सङ्गत्वे निर्मोहत्वम्",
+   "sat-saṅgatve nissaṅgatvaṃ nissaṅgatve nirmohatvam",
+   "Good company brings detachment, and detachment brings freedom from delusion.",
+   "Bhaja Govindam"
+  ],
+  [
+   "उपदेशो हि मूर्खाणां प्रकोपाय न शान्तये",
+   "upadeśo hi mūrkhāṇāṃ prakopāya na śāntaye",
+   "Advice given to the foolish stirs anger, not peace.",
+   "Panchatantra"
+  ],
+  [
+   "शतहस्त समाहर सहस्रहस्त सं किर",
+   "śata-hasta samāhara sahasra-hasta saṃ kira",
+   "Gather with a hundred hands, and give with a thousand.",
+   "Atharvaveda 3.24.5"
+  ],
+  [
+   "कर्मणा बध्यते जन्तुर्विद्यया च विमुच्यते",
+   "karmaṇā badhyate jantur vidyayā ca vimucyate",
+   "By action a being is bound; by knowledge it is freed.",
+   "Mahabharata"
+  ],
+  [
+   "अमन्त्रमक्षरं नास्ति नास्ति मूलमनौषधम्",
+   "amantram akṣaraṃ nāsti nāsti mūlam anauṣadham",
+   "No letter is without a mantra, no root without a medicine; the rare one is who joins them.",
+   "Subhashita"
+  ],
+  [
+   "पुस्तकस्था तु या विद्या परहस्तगतं धनम्",
+   "pustaka-sthā tu yā vidyā para-hasta-gataṃ dhanam",
+   "Knowledge that stays in a book, and wealth in another's hand, are of no use when needed.",
+   "Subhashita"
+  ],
+  [
+   "गुरुर्ब्रह्मा गुरुर्विष्णुर्गुरुर्देवो महेश्वरः",
+   "gurur brahmā gurur viṣṇur gurur devo maheśvaraḥ",
+   "The teacher is creator, preserver and transformer.",
+   "Guru Stotra"
+  ],
+  [
+   "काकचेष्टा बकध्यानं श्वाननिद्रा तथैव च",
+   "kāka-ceṣṭā baka-dhyānaṃ śvāna-nidrā tathaiva ca",
+   "The student's marks: a crow's effort, a heron's focus and a dog's light sleep.",
+   "Subhashita"
+  ],
+  [
+   "अन्नं ब्रह्मेति व्यजानात्",
+   "annaṃ brahmeti vyajānāt",
+   "He knew that food is Brahman.",
+   "Taittiriya Upanishad 3.2"
+  ]
+ ]
+}
