@@ -4,10 +4,13 @@
  "subtitle": "Operate with calm. Every task, trigger and fix written down.",
  "code": "SLA-20B-04",
  "version": "1H.2027",
- "duration": "Self-paced runbook",
- "summary": "The Runbook is the signature book of the Operations Optimization Lab. It is about running the products and services that already exist: writing down each task, trigger and fix so that anyone on the team can operate with calm. It is not about building a product. SAP is used as the worked example, for instance a nightly batch job and a month-end close in SAP S/4HANA, with SAP Cloud ALM as one example of monitoring tooling, but the book is product-agnostic, principle-oriented and evergreen: the same method works for Microsoft, Google, Amazon or any other product. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Operations Tour, Uptime Day and Run Week) are coming soon, and will be built one by one in the coming days.",
+ "duration": "About 20 hours, self-paced",
+ "summary": "The Runbook is the signature book of the Operations Optimization Lab. It is about running the products and services that already exist: writing down each task, trigger and fix so that anyone on the team can operate with calm. It covers both sides of the work: the admin side (set-up, access, triggers, alerts) and the operations side (running, checking, escalating and improving), with simulation and practice in every lab, in about 20 hours. It is not about building a product. SAP is used as the worked example, for instance a nightly batch job and a month-end close in SAP S/4HANA, with SAP Cloud ALM as one example of monitoring tooling, but the book is product-agnostic, principle-oriented and evergreen: the same method works for Microsoft, Google, Amazon or any other product. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Operations Tour, Uptime Day and Run Week) are coming soon, and will be built one by one in the coming days.",
  "outcomes": [
-  "Write a standard operating procedure with a trigger, an owner, numbered steps and expected results.",
+  "Set up and administer a service: roles, access, triggers, alerts and templates.",
+  "Run it day to day: who does what, the checks, and what to do when it fails.",
+  "Execute any process end to end with a standard operating procedure: trigger, owner, numbered steps and expected results.",
+  "Practise by simulation: click through each process on paper, answer practice exercises and plan role training.",
   "Set service levels, monitoring and alerts that match what the customer feels.",
   "Handle incident, problem and change with clear escalation and rollback.",
   "Test, version and review a runbook so that it stays true.",
@@ -17,32 +20,32 @@
   [
    "1",
    "Start here",
-   "45 min"
+   "1 hour 15 min"
   ],
   [
    "2",
    "Core concepts",
-   "2 hours"
+   "3 hours 30 min"
   ],
   [
    "3",
    "The Runbook method",
-   "3 hours"
+   "4 hours 30 min"
   ],
   [
    "4",
    "Tools, templates and practice",
-   "1 hour"
+   "3 hours"
   ],
   [
    "5",
    "Industry lens",
-   "3 hours"
+   "6 hours"
   ],
   [
    "6",
    "Global benchmarks",
-   "1 hour"
+   "1 hour 30 min"
   ]
  ],
  "prerequisites": [
@@ -73,57 +76,255 @@
    "labs": [
     {
      "title": "What a runbook is and when to write one",
-     "time": "15 min",
+     "time": "20 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "say what a runbook is, and decide which of your tasks need one.",
+     "goal": "say what a runbook is, how it differs from a how-to, and decide which tasks need one.",
+     "admin": [
+      "Decide where runbooks will live (a shared folder or tool) and who may edit them.",
+      "Agree one naming rule, such as service, task and version.",
+      "Give the team read access, and give owners edit access."
+     ],
+     "ops": [
+      "Name who reads the runbook during a shift, and who keeps it current.",
+      "Note which tasks run on a clock, which on an alert and which on a request.",
+      "Keep a printed copy for the day the tool itself is down."
+     ],
      "steps": [
       "List five tasks you or your team repeat each week.",
       "Mark the ones that are urgent, risky or done by one person only.",
       "Pick the one that would hurt most if the expert were away.",
-      "Write one sentence: what happens if this is not written down."
+      "Write one sentence: what happens if this is not written down.",
+      "Write who would need this page, and when."
+     ],
+     "sim": [
+      [
+       "A blank page titled with your task",
+       "Write the title, the owner and the trigger",
+       "The page has three lines and no steps yet"
+      ],
+      [
+       "Your list of five tasks",
+       "Mark each as urgent, risky or single-person",
+       "At least one task carries two or more marks"
+      ],
+      [
+       "The chosen task",
+       "Write the cost of it going wrong once",
+       "One clear sentence of consequence"
+      ]
+     ],
+     "practice_ex": "A new analyst joins on Monday and must run the month-end report alone on Friday. Which of your five tasks must be written first, and why?",
+     "training": [
+      [
+       "Team member",
+       "Lists tasks and marks risk",
+       "15 min"
+      ],
+      [
+       "Team lead",
+       "Chooses which task is written first",
+       "10 min"
+      ],
+      [
+       "New joiner",
+       "Reads the first page and asks questions",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One task is chosen, with a reason for writing it down."
+      "One task is chosen, with a reason and a named reader."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Pick the task with the most marks (urgent, risky, single-person).",
+       "Name the consequence of an error, such as a late or wrong report.",
+       "Write that task first, and record the owner and trigger."
+      ]
+     }
     },
     {
      "title": "How to read a runbook entry",
-     "time": "15 min",
+     "time": "25 min",
      "level": "Foundation",
      "team": "Individual",
      "goal": "read an entry and find its trigger, owner, steps, checks and escalation.",
+     "admin": [
+      "Check each entry shows its version, owner and review date.",
+      "Check the entry points to the access or role needed to follow it.",
+      "Check linked tools and screens are named exactly as they appear."
+     ],
+     "ops": [
+      "Before you start a task, read the whole entry once, not step by step.",
+      "Confirm the trigger is real: is this the moment the entry describes?",
+      "Keep the entry open and tick steps as you go."
+     ],
      "steps": [
       "Open any simple runbook or procedure.",
-      "Find the trigger, the owner and the numbered steps.",
+      "Find the trigger and the owner.",
+      "Read all steps once, then follow them in order.",
       "Find the expected result of each step and the escalation line.",
       "Write one question the entry does not answer."
+     ],
+     "sim": [
+      [
+       "Entry header with version and owner",
+       "Check the date and owner are current",
+       "Both are shown, and the date is recent"
+      ],
+      [
+       "Step list",
+       "Follow step 1 and look for its expected result",
+       "The result is written beside the step"
+      ],
+      [
+       "Bottom of the entry",
+       "Find the escalation line",
+       "A name, a time and a contact are given"
+      ]
+     ],
+     "practice_ex": "Read the sample entry in Table 1 and list what is missing.",
+     "training": [
+      [
+       "Operator",
+       "Reads and follows an entry",
+       "15 min"
+      ],
+      [
+       "Reviewer",
+       "Checks the entry against the parts list",
+       "15 min"
+      ],
+      [
+       "Owner",
+       "Fixes the gaps found",
+       "10 min"
+      ]
      ],
      "checkpoint": [
       "You can point to each part of the entry, and you hold one open question."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "The owner has no backup named.",
+       "Step 3 has no expected result.",
+       "There is no rollback line."
+      ]
+     },
+     "tables": [
+      {
+       "caption": "Table 1: Parts of a runbook entry.",
+       "head": [
+        "Part",
+        "Question it answers"
+       ],
+       "rows": [
+        [
+         "Trigger",
+         "When do I start?"
+        ],
+        [
+         "Owner",
+         "Who is accountable?"
+        ],
+        [
+         "Steps",
+         "What do I do, in order?"
+        ],
+        [
+         "Checks",
+         "How do I know it worked?"
+        ],
+        [
+         "Escalation",
+         "Who do I call, and when?"
+        ],
+        [
+         "Rollback",
+         "How do I undo it?"
+        ]
+       ]
+      }
+     ]
     },
     {
      "title": "Write your first SOP in 30 minutes",
      "time": "30 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "write a short standard operating procedure for one routine task.",
+     "goal": "write a short standard operating procedure for one routine task, end to end.",
+     "admin": [
+      "Note the access, role or tool the task needs.",
+      "Note the master data or inputs the task depends on.",
+      "Note any approval needed before starting."
+     ],
+     "ops": [
+      "Say who runs it, when and for how long.",
+      "Say what is checked at the end, and who is told.",
+      "Say what to do when it fails halfway."
+     ],
      "steps": [
       "Name the task and the moment it starts.",
+      "List the inputs and access needed.",
       "Write the steps in order, each beginning with a verb.",
       "After each step write what you should see.",
-      "Add who to call if the result is not what you expected."
+      "Add who to call if the result is not what you expected.",
+      "Add how to undo it."
+     ],
+     "sim": [
+      [
+       "Your blank SOP page",
+       "Fill title, trigger and owner",
+       "Top of page is complete"
+      ],
+      [
+       "Your step list",
+       "Add an expected result to each step",
+       "No step is left without a result"
+      ],
+      [
+       "Your finished page",
+       "Hand it to a partner and time them",
+       "They finish without asking you"
+      ]
+     ],
+     "practice_ex": "Write an SOP for 'restart a stuck nightly job' for someone who has never seen it.",
+     "training": [
+      [
+       "Writer",
+       "Drafts the SOP",
+       "20 min"
+      ],
+      [
+       "Partner",
+       "Follows it cold and notes pauses",
+       "15 min"
+      ],
+      [
+       "Owner",
+       "Approves and files it",
+       "5 min"
+      ]
      ],
      "checkpoint": [
-      "One SOP has a trigger, steps, expected results and a contact."
+      "One SOP has a trigger, steps, expected results, escalation and rollback."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Trigger: the job has not finished by the agreed time.",
+       "Steps: check status, read the error, restart once, check output.",
+       "Escalate if the second run also fails, and name the contact."
+      ]
+     }
     }
    ]
   },
@@ -138,24 +339,78 @@
    "labs": [
     {
      "title": "Operating model and roles (RACI)",
-     "time": "25 min",
+     "time": "35 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "say who does what, and who is accountable, for one service.",
+     "goal": "say who does what, and who is accountable, for one service from set-up to shutdown.",
+     "admin": [
+      "Create the roles list and match each role to access rights (least access needed).",
+      "Record deputies for every role, and the rule for who covers a leave.",
+      "Publish the RACI where every role can read it."
+     ],
+     "ops": [
+      "Run a short handover at each shift change using the RACI.",
+      "Check every alert and task has one accountable person.",
+      "Review the RACI after each team change."
+     ],
      "steps": [
       "Pick one service, such as the nightly batch run in SAP S/4HANA.",
       "List six tasks that keep it healthy.",
-      "For each task, write who is responsible, accountable, consulted and informed (Table 1).",
-      "Check that every task has exactly one accountable person."
+      "For each task, write who is responsible, accountable, consulted and informed (Table 2).",
+      "Check that every task has exactly one accountable person.",
+      "Add a deputy for each accountable person."
+     ],
+     "sim": [
+      [
+       "Your task list",
+       "Add the R, A, C, I letters per task",
+       "Every row has one A"
+      ],
+      [
+       "The RACI table",
+       "Check no person is A for everything",
+       "Load is shared and clear"
+      ],
+      [
+       "A leave calendar",
+       "Name who covers each A during leave",
+       "No task is uncovered"
+      ]
+     ],
+     "practice_ex": "Six tasks have two people marked A. Fix the table.",
+     "training": [
+      [
+       "Service owner",
+       "Writes and signs the RACI",
+       "15 min"
+      ],
+      [
+       "Team members",
+       "Confirm their own rows",
+       "10 min"
+      ],
+      [
+       "Deputy",
+       "Rehearses taking over one A",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "Every task has one accountable person and the table is shared."
+      "Every task has one accountable person, a deputy, and the table is shared."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
      "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "For each task keep one A, the person with the authority to decide.",
+       "Move the other person to R or C.",
+       "Re-check that each person's load is fair."
+      ]
+     },
      "tables": [
       {
-       "caption": "Table 1: RACI roles.",
+       "caption": "Table 2: RACI roles.",
        "head": [
         "Letter",
         "Role",
@@ -188,60 +443,225 @@
     },
     {
      "title": "Service levels and targets",
-     "time": "25 min",
+     "time": "35 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "write a promise to the customer that you can measure.",
+     "goal": "write a promise to the customer that you can measure, and the way to report it.",
+     "admin": [
+      "Define each measure exactly: what starts and stops the clock.",
+      "Set where the measure is collected and who may change it.",
+      "Agree the reporting period and the report owner."
+     ],
+     "ops": [
+      "Report the measure on a regular day and send it to the same people.",
+      "Flag when a target is at risk before it is missed.",
+      "Record each miss with its cause."
+     ],
      "steps": [
       "Pick one service and its main customer.",
       "Write what the customer notices when it is good or bad.",
       "Choose one measure and one target, such as time to restore.",
-      "Write what happens when the target is missed."
+      "Write how it is measured and where the number comes from.",
+      "Write what happens when the target is missed.",
+      "Draft the first monthly report line."
+     ],
+     "sim": [
+      [
+       "The service description",
+       "Write the customer's view of good and bad",
+       "One line each, in the customer's words"
+      ],
+      [
+       "The measure sheet",
+       "Define start and stop of the clock",
+       "Two events are named exactly"
+      ],
+      [
+       "A sample month of data",
+       "Compute the result against the target",
+       "A pass or miss is clear"
+      ]
+     ],
+     "practice_ex": "Target: restore within 4 hours. An incident ran 09:10 to 14:30. Was it a miss? What do you record?",
+     "training": [
+      [
+       "Service owner",
+       "Sets the target with the customer",
+       "15 min"
+      ],
+      [
+       "Analyst",
+       "Builds the measure and report",
+       "15 min"
+      ],
+      [
+       "Customer rep",
+       "Reads the report and confirms it",
+       "5 min"
+      ]
      ],
      "checkpoint": [
-      "One service has a measure, a target and a consequence."
+      "One service has a measure, a target, a data source and a consequence."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Duration is 5 hours 20 minutes, so it is a miss.",
+       "Record the cause and the owner of the fix.",
+       "Report the miss with the plan to prevent it."
+      ]
+     }
     },
     {
      "title": "Monitoring and alerts",
-     "time": "25 min",
+     "time": "35 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "decide what to watch and when to wake someone.",
+     "goal": "decide what to watch, when to wake someone, and who answers.",
+     "admin": [
+      "List the signals to be collected and the source of each.",
+      "Set each alert level and who receives it, with a backup.",
+      "Set quiet hours, escalation timing and a test alert."
+     ],
+     "ops": [
+      "Check the dashboard at the start of each shift.",
+      "Acknowledge every alert, and record the action taken.",
+      "Review noisy alerts weekly and remove those nobody acts on."
+     ],
      "steps": [
       "List what could go wrong with your service.",
       "Choose the three signals that show it first.",
       "For each, write the level that raises an alert and who receives it.",
-      "Remove any alert nobody would act on."
+      "Write the first action for each alert.",
+      "Remove any alert nobody would act on.",
+      "Test one alert end to end."
+     ],
+     "sim": [
+      [
+       "The dashboard",
+       "Spot the signal that has crossed its level",
+       "The alert is raised and visible"
+      ],
+      [
+       "The alert message",
+       "Open it and read the first action",
+       "The action is written in the alert"
+      ],
+      [
+       "The acknowledge button",
+       "Acknowledge and note the time",
+       "The alert shows as owned"
+      ]
+     ],
+     "practice_ex": "Fifteen alerts fired last night and only two needed action. What do you change?",
+     "training": [
+      [
+       "On-call operator",
+       "Practises acknowledging and acting",
+       "15 min"
+      ],
+      [
+       "Monitoring owner",
+       "Tunes levels and receivers",
+       "15 min"
+      ],
+      [
+       "Team lead",
+       "Reviews the weekly noise list",
+       "5 min"
+      ]
      ],
      "checkpoint": [
-      "Three useful alerts exist, and each has a named receiver and an action."
-     ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
-    },
-    {
-     "title": "Incident, problem and change",
-     "time": "25 min",
-     "level": "Foundation",
-     "team": "Individual",
-     "goal": "tell incident, problem and change apart and link them.",
-     "steps": [
-      "Read the three terms in Table 2.",
-      "Pick one real event from the last month.",
-      "Write whether it was an incident, a problem or a change.",
-      "Write the record that should link to it."
-     ],
-     "checkpoint": [
-      "One event is classified correctly and linked to a record."
+      "Three useful alerts exist, each with a receiver, a first action and a tested route."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
      "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Group alerts with the same cause into one.",
+       "Raise the level on those that never need action, or remove them.",
+       "Keep the two that matter, with a named receiver and first action."
+      ]
+     }
+    },
+    {
+     "title": "Incident, problem and change",
+     "time": "35 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "tell incident, problem and change apart, and link them in one record flow.",
+     "admin": [
+      "Set the record types and the fields each needs.",
+      "Set who may approve a change and the approval levels.",
+      "Link records so one incident can point to one problem and one change."
+     ],
+     "ops": [
+      "Log every event as it happens, not afterwards.",
+      "Review open problems each week.",
+      "Hold change approvals at a fixed time, with an emergency route."
+     ],
+     "steps": [
+      "Read the three terms in Table 3.",
+      "Pick one real event from the last month.",
+      "Write whether it was an incident, a problem or a change.",
+      "Open the right record and fill the key fields.",
+      "Link the records to each other.",
+      "Close with the result and who confirmed it."
+     ],
+     "sim": [
+      [
+       "Event description",
+       "Choose the record type",
+       "Incident is chosen for something broken now"
+      ],
+      [
+       "The incident record",
+       "Fill time, symptom, action",
+       "The record reads clearly alone"
+      ],
+      [
+       "The link field",
+       "Link to a problem record",
+       "The chain is visible from either record"
+      ]
+     ],
+     "practice_ex": "A job fails every month-end for three months. Which records exist and how are they linked?",
+     "training": [
+      [
+       "Service desk",
+       "Logs and classifies",
+       "15 min"
+      ],
+      [
+       "Problem owner",
+       "Finds and removes the cause",
+       "15 min"
+      ],
+      [
+       "Change approver",
+       "Practises an approval",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "One event is classified correctly and linked across records."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Three incidents, one per failure.",
+       "One problem record, linked to all three.",
+       "A change to fix the cause, linked to the problem."
+      ]
+     },
      "tables": [
       {
-       "caption": "Table 2: Incident, problem and change.",
+       "caption": "Table 3: Incident, problem and change.",
        "head": [
         "Term",
         "Question",
@@ -269,39 +689,149 @@
     },
     {
      "title": "Capacity and cost",
-     "time": "25 min",
+     "time": "35 min",
      "level": "Foundation",
      "team": "Individual",
      "goal": "see when a service will run out of room and what it costs to run.",
+     "admin": [
+      "Set the limits that matter: storage, users, batch time or licences.",
+      "Set where usage data comes from and how often it is read.",
+      "Set a threshold that triggers a capacity review."
+     ],
+     "ops": [
+      "Read usage each week and record it in one sheet.",
+      "Flag any resource above its threshold.",
+      "Check unused items that still cost money."
+     ],
      "steps": [
       "Pick one resource, such as storage, users or batch time.",
       "Write today's use and the limit.",
+      "Plot the last six readings.",
       "Estimate the growth for the next two quarters.",
-      "Write the date to act and the cost of acting late."
+      "Write the date to act and the cost of acting late.",
+      "Name the owner of the action."
+     ],
+     "sim": [
+      [
+       "The usage sheet",
+       "Add this week's reading",
+       "A new row appears in the trend"
+      ],
+      [
+       "The trend line",
+       "Project two quarters ahead",
+       "The limit date is visible"
+      ],
+      [
+       "The action list",
+       "Add a capacity review on that date",
+       "An owner and date are set"
+      ]
+     ],
+     "practice_ex": "Storage is 70 per cent full and grows 5 points a month. When must you act?",
+     "training": [
+      [
+       "Capacity owner",
+       "Maintains the usage sheet",
+       "10 min"
+      ],
+      [
+       "Finance partner",
+       "Checks cost of acting early vs late",
+       "10 min"
+      ],
+      [
+       "Service owner",
+       "Approves the action date",
+       "5 min"
+      ]
      ],
      "checkpoint": [
-      "One resource has a limit, a growth estimate and an action date."
+      "One resource has a limit, a trend, an action date and an owner."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "The limit is reached in six months.",
+       "Act with lead time, for example at 85 per cent, in three months.",
+       "Record the owner and the cost of acting late."
+      ]
+     }
     },
     {
      "title": "Continuous improvement",
-     "time": "20 min",
+     "time": "35 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "turn what you learn into a better routine each week.",
+     "goal": "turn what you learn into a better routine, week after week.",
+     "admin": [
+      "Create one improvement list that the team can see.",
+      "Set a regular review slot and its attendees.",
+      "Set how a change to a runbook is approved and versioned."
+     ],
+     "ops": [
+      "Add an item whenever something took longer than it should.",
+      "Review the list weekly and choose one item.",
+      "Report what improved, with a number, each month."
+     ],
      "steps": [
       "Pick one task that took longer than it should.",
       "Write what slowed it.",
       "Choose one small change and an owner.",
-      "Set a date to check that it worked."
+      "Update the runbook and its version.",
+      "Set a date to check that it worked.",
+      "Record the before and after number."
+     ],
+     "sim": [
+      [
+       "The improvement list",
+       "Add the slow task",
+       "A new line with an owner"
+      ],
+      [
+       "The runbook",
+       "Edit the step and bump the version",
+       "The version number changes"
+      ],
+      [
+       "The review date",
+       "Return and measure",
+       "A before and after number is recorded"
+      ]
+     ],
+     "practice_ex": "A task takes 40 minutes because of one manual check. Propose an improvement and a measure.",
+     "training": [
+      [
+       "Team member",
+       "Raises an improvement",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Changes the runbook",
+       "15 min"
+      ],
+      [
+       "Team lead",
+       "Checks the result",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One improvement has an owner and a check date."
+      "One improvement is made, versioned, and measured against a before number."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Automate or pre-fill the check, or move it earlier.",
+       "Owner updates the runbook and its version.",
+       "Measure the minutes saved after two weeks."
+      ]
+     }
     }
    ]
   },
@@ -316,111 +846,441 @@
    "labs": [
     {
      "title": "Define the trigger and owner",
-     "time": "20 min",
-     "level": "Foundation",
+     "time": "45 min",
+     "level": "Applied",
      "team": "Individual",
-     "goal": "say what starts the task and who owns it.",
+     "goal": "say exactly what starts the task, who owns it, and who covers.",
+     "admin": [
+      "Record the trigger in the system that raises it, such as a schedule, an alert rule or a request form.",
+      "Record the owner and backup in the access list.",
+      "Record how the owner is notified and how fast they must answer."
+     ],
+     "ops": [
+      "Check each morning that scheduled triggers ran.",
+      "Confirm the owner acknowledged within the agreed time.",
+      "Move the task to the backup when the owner is unavailable."
+     ],
      "steps": [
       "Pick the task you chose in the first unit.",
       "Write the exact event that starts it: a time, an alert or a request.",
       "Name one owner and one backup.",
-      "Write how the owner is told."
+      "Write how the owner is told.",
+      "Write the time within which they must act.",
+      "Test the notification once."
+     ],
+     "sim": [
+      [
+       "The trigger setting",
+       "Check the schedule or rule",
+       "Time or condition is exact"
+      ],
+      [
+       "The notification",
+       "Send a test",
+       "The owner receives it"
+      ],
+      [
+       "The acknowledge step",
+       "Owner confirms",
+       "A time is recorded"
+      ]
+     ],
+     "practice_ex": "Trigger says 'when the report looks late'. Rewrite it so a stranger can act.",
+     "training": [
+      [
+       "Owner",
+       "Accepts the trigger",
+       "10 min"
+      ],
+      [
+       "Backup",
+       "Rehearses taking over",
+       "15 min"
+      ],
+      [
+       "Team lead",
+       "Checks coverage",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "The trigger is exact, and an owner and a backup are named."
+      "The trigger is exact, an owner and backup are named, and a test notice worked."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Use a time or a rule, such as 'report not in folder by 07:00'.",
+       "Name the owner and backup.",
+       "State how they are notified."
+      ]
+     }
     },
     {
      "title": "Write the numbered steps",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "45 min",
+     "level": "Applied",
      "team": "Individual",
-     "goal": "write the steps so that a stranger can follow them.",
+     "goal": "write the steps so that a stranger can follow them to the same result.",
+     "admin": [
+      "List the access, tools and inputs each step needs.",
+      "Name screens, jobs and files exactly as they appear.",
+      "Set the template, so every entry looks the same."
+     ],
+     "ops": [
+      "Follow the steps without skipping, even when you know them.",
+      "Note any step that was unclear while you worked.",
+      "Hand the notes to the owner after the shift."
+     ],
      "steps": [
       "List every action in order, one action per line.",
       "Start each line with a verb.",
       "Put names of screens, jobs or commands in quotes.",
-      "Cut any step that is only a comment."
+      "Add the input and output of each step.",
+      "Cut any step that is only a comment.",
+      "Read it aloud as a stranger."
+     ],
+     "sim": [
+      [
+       "The raw action list",
+       "Split any line holding two actions",
+       "One action per line"
+      ],
+      [
+       "The step list",
+       "Add quotes around exact names",
+       "Names match the screen"
+      ],
+      [
+       "The finished page",
+       "Read it aloud",
+       "No line needs explaining"
+      ]
+     ],
+     "practice_ex": "Rewrite 'Run the job and check it is fine' as numbered steps.",
+     "training": [
+      [
+       "Writer",
+       "Drafts the steps",
+       "20 min"
+      ],
+      [
+       "Stranger",
+       "Reads aloud and flags unclear lines",
+       "15 min"
+      ],
+      [
+       "Owner",
+       "Approves wording",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "Every step is a single action beginning with a verb."
+      "Every step is a single action beginning with a verb, with exact names."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "1. Open 'Job Monitor' and select the nightly job.",
+       "2. Start the job and note the time.",
+       "3. Check status reads 'Finished' and the output file exists."
+      ]
+     }
     },
     {
      "title": "Add checks and expected results",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "45 min",
+     "level": "Applied",
      "team": "Individual",
-     "goal": "say what you should see after each step.",
+     "goal": "say what you should see after each step, and what to do if you do not.",
+     "admin": [
+      "Define the correct result for each step in measurable terms.",
+      "Define the stop points where work must pause.",
+      "Define what evidence to keep, such as a screenshot or a log line."
+     ],
+     "ops": [
+      "Check the result before moving to the next step.",
+      "Stop at each stop sign and verify with a second person if marked.",
+      "Keep the evidence with the shift record."
+     ],
      "steps": [
       "Beside each step write the expected result.",
       "Mark the steps where a mistake would be costly.",
       "Add a stop sign where the person must pause and verify.",
-      "Write what to do if the check fails."
+      "Write what to do if the check fails.",
+      "Write what evidence to keep.",
+      "Test one check by causing a safe failure."
+     ],
+     "sim": [
+      [
+       "Step 3 result",
+       "Compare with the expected result",
+       "A match or a mismatch is clear"
+      ],
+      [
+       "A stop sign",
+       "Pause and verify with a partner",
+       "Both confirm before going on"
+      ],
+      [
+       "A failed check",
+       "Follow the failure action",
+       "The path leads to a fix or an escalation"
+      ]
+     ],
+     "practice_ex": "Step 4 deletes old files. Add a check and a stop sign.",
+     "training": [
+      [
+       "Operator",
+       "Practises checks and stops",
+       "20 min"
+      ],
+      [
+       "Checker",
+       "Plays the second person",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Reviews failures",
+       "15 min"
+      ]
      ],
      "checkpoint": [
-      "Every important step has an expected result and a failure action."
+      "Every costly step has an expected result, a stop sign and a failure action."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Expected result: only files older than the limit are listed.",
+       "Stop sign: a second person confirms the list.",
+       "If the list is wrong, stop and escalate."
+      ]
+     }
     },
     {
      "title": "Add escalation and rollback",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "45 min",
+     "level": "Applied",
      "team": "Individual",
-     "goal": "say when to call for help and how to undo the work.",
+     "goal": "say when to call for help, and how to undo the work safely.",
+     "admin": [
+      "Store the escalation contacts and backups in one place, kept current.",
+      "Store the rollback material: a backup or the previous version.",
+      "Set how long a rollback may take and who may order it."
+     ],
+     "ops": [
+      "Escalate at the time written, not later.",
+      "Order a rollback only on the written criteria.",
+      "Record every escalation and rollback in the shift log."
+     ],
      "steps": [
       "Write the time or sign after which you must escalate.",
       "List who to call, in order, with a backup.",
       "Write how to undo each risky step.",
-      "Write how to confirm the undo worked."
+      "Write how to confirm the undo worked.",
+      "Write who is told after a rollback.",
+      "Practise the rollback on paper, step by step."
+     ],
+     "sim": [
+      [
+       "The clock at 30 minutes",
+       "Reach the escalation point",
+       "The call is made on time"
+      ],
+      [
+       "The undo step",
+       "Perform the rollback",
+       "The earlier state returns"
+      ],
+      [
+       "The confirm check",
+       "Verify the state",
+       "It matches the before state"
+      ]
+     ],
+     "practice_ex": "A run is 40 minutes late; the limit was 30. What do you do and in what order?",
+     "training": [
+      [
+       "Operator",
+       "Practises the call and the rollback",
+       "20 min"
+      ],
+      [
+       "Manager",
+       "Practises the decision",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Updates contacts",
+       "15 min"
+      ]
      ],
      "checkpoint": [
-      "Escalation contacts and a rollback are written and tested on paper."
+      "Escalation contacts and a rollback are written and walked through on paper."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Escalate now to the first contact, and note the time.",
+       "If the contact does not answer within the stated time, call the backup.",
+       "Decide rollback by the written criteria, with the owner."
+      ]
+     }
     },
     {
      "title": "Test it with someone new",
-     "time": "30 min",
+     "time": "45 min",
      "level": "Applied",
      "team": "Pairs",
-     "goal": "let a newcomer run the procedure, and watch.",
+     "goal": "let a newcomer run the procedure while you watch, and fix every place they pause.",
+     "admin": [
+      "Prepare a safe practice environment or a dry run.",
+      "Give the newcomer only the access the task needs.",
+      "Prepare a sheet to note pauses, errors and questions."
+     ],
+     "ops": [
+      "Do not help unless safety is at risk.",
+      "Time the run and compare with the target.",
+      "Record each pause and its cause."
+     ],
      "steps": [
       "Pick a colleague who has never done the task.",
       "Ask them to follow your page, without your help.",
       "Note every place they pause or ask.",
-      "Fix those places in the page."
+      "Fix those places in the page.",
+      "Run it again with a second newcomer.",
+      "Record the time and the errors, before and after."
+     ],
+     "sim": [
+      [
+       "The dry-run area",
+       "Newcomer starts at step 1",
+       "They begin without help"
+      ],
+      [
+       "A pause at step 4",
+       "Observer notes the question",
+       "The question is on the sheet"
+      ],
+      [
+       "The updated page",
+       "Second newcomer runs it",
+       "Fewer pauses than before"
+      ]
+     ],
+     "practice_ex": "The newcomer paused five times. Which pauses show a runbook fault and which a training gap?",
+     "training": [
+      [
+       "Newcomer",
+       "Runs the task cold",
+       "20 min"
+      ],
+      [
+       "Observer",
+       "Notes pauses without helping",
+       "15 min"
+      ],
+      [
+       "Owner",
+       "Fixes the page",
+       "10 min"
+      ]
      ],
      "checkpoint": [
       "A newcomer completes the task, and the page is fixed where they paused."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Pauses at unclear wording or missing results are runbook faults.",
+       "Pauses about the tool itself are training gaps.",
+       "Fix the first in the page, and add the second to the training plan."
+      ]
+     }
     },
     {
      "title": "Review and version",
-     "time": "20 min",
+     "time": "45 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "keep the runbook true as the system changes.",
+     "goal": "keep the runbook true as the system and the team change.",
+     "admin": [
+      "Set the version rules: number, date, author and change note.",
+      "Set the review cycle and what triggers an earlier review.",
+      "Store old versions so any can be recovered."
+     ],
+     "ops": [
+      "Check the review date at each shift start.",
+      "Review a runbook after any incident that used it.",
+      "Retire entries that no longer apply."
+     ],
      "steps": [
       "Add a version number, date and owner to the page.",
       "Set a review date, such as every quarter.",
       "Write what must trigger an earlier review.",
-      "Store the runbook where the team can find it."
+      "Store the runbook where the team can find it.",
+      "Record the change note.",
+      "Tell the team what changed."
+     ],
+     "sim": [
+      [
+       "The page footer",
+       "Add version, date, owner",
+       "All three present"
+      ],
+      [
+       "The calendar",
+       "Book the next review",
+       "An invite exists"
+      ],
+      [
+       "The shared folder",
+       "Save and notify",
+       "The team sees the new version"
+      ]
+     ],
+     "practice_ex": "An upgrade changes a screen name. What triggers a review, and what do you update?",
+     "training": [
+      [
+       "Owner",
+       "Maintains versions",
+       "15 min"
+      ],
+      [
+       "Reviewer",
+       "Checks the change",
+       "15 min"
+      ],
+      [
+       "Team",
+       "Reads change notes",
+       "15 min"
+      ]
      ],
      "checkpoint": [
-      "The page has a version, an owner and a review date."
+      "The page has a version, an owner, a review trigger and a stored history."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "A system change triggers an immediate review.",
+       "Update the exact screen names and the screenshots.",
+       "Bump the version and tell the team."
+      ]
+     }
     }
    ]
   },
@@ -435,57 +1295,222 @@
    "labs": [
     {
      "title": "SOP template",
-     "time": "25 min",
+     "time": "60 min",
      "level": "Applied",
      "team": "Pairs",
-     "goal": "practise filling a standard operating procedure for a real task.",
+     "goal": "practise filling a standard operating procedure for a real task, with a simulation drill.",
+     "admin": [
+      "Set up the template with locked headings and free text for steps.",
+      "Set the storage place and naming rule.",
+      "Set review and approval fields."
+     ],
+     "ops": [
+      "Use the same template for every procedure.",
+      "Review filled templates at each shift handover.",
+      "Retire old versions the day a new one is approved."
+     ],
      "steps": [
       "Open the template.",
       "Fill in the trigger, owner, steps, checks and escalation.",
-      "Add the version and review date.",
-      "Swap with a partner and ask them to find one unclear step."
+      "Add the rollback and the version and review date.",
+      "Swap with a partner and ask them to find one unclear step.",
+      "Fix the page and reissue it.",
+      "Run the SOP once as a drill and time it."
+     ],
+     "sim": [
+      [
+       "Blank template",
+       "Fill header and trigger",
+       "Header is complete"
+      ],
+      [
+       "The steps area",
+       "Enter steps with results",
+       "Every step has a result"
+      ],
+      [
+       "The partner's review",
+       "Receive one unclear point",
+       "One fix is made"
+      ]
+     ],
+     "practice_ex": "Fill the template for 'reset a user's access'. What would a second reader ask?",
+     "training": [
+      [
+       "Writer",
+       "Fills the template",
+       "25 min"
+      ],
+      [
+       "Partner",
+       "Reviews and drills",
+       "20 min"
+      ],
+      [
+       "Approver",
+       "Signs and files",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "Your partner reads the SOP and finds nothing unclear."
+      "Your partner reads and runs the SOP and finds nothing unclear."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Ask for proof of identity first.",
+       "Ask what to do if the user is not found.",
+       "Ask who approves the access and who is told."
+      ]
+     }
     },
     {
      "title": "Daily and weekly operations checklist",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "60 min",
+     "level": "Applied",
      "team": "Individual",
-     "goal": "practise building a short checklist for a shift.",
+     "goal": "practise building a short checklist for a shift, then use it for real.",
+     "admin": [
+      "Set the checklist format: tick box, time, initials.",
+      "Set where completed checklists are kept.",
+      "Set who reviews missed items."
+     ],
+     "ops": [
+      "Complete the checklist during the shift, not at its end.",
+      "Escalate any item that cannot be done.",
+      "Hand the signed checklist to the next shift."
+     ],
      "steps": [
       "List what must be checked at the start of the shift.",
       "Add what must be done each day and each week.",
       "Mark what can be done by a tool and what by a person.",
-      "Test the checklist during one shift."
+      "Add the time limit for each item.",
+      "Use the checklist during one shift.",
+      "Correct the list from what you learned."
+     ],
+     "sim": [
+      [
+       "The start-of-shift list",
+       "Tick each check as done",
+       "Time and initials are recorded"
+      ],
+      [
+       "A missed item",
+       "Escalate it",
+       "The escalation is logged"
+      ],
+      [
+       "The handover",
+       "Sign and hand over",
+       "Next shift confirms receipt"
+      ]
+     ],
+     "practice_ex": "Your shift list has 40 items. Cut it to the 12 that matter.",
+     "training": [
+      [
+       "Operator",
+       "Uses the list live",
+       "30 min"
+      ],
+      [
+       "Lead",
+       "Reviews the missed items",
+       "15 min"
+      ],
+      [
+       "Next shift",
+       "Confirms the handover",
+       "15 min"
+      ]
      ],
      "checkpoint": [
-      "A one-page checklist is used for one shift and corrected."
+      "A one-page checklist is used for one real shift and then corrected."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Drop items no one acts on.",
+       "Merge items that check the same thing.",
+       "Move rare checks to the weekly list."
+      ]
+     }
     },
     {
      "title": "Incident log sheet",
-     "time": "20 min",
-     "level": "Foundation",
+     "time": "60 min",
+     "level": "Applied",
      "team": "Individual",
-     "goal": "practise writing a clear record of an incident.",
+     "goal": "practise writing a clear record of an incident and running a short review.",
+     "admin": [
+      "Set the log sheet fields and their order.",
+      "Set who may open, edit and close a record.",
+      "Set the review slot after major incidents."
+     ],
+     "ops": [
+      "Write the log while the incident runs, with times.",
+      "Tell stakeholders at the times written in the runbook.",
+      "Close only when the service is confirmed restored."
+     ],
      "steps": [
       "Open the log sheet.",
       "Record the time, the symptom, the action and the result.",
       "Add who was told and when.",
-      "Write one lesson for the review."
+      "Record the root cause when known.",
+      "Write one lesson and one follow-up action.",
+      "Hold a ten-minute review with the team."
+     ],
+     "sim": [
+      [
+       "The log",
+       "Record the first entry",
+       "Time and symptom are present"
+      ],
+      [
+       "The update",
+       "Add each action with time",
+       "A timeline forms"
+      ],
+      [
+       "The review",
+       "Agree one follow-up",
+       "An owner and date are set"
+      ]
+     ],
+     "practice_ex": "Write the log for a 90-minute outage you saw. What is the lesson?",
+     "training": [
+      [
+       "Responder",
+       "Writes the log live",
+       "30 min"
+      ],
+      [
+       "Lead",
+       "Facilitates the review",
+       "15 min"
+      ],
+      [
+       "Owner",
+       "Updates the runbook",
+       "15 min"
+      ]
      ],
      "checkpoint": [
-      "A colleague can read the log and understand what happened."
+      "A colleague can read the log and understand what happened and what changes."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Timeline from detect to restore.",
+       "Cause, such as a missed step or a change.",
+       "Lesson with an owner, such as add a check to the runbook."
+      ]
+     }
     }
    ]
   },
@@ -500,201 +1525,812 @@
    "labs": [
     {
      "title": "Energy: field operations and pipeline control",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook keeps field and control-room work in step.",
+     "goal": "see how a runbook keeps field and control-room work in step, from set-up to shutdown.",
+     "admin": [
+      "Set alarm limits for pressure and flow, and who may change them.",
+      "Set access for the control room and for the field team.",
+      "Set the call tree for an alarm."
+     ],
+     "ops": [
+      "Watch pressure and flow trends each hour.",
+      "Confirm field readings match the control room.",
+      "Log every alarm, valve move and call."
+     ],
      "steps": [
       "Pick one pipeline or well pad.",
       "Write the trigger for a pressure or flow alarm.",
       "Write the steps for the operator and the field team.",
-      "Add the point at which the control room must stop the line."
+      "Add the point at which the control room must stop the line.",
+      "Write the restart checks and who signs off.",
+      "Record the event in the log."
+     ],
+     "sim": [
+      [
+       "Alarm panel shows low pressure",
+       "Acknowledge and read the first action",
+       "The alarm is owned and logged"
+      ],
+      [
+       "Field reading",
+       "Compare with the control room",
+       "Values agree or a fault is flagged"
+      ],
+      [
+       "Stop point reached",
+       "Order the line stopped",
+       "The line is safe and the call is made"
+      ]
+     ],
+     "practice_ex": "Pressure falls 12 per cent in 10 minutes. Write the first five steps for the operator.",
+     "training": [
+      [
+       "Control operator",
+       "Alarm response drill",
+       "20 min"
+      ],
+      [
+       "Field technician",
+       "Visual check and report back",
+       "15 min"
+      ],
+      [
+       "Supervisor",
+       "Stop and restart decision",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "One runbook entry covers alarm, steps, stop point, restart and log."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Acknowledge and note the time.",
+       "Check the field reading against the panel.",
+       "Call the field team and ask for a visual check.",
+       "Stop the line at the written limit.",
+       "Escalate and log."
+      ]
+     }
     },
     {
      "title": "Materials: batch plant shift handover",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
      "goal": "see how a runbook protects quality at the change of shift.",
+     "admin": [
+      "Set recipe parameters and who may change them.",
+      "Set the handover form and the access to batch records.",
+      "Set quality limits and the release rule."
+     ],
+     "ops": [
+      "Walk the plant with the incoming lead at each handover.",
+      "Check batch records are complete before release.",
+      "Hold any batch out of range."
+     ],
      "steps": [
       "Pick one batch plant.",
       "List what the outgoing shift must tell the incoming shift.",
       "Write the checks on temperature, quality and stock.",
-      "Add the steps if a batch is out of range."
+      "Add the steps if a batch is out of range.",
+      "Record the decision to release or hold.",
+      "Sign the handover together."
+     ],
+     "sim": [
+      [
+       "Handover form",
+       "Fill open batches and issues",
+       "Nothing is left unsaid"
+      ],
+      [
+       "Batch record",
+       "Check temperature and sample result",
+       "A value is in range or flagged"
+      ],
+      [
+       "Out-of-range value",
+       "Hold the batch",
+       "The batch is blocked and noted"
+      ]
+     ],
+     "practice_ex": "A batch temperature is 3 degrees above limit at handover. What does the incoming lead do?",
+     "training": [
+      [
+       "Outgoing lead",
+       "Fills the handover",
+       "15 min"
+      ],
+      [
+       "Incoming lead",
+       "Challenges the form",
+       "15 min"
+      ],
+      [
+       "Quality officer",
+       "Holds or releases",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers handover, checks, hold and release."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Hold the batch.",
+       "Call quality and the outgoing lead.",
+       "Decide to rework or scrap, and log it."
+      ]
+     }
     },
     {
      "title": "Industrials: plant maintenance",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook plans repair without stopping production.",
+     "goal": "see how a runbook plans repair without stopping production longer than needed.",
+     "admin": [
+      "Set the machine list and criticality ranking.",
+      "Set permit-to-work and safety lock rules.",
+      "Set spare-part stock levels and their locations."
+     ],
+     "ops": [
+      "Open a work order for each repair.",
+      "Check safety lock before any work starts.",
+      "Test the machine before handing it back."
+     ],
      "steps": [
       "Pick one machine.",
       "Write the trigger for planned and for breakdown maintenance.",
       "List the safety steps before any work starts.",
-      "Add the restart checks and who signs off."
+      "Write the repair or service steps.",
+      "Add the restart checks and who signs off.",
+      "Close the work order with time and parts used."
+     ],
+     "sim": [
+      [
+       "Work order list",
+       "Select the breakdown order",
+       "It is assigned with a priority"
+      ],
+      [
+       "Permit screen",
+       "Lock out and tag the machine",
+       "The permit shows as active"
+      ],
+      [
+       "Restart screen",
+       "Run the test cycle",
+       "Output is in tolerance"
+      ]
+     ],
+     "practice_ex": "A press stops mid-shift. Write the order of steps before anyone touches it.",
+     "training": [
+      [
+       "Operator",
+       "Reports and secures",
+       "10 min"
+      ],
+      [
+       "Technician",
+       "Lockout and repair drill",
+       "20 min"
+      ],
+      [
+       "Supervisor",
+       "Permit and sign-off",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers trigger, permit, repair, test and close."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Stop and secure the area.",
+       "Open a work order and request the permit.",
+       "Lock out and tag, then begin.",
+       "Test, sign off and close."
+      ]
+     }
     },
     {
      "title": "Consumer Discretionary: store and web peak day",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
      "goal": "see how a runbook prepares for a sales peak.",
+     "admin": [
+      "Set capacity checks for the web shop and payments.",
+      "Set stock levels and the reorder rule.",
+      "Set who may pause a promotion or the site."
+     ],
+     "ops": [
+      "Watch orders, errors and queue time each 15 minutes during the peak.",
+      "Check stock against orders.",
+      "Keep a direct line to payment support."
+     ],
      "steps": [
       "Pick one sales event, such as a seasonal sale.",
       "List what could fail: web, payment, stock or delivery.",
       "Write the checks the day before and the first hour.",
-      "Add who can approve a pause or a rollback."
+      "Add who can approve a pause or a rollback.",
+      "Write the message to customers if a pause happens.",
+      "Review the day the next morning."
+     ],
+     "sim": [
+      [
+       "Monitor shows slow checkout",
+       "Read the first action",
+       "The cause is narrowed"
+      ],
+      [
+       "Stock page shows zero",
+       "Pause the offer for that item",
+       "The page shows sold out"
+      ],
+      [
+       "Payment errors rise",
+       "Escalate to payment support",
+       "A ticket and a call are logged"
+      ]
+     ],
+     "practice_ex": "Checkout slows to 12 seconds at the peak. List your first three actions.",
+     "training": [
+      [
+       "Web operator",
+       "Peak drill",
+       "20 min"
+      ],
+      [
+       "Store lead",
+       "Stock and queue drill",
+       "15 min"
+      ],
+      [
+       "Manager",
+       "Pause decision",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers checks, thresholds, pause approval and customer message."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Check payment and web health.",
+       "Scale or throttle as allowed.",
+       "Inform the pause approver."
+      ]
+     }
     },
     {
      "title": "Consumer Staples: warehouse operations",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
      "goal": "see how a runbook keeps stock moving and safe.",
+     "admin": [
+      "Set storage zones and temperature limits.",
+      "Set expiry rules and first-expiry-first-out.",
+      "Set access to dispatch and receiving."
+     ],
+     "ops": [
+      "Check temperature logs each shift.",
+      "Check expiry on every pick.",
+      "Count a sample of stock each day."
+     ],
      "steps": [
       "Pick one warehouse.",
       "Write the daily steps for receiving, storing and dispatch.",
       "Add the check for expiry dates and temperature.",
-      "Write what to do if a delivery is short or damaged."
+      "Write what to do if a delivery is short or damaged.",
+      "Record the exception and tell the supplier.",
+      "Reconcile the day's counts."
+     ],
+     "sim": [
+      [
+       "Receiving screen",
+       "Scan the delivery",
+       "Quantity matches or a short is flagged"
+      ],
+      [
+       "Temperature log",
+       "Check against the limit",
+       "Value is in range"
+      ],
+      [
+       "Dispatch screen",
+       "Pick by earliest expiry",
+       "Correct batch is picked"
+      ]
+     ],
+     "practice_ex": "A pallet arrives with 8 of 10 cases. What do you record and who do you tell?",
+     "training": [
+      [
+       "Receiver",
+       "Receive and flag drill",
+       "15 min"
+      ],
+      [
+       "Picker",
+       "Expiry rule drill",
+       "15 min"
+      ],
+      [
+       "Supervisor",
+       "Exception handling",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers receive, store, dispatch and exceptions."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Record the short quantity on the receipt.",
+       "Tell the supplier and the buyer.",
+       "Hold the pallet separate until confirmed."
+      ]
+     }
     },
     {
      "title": "Health Care: system downtime procedures",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
      "goal": "see how a runbook keeps care safe when a system is down.",
+     "admin": [
+      "Set the downtime kit: paper forms and contact list.",
+      "Set who declares downtime and who is told.",
+      "Set access to read-only backups of patient data."
+     ],
+     "ops": [
+      "Test the downtime kit on a schedule.",
+      "Keep paper forms where staff can reach them.",
+      "Record everything done on paper for later entry."
+     ],
      "steps": [
       "Pick one clinical system, such as the patient record.",
       "Write how staff are told it is down.",
       "Write the paper steps for care and for recording.",
-      "Add the steps to bring the records back in order."
+      "Add the steps to bring the records back in order.",
+      "Check records match for each patient.",
+      "Hold a review after the downtime."
+     ],
+     "sim": [
+      [
+       "Alert says the system is down",
+       "Declare downtime",
+       "Staff are told and paper starts"
+      ],
+      [
+       "Paper form",
+       "Record a medication given",
+       "Time, dose and initials are on the form"
+      ],
+      [
+       "System restored",
+       "Enter paper records",
+       "Entries are checked by a second person"
+      ]
+     ],
+     "practice_ex": "The record system is down for 3 hours. List what each nurse does at hour 1 and on restore.",
+     "training": [
+      [
+       "Nurse",
+       "Paper drill",
+       "20 min"
+      ],
+      [
+       "Charge nurse",
+       "Declare and restore drill",
+       "10 min"
+      ],
+      [
+       "IT lead",
+       "Backup and restore check",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers declare, paper care, restore and check."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Hour 1: switch to paper, check the contact list.",
+       "During: record every action on paper.",
+       "On restore: enter records and double-check."
+      ]
+     }
     },
     {
      "title": "Financials: end-of-day batch",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
      "goal": "see how a runbook closes the day for accounts.",
+     "admin": [
+      "Set the job chain with dependencies and cut-off times.",
+      "Set who may restart or skip a job.",
+      "Set the reconciliation checks after the run."
+     ],
+     "ops": [
+      "Watch each job finish before the next starts.",
+      "Check control totals at each stage.",
+      "Hold a restart rule for a failed job."
+     ],
      "steps": [
       "Pick one end-of-day batch, such as interest or settlement.",
       "List the jobs in order and their dependencies.",
       "Write the check after each job.",
-      "Add the steps if a job fails before the cut-off time."
+      "Add the steps if a job fails before the cut-off time.",
+      "Record control totals for the day.",
+      "Hand over open items to the morning team."
+     ],
+     "sim": [
+      [
+       "Job monitor shows job 3 failed",
+       "Read the error",
+       "Cause is identified"
+      ],
+      [
+       "Restart screen",
+       "Restart once under the rule",
+       "Job finishes"
+      ],
+      [
+       "Totals screen",
+       "Compare control totals",
+       "They match or an exception is raised"
+      ]
+     ],
+     "practice_ex": "Job 3 fails at 23:40 and the cut-off is 01:00. What is the order of actions?",
+     "training": [
+      [
+       "Batch operator",
+       "Restart drill",
+       "20 min"
+      ],
+      [
+       "Control analyst",
+       "Totals check",
+       "15 min"
+      ],
+      [
+       "Manager",
+       "Cut-off decision",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers chain, checks, restart and handover."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Read the error and check inputs.",
+       "Restart once, as allowed.",
+       "If it fails again, escalate by 00:15."
+      ]
+     }
     },
     {
      "title": "Information Technology: on-call operations",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
      "goal": "see how a runbook supports the person on call.",
+     "admin": [
+      "Set the on-call rota and the escalation paths.",
+      "Set access for the on-call person, tested in advance.",
+      "Set the alert-to-runbook links."
+     ],
+     "ops": [
+      "Acknowledge within the agreed minutes.",
+      "Follow the linked runbook, and note deviations.",
+      "Hand over open issues at the end of the rota."
+     ],
      "steps": [
       "Pick one service and its main alert.",
       "Write the first five minutes of the response.",
       "Add the commands or screens, in quotes.",
-      "Write when to escalate and how to hand over."
+      "Write when to escalate and how to hand over.",
+      "Record the incident and the fix.",
+      "Add one improvement to the runbook."
+     ],
+     "sim": [
+      [
+       "Pager rings",
+       "Acknowledge",
+       "The alert shows as owned"
+      ],
+      [
+       "Runbook link",
+       "Open and follow step 1",
+       "The first check is done"
+      ],
+      [
+       "Escalation point",
+       "Call the second level",
+       "They join and take over"
+      ]
+     ],
+     "practice_ex": "At 03:00 the main service alert fires. What are your first five minutes?",
+     "training": [
+      [
+       "On-call engineer",
+       "Night drill",
+       "20 min"
+      ],
+      [
+       "Second level",
+       "Takeover drill",
+       "10 min"
+      ],
+      [
+       "Manager",
+       "Review",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers alert, first minutes, escalation and handover."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Acknowledge and open the runbook.",
+       "Check the service status.",
+       "Try the first documented fix.",
+       "Note the time and result.",
+       "Escalate if there is no recovery."
+      ]
+     }
     },
     {
      "title": "Communication Services: network operations",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
      "goal": "see how a runbook keeps a network and its customers informed.",
+     "admin": [
+      "Set the topology map and the ownership of each link.",
+      "Set rerouting rules and who may apply them.",
+      "Set the customer message templates."
+     ],
+     "ops": [
+      "Watch link health and traffic.",
+      "Tell customers on the schedule in the runbook.",
+      "Log each fault with start and end times."
+     ],
      "steps": [
       "Pick one network event, such as a link failure.",
       "Write how it is detected and who owns it.",
       "Write the steps to reroute and to tell customers.",
-      "Add the steps to restore and to review."
+      "Add the steps to restore and to review.",
+      "Check traffic is normal after the fix.",
+      "Update the customer when it is restored."
+     ],
+     "sim": [
+      [
+       "Link alarm",
+       "Confirm the failure",
+       "The failed link is identified"
+      ],
+      [
+       "Reroute screen",
+       "Apply the reroute",
+       "Traffic flows by the new path"
+      ],
+      [
+       "Customer notice",
+       "Send the template",
+       "Message is sent with an estimate"
+      ]
+     ],
+     "practice_ex": "A main link fails during peak. List the first four actions.",
+     "training": [
+      [
+       "Network operator",
+       "Reroute drill",
+       "20 min"
+      ],
+      [
+       "Customer care",
+       "Message drill",
+       "10 min"
+      ],
+      [
+       "Lead",
+       "Restore decision",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers detect, reroute, notify, restore and review."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Confirm the fault.",
+       "Reroute traffic.",
+       "Inform customers.",
+       "Dispatch repair and review traffic."
+      ]
+     }
     },
     {
      "title": "Utilities: control-room shifts",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "33 min",
+     "level": "Applied",
      "team": "Individual",
      "goal": "see how a runbook gives each control-room shift the same clear start.",
+     "admin": [
+      "Set the shift schedule and the handover form.",
+      "Set alarm priorities and call order.",
+      "Set safe operating limits."
+     ],
+     "ops": [
+      "Take a full handover at the start of every shift.",
+      "Check alarms and open work.",
+      "Log every switching action."
+     ],
      "steps": [
       "Pick one control room.",
       "Write the shift start checks.",
       "Write the steps for an outage and the call order.",
-      "Add the handover note for the next shift."
+      "Add the handover note for the next shift.",
+      "Check that open work is listed.",
+      "Sign the handover together."
+     ],
+     "sim": [
+      [
+       "Handover form",
+       "Read open items",
+       "All are acknowledged"
+      ],
+      [
+       "Outage alarm",
+       "Follow the call order",
+       "The right people are called in order"
+      ],
+      [
+       "Switching log",
+       "Record each action",
+       "Times and names are complete"
+      ]
+     ],
+     "practice_ex": "An outage begins 20 minutes before shift change. Who does what?",
+     "training": [
+      [
+       "Control operator",
+       "Outage drill",
+       "20 min"
+      ],
+      [
+       "Shift lead",
+       "Handover drill",
+       "10 min"
+      ],
+      [
+       "Manager",
+       "Call order check",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers start checks, outage steps and handover."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "The outgoing lead stays until stable.",
+       "The incoming lead observes and takes over.",
+       "Both sign the handover with the outage noted."
+      ]
+     }
     },
     {
      "title": "Real Estate: building operations",
-     "time": "25 min",
-     "level": "Foundation",
+     "time": "30 min",
+     "level": "Applied",
      "team": "Individual",
      "goal": "see how a runbook keeps buildings safe and comfortable.",
+     "admin": [
+      "Set the building asset list and service contracts.",
+      "Set access for contractors and the keys rule.",
+      "Set the tenant request process."
+     ],
+     "ops": [
+      "Walk the building on the schedule.",
+      "Log every request and its time to fix.",
+      "Check contractor sign-in and sign-out."
+     ],
      "steps": [
       "Pick one building.",
       "List the daily checks: lifts, power, water and access.",
       "Write the steps for a tenant complaint or a failure.",
-      "Add the vendors to call and the time limit for each."
+      "Add the vendors to call and the time limit for each.",
+      "Record the repair and tell the tenant.",
+      "Review open requests weekly."
+     ],
+     "sim": [
+      [
+       "Request screen",
+       "Log a lift fault",
+       "A ticket and a priority exist"
+      ],
+      [
+       "Vendor call",
+       "Call the lift contractor",
+       "An arrival time is agreed"
+      ],
+      [
+       "Tenant notice",
+       "Send an update",
+       "Tenant receives the status"
+      ]
+     ],
+     "practice_ex": "A lift is out in an occupied building. What do you do in the first hour?",
+     "training": [
+      [
+       "Building supervisor",
+       "Fault drill",
+       "15 min"
+      ],
+      [
+       "Receptionist",
+       "Tenant notice drill",
+       "10 min"
+      ],
+      [
+       "Manager",
+       "Vendor escalation",
+       "10 min"
+      ]
      ],
      "checkpoint": [
-      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+      "A runbook entry covers checks, failure steps, vendors and tenant updates."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Log and signpost the fault.",
+       "Call the contractor.",
+       "Update tenants and track the fix."
+      ]
+     }
     }
    ]
   },
@@ -709,57 +2345,222 @@
    "labs": [
     {
      "title": "Companies to study",
-     "time": "20 min",
+     "time": "30 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "learn how leading companies describe their operations practice.",
+     "goal": "learn how leading companies describe their operations practice, and take one habit.",
+     "admin": [
+      "Choose a source you can read and keep.",
+      "Note its date, so you know it is current.",
+      "Set a place to store your notes."
+     ],
+     "ops": [
+      "Read with a runbook in mind: what is the trigger, the check, the escalation?",
+      "Note how it treats failure and review.",
+      "Compare with your own routine."
+     ],
      "steps": [
       "Pick one: Google (Site Reliability Engineering), Amazon, Toyota or Maersk.",
       "Read one public guide, book chapter or article from it.",
       "Separate the claim from the evidence.",
-      "Write one practice you could reuse. Verify current details before you rely on them."
+      "Write one practice you could reuse.",
+      "Verify current details before you rely on them.",
+      "Add it to your improvement list."
+     ],
+     "sim": [
+      [
+       "The source page",
+       "Find a stated practice",
+       "The practice is quoted or paraphrased"
+      ],
+      [
+       "Your notes",
+       "Mark claim and evidence",
+       "Each claim has a source or a flag"
+      ],
+      [
+       "Your list",
+       "Add one habit",
+       "It has an owner"
+      ]
+     ],
+     "practice_ex": "Name a practice from one source and the evidence behind it.",
+     "training": [
+      [
+       "Learner",
+       "Reads and notes",
+       "20 min"
+      ],
+      [
+       "Partner",
+       "Challenges the claim",
+       "5 min"
+      ],
+      [
+       "Lead",
+       "Chooses what to adopt",
+       "5 min"
+      ]
      ],
      "checkpoint": [
       "One lesson is written and the claim and evidence are separated."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "State the practice in one sentence.",
+       "State what shows it works.",
+       "Say how you would test it locally."
+      ]
+     }
     },
     {
      "title": "Industries to benchmark",
-     "time": "20 min",
+     "time": "30 min",
      "level": "Foundation",
      "team": "Individual",
      "goal": "compare one operations question across two industries.",
+     "admin": [
+      "Choose a common routine, such as shift handover.",
+      "Choose two industries to compare.",
+      "Set a simple table for the comparison."
+     ],
+     "ops": [
+      "Ask what limits each industry.",
+      "Note which rule is legal and which is habit.",
+      "Look for a carry-over."
+     ],
      "steps": [
       "Pick two: Utilities, Industrials or Information Technology.",
       "Compare how each handles one routine, such as shift handover or incident response.",
       "Note one rule that limits each.",
-      "Write one lesson that carries over."
+      "Write one lesson that carries over.",
+      "Write one thing that does not carry over.",
+      "Add the lesson to the runbook."
+     ],
+     "sim": [
+      [
+       "The comparison table",
+       "Fill two columns",
+       "Differences are clear"
+      ],
+      [
+       "The limits row",
+       "Note rules and habits",
+       "Rules and habits are separated"
+      ],
+      [
+       "Your runbook",
+       "Add the lesson",
+       "A new line appears"
+      ]
+     ],
+     "practice_ex": "Compare shift handover in a control room and an IT service desk.",
+     "training": [
+      [
+       "Learner",
+       "Compares",
+       "20 min"
+      ],
+      [
+       "Partner",
+       "Reviews",
+       "5 min"
+      ],
+      [
+       "Lead",
+       "Decides",
+       "5 min"
+      ]
      ],
      "checkpoint": [
-      "One carry-over lesson is written."
+      "One carry-over lesson is written and added to a runbook."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Both use a written, signed handover.",
+       "The control room adds safety limits.",
+       "Carry over the signed handover."
+      ]
+     }
     },
     {
      "title": "Universities and institutions to follow",
-     "time": "20 min",
+     "time": "30 min",
      "level": "Foundation",
      "team": "Individual",
      "goal": "find trusted references for operations work.",
+     "admin": [
+      "Choose institutions that publish openly.",
+      "Note how often they update.",
+      "Save the links in your notes."
+     ],
+     "ops": [
+      "Read the summary before the detail.",
+      "Note the method, not just the result.",
+      "Keep a short note per source."
+     ],
      "steps": [
       "Pick one: Georgia Tech (Industrial and Systems Engineering), MIT Center for Transportation and Logistics, INSEAD or ITIL (PeopleCert/Axelos).",
       "Find one public paper, course page or guide.",
       "Write what it says in two sentences, in your own words.",
-      "Note how you would use it in your next runbook."
+      "Note how you would use it in your next runbook.",
+      "Check the date and authors.",
+      "Share it with the team."
+     ],
+     "sim": [
+      [
+       "The institution page",
+       "Find one publication",
+       "A link is saved"
+      ],
+      [
+       "Your note",
+       "Write two sentences",
+       "It is in your own words"
+      ],
+      [
+       "The team channel",
+       "Share the note",
+       "Someone reads it"
+      ]
+     ],
+     "practice_ex": "Summarise one reference in two sentences, and name one use.",
+     "training": [
+      [
+       "Learner",
+       "Reads and summarises",
+       "20 min"
+      ],
+      [
+       "Partner",
+       "Checks the summary",
+       "5 min"
+      ],
+      [
+       "Lead",
+       "Chooses a use",
+       "5 min"
+      ]
      ],
      "checkpoint": [
-      "A reference is chosen and summarised in two sentences."
+      "A reference is chosen, summarised and shared."
      ],
      "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
-     "reflection": false
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Sentence one: what it says.",
+       "Sentence two: why it matters.",
+       "Use: a check or term to add to a runbook."
+      ]
+     }
     }
    ]
   }

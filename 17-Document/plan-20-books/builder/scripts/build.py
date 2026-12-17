@@ -136,8 +136,15 @@ def sections(s, base):
             b = [f'<span id="lab{n}"></span>' + opener(u, 'Lab', n, lab)]
             if lab.get('scenario'): b.append(f'<p>{E(lab["scenario"])}</p>')
             if lab.get('goal'): b.append(f'<div class="goal"><b>You will be able to</b> {E(lab["goal"])}</div>')
+            H3=lambda t: f'<h3 class="keepnext">{E(t)}</h3>'
+            if lab.get('admin'): b += [H3('Admin side: set it up first'), ul(lab['admin'])]
+            if lab.get('ops'): b += [H3('Operations side: run it day to day'), ul(lab['ops'])]
+            if lab.get('admin') or lab.get('ops'): b.append(H3('Process execution: end to end'))
             b.append(ul(lab['steps'], 'ol'))                       # steps run unbroken
             b += [table(t) for t in lab.get('tables', [])]         # tables follow the steps
+            if lab.get('sim'): b += [H3('Simulation: click through it on paper'), table({'caption':'Walk each screen in order. Cover the last column, act, then check.','head':['Screen','What you see','What you do','What should happen'],'rows':[[str(i)]+list(r) for i,r in enumerate(lab['sim'],1)]})]
+            if lab.get('practice_ex'): b += [H3('Practice exercise'), f'<p>{E(lab["practice_ex"])} <i>(Answer: Solution {n}.)</i></p>']
+            if lab.get('training'): b += [H3('Training plan by role'), table({'head':['Role','What they practise','Time'],'rows':lab['training']})]
             b += [figure(f, base) for f in lab.get('figures', [])]
             if lab.get('hint'): b.append(note('Hint', lab['hint']))
             if lab.get('caution'): b.append(note('Caution', lab['caution'], 'warn'))
