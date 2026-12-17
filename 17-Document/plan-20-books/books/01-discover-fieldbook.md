@@ -35,13 +35,18 @@
 - 4.2 Insight card and evidence log
 - 4.3 Discovery scorecard (confidence per opportunity)
 
-## 5. Industry Lens
-- 5.1 Health Care: patient journey mapping
-- 5.2 Financials: onboarding friction
-- 5.3 Consumer Discretionary: shopper behaviour
-- 5.4 Information Technology: developer experience
-- 5.5 Industrials: plant-floor observation
-- 5.6 Utilities: field technician workflow
+## 5. Industry Lens (all 11 GICS sectors, in sequence)
+- 5.1 Energy: field crew and asset visibility
+- 5.2 Materials: batch and quality traceability
+- 5.3 Industrials: plant-floor observation
+- 5.4 Consumer Discretionary: shopper behaviour
+- 5.5 Consumer Staples: demand and shelf availability
+- 5.6 Health Care: patient journey mapping
+- 5.7 Financials: onboarding friction
+- 5.8 Information Technology: developer experience
+- 5.9 Communication Services: subscriber lifecycle
+- 5.10 Utilities: field technician workflow
+- 5.11 Real Estate: lease and facility management
 
 ## 6. Global Benchmarks
 - 6.1 Companies to study: Intuit, IDEO, Spotify, Airbnb
