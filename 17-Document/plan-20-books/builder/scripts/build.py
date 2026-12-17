@@ -278,7 +278,7 @@ def main():
             + (f'<div class="tl">{E(s["tagline"])}</div>' if s.get('tagline') else '')
             + (f'<div class="mr"><b>Mission Ready</b> {" &middot; ".join(E(w) for w in mis)}</div>' if mis else '')
             + (f'<p class="bq">&ldquo;{E(bk["quote"])}&rdquo;<span>{E(bk.get("quote_by", ""))}</span></p>' if bk.get('quote') else '')
-            + '<div class="bel"><b>This Fieldbook Belongs To</b>' + ''.join(f'<div class="bl"><i>{E(x)}</i><span></span></div>' for x in bk.get('fields', [])) + '</div>'
+            + '<div class="bel"><b>This Book Belongs To</b>' + ''.join(f'<div class="bl"><i>{E(x)}</i><span></span></div>' for x in bk.get('fields', [])) + '</div>'
             + f'<p class="bc">Edition {E(str(s["version"]))} &middot; {E(str(s["code"]))} &middot; Revised every six months &middot; {E(bk.get("site", ""))}<br>&copy; {year} SuccessLabs Academy. All rights reserved.</p></div>'
             f'<div class="art flip">{hero}</div><div class="strip">LEARN &bull; ARCHITECT &bull; TRANSFORM &bull; LEAD</div></section></template>')
     tpls = back + ''.join(f'<template id="h{i}">{band(i,"head")}</template><template id="f{i}">{band(i,"foot")}</template>' for i in range(4))

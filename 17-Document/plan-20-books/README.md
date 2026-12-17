@@ -21,7 +21,7 @@ One signature book, tour, day and week per lab. Every book name ends in "book", 
 | 11 | Scale | School of Career Acceleration Lab for Excellence (SCALE) | **Career Tour** | **Career Leap Day** | **Scale Week** | **Scale Sprint Book** | Sprint Book | [11-scale-sprint-book.md](books/11-scale-sprint-book.md) |
 | 12 | Influence | Presales Precision Lab (PSL) | **Presales Tour** | **Pitch Day** | **Pitch Week** | **Influence Pitchbook** | Pitchbook | [12-influence-pitchbook.md](books/12-influence-pitchbook.md) |
 | 13 | Lead | Project Performance Lab (PML) | **Project Tour** | **Lead Day** | **Leadership Week** | **Lead Playbook** | Playbook | [13-lead-playbook.md](books/13-lead-playbook.md) |
-| 14 | Prototype | Product Prototyping Lab (PDL) | **Prototype Tour** | **Demo Day** | **Prototype Week** | **Prototype Sketchbook** | Sketchbook | [14-prototype-sketchbook.md](books/14-prototype-sketchbook.md) |
+| 14 | Prototype | Product Prototyping Lab (PPL) | **Prototype Tour** | **Demo Day** | **Prototype Week** | **Prototype Sketchbook** | Sketchbook | [14-prototype-sketchbook.md](books/14-prototype-sketchbook.md) |
 | 15 | Evolve | Emerging Technologies Lab (ETL) | **Technology Tour** | **Frontier Day** | **Future Week** | **Evolve Promptbook** | Promptbook | [15-evolve-promptbook.md](books/15-evolve-promptbook.md) |
 | 16 | Share | Media & Content Lab (MCL) | **Content Tour** | **Story Day** | **Share Week** | **Share Storybook** | Storybook | [16-share-storybook.md](books/16-share-storybook.md) |
 | 17 | Document | Knowledge Keystone Lab (KAL) | **Knowledge Tour** | **Docs Day** | **Knowledge Week** | **Document Handbook** | Handbook | [17-document-handbook.md](books/17-document-handbook.md) |

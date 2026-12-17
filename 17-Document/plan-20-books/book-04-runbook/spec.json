@@ -1,0 +1,1102 @@
+{
+ "program": "Workshop",
+ "title": "Runbook",
+ "subtitle": "Operate with calm. Every task, trigger and fix written down.",
+ "code": "SLA-20B-04",
+ "version": "1H.2027",
+ "duration": "Self-paced runbook",
+ "summary": "The Runbook is the signature book of the Operations Optimization Lab. It is about running the products and services that already exist: writing down each task, trigger and fix so that anyone on the team can operate with calm. It is not about building a product. SAP is used as the worked example, for instance a nightly batch job and a month-end close in SAP S/4HANA, with SAP Cloud ALM as one example of monitoring tooling, but the book is product-agnostic, principle-oriented and evergreen: the same method works for Microsoft, Google, Amazon or any other product. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Operations Tour, Uptime Day and Run Week) are coming soon, and will be built one by one in the coming days.",
+ "outcomes": [
+  "Write a standard operating procedure with a trigger, an owner, numbered steps and expected results.",
+  "Set service levels, monitoring and alerts that match what the customer feels.",
+  "Handle incident, problem and change with clear escalation and rollback.",
+  "Test, version and review a runbook so that it stays true.",
+  "See how the same runbook pattern appears across the 11 GICS sectors."
+ ],
+ "agenda": [
+  [
+   "1",
+   "Start here",
+   "45 min"
+  ],
+  [
+   "2",
+   "Core concepts",
+   "2 hours"
+  ],
+  [
+   "3",
+   "The Runbook method",
+   "3 hours"
+  ],
+  [
+   "4",
+   "Tools, templates and practice",
+   "1 hour"
+  ],
+  [
+   "5",
+   "Industry lens",
+   "3 hours"
+  ],
+  [
+   "6",
+   "Global benchmarks",
+   "1 hour"
+  ]
+ ],
+ "prerequisites": [
+  "No special tools or system access. Paper, a pen and one real routine task you already perform are enough.",
+  "SAP is the worked example. You can substitute any product or platform you operate."
+ ],
+ "bring": [
+  "Printed or digital Runbook, a pen, plain paper, a timer, one routine task or service you know well and a colleague as practice partner."
+ ],
+ "next7": [
+  "Complete Start here and write your first SOP in 30 minutes."
+ ],
+ "next30": [
+  "Finish the Runbook method on one real task: trigger, steps, checks, escalation, rollback, test and review.",
+  "File one incident log entry and review it with the team.",
+  "Watch for the Operations Tour, Uptime Day and Run Week, coming soon."
+ ],
+ "blocked": [],
+ "units": [
+  {
+   "title": "Start here",
+   "practice": {
+    "aff": "I write it down while I am calm.",
+    "vis": "See one clean page that a new colleague can follow without asking you.",
+    "gra": "I am thankful for the colleague who once handed me a good note.",
+    "int": "Today I will name one task that only I know how to do."
+   },
+   "labs": [
+    {
+     "title": "What a runbook is and when to write one",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "say what a runbook is, and decide which of your tasks need one.",
+     "steps": [
+      "List five tasks you or your team repeat each week.",
+      "Mark the ones that are urgent, risky or done by one person only.",
+      "Pick the one that would hurt most if the expert were away.",
+      "Write one sentence: what happens if this is not written down."
+     ],
+     "checkpoint": [
+      "One task is chosen, with a reason for writing it down."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "How to read a runbook entry",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "read an entry and find its trigger, owner, steps, checks and escalation.",
+     "steps": [
+      "Open any simple runbook or procedure.",
+      "Find the trigger, the owner and the numbered steps.",
+      "Find the expected result of each step and the escalation line.",
+      "Write one question the entry does not answer."
+     ],
+     "checkpoint": [
+      "You can point to each part of the entry, and you hold one open question."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Write your first SOP in 30 minutes",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "write a short standard operating procedure for one routine task.",
+     "steps": [
+      "Name the task and the moment it starts.",
+      "Write the steps in order, each beginning with a verb.",
+      "After each step write what you should see.",
+      "Add who to call if the result is not what you expected."
+     ],
+     "checkpoint": [
+      "One SOP has a trigger, steps, expected results and a contact."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Core concepts",
+   "practice": {
+    "aff": "I run the service, and the service does not run me.",
+    "vis": "See a calm control room where every screen is green and every shift handover is clean.",
+    "gra": "I am thankful for the thinkers who gave operations its shared words.",
+    "int": "Today I will write one target and one way to measure it."
+   },
+   "labs": [
+    {
+     "title": "Operating model and roles (RACI)",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "say who does what, and who is accountable, for one service.",
+     "steps": [
+      "Pick one service, such as the nightly batch run in SAP S/4HANA.",
+      "List six tasks that keep it healthy.",
+      "For each task, write who is responsible, accountable, consulted and informed (Table 1).",
+      "Check that every task has exactly one accountable person."
+     ],
+     "checkpoint": [
+      "Every task has one accountable person and the table is shared."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false,
+     "tables": [
+      {
+       "caption": "Table 1: RACI roles.",
+       "head": [
+        "Letter",
+        "Role",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "R",
+         "Responsible",
+         "Does the work"
+        ],
+        [
+         "A",
+         "Accountable",
+         "Owns the result, one person only"
+        ],
+        [
+         "C",
+         "Consulted",
+         "Gives advice before the work"
+        ],
+        [
+         "I",
+         "Informed",
+         "Is told after the work"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Service levels and targets",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "write a promise to the customer that you can measure.",
+     "steps": [
+      "Pick one service and its main customer.",
+      "Write what the customer notices when it is good or bad.",
+      "Choose one measure and one target, such as time to restore.",
+      "Write what happens when the target is missed."
+     ],
+     "checkpoint": [
+      "One service has a measure, a target and a consequence."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Monitoring and alerts",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "decide what to watch and when to wake someone.",
+     "steps": [
+      "List what could go wrong with your service.",
+      "Choose the three signals that show it first.",
+      "For each, write the level that raises an alert and who receives it.",
+      "Remove any alert nobody would act on."
+     ],
+     "checkpoint": [
+      "Three useful alerts exist, and each has a named receiver and an action."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Incident, problem and change",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "tell incident, problem and change apart and link them.",
+     "steps": [
+      "Read the three terms in Table 2.",
+      "Pick one real event from the last month.",
+      "Write whether it was an incident, a problem or a change.",
+      "Write the record that should link to it."
+     ],
+     "checkpoint": [
+      "One event is classified correctly and linked to a record."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false,
+     "tables": [
+      {
+       "caption": "Table 2: Incident, problem and change.",
+       "head": [
+        "Term",
+        "Question",
+        "Goal"
+       ],
+       "rows": [
+        [
+         "Incident",
+         "What is broken now?",
+         "Restore service quickly"
+        ],
+        [
+         "Problem",
+         "Why does it keep breaking?",
+         "Remove the cause"
+        ],
+        [
+         "Change",
+         "What do we want to alter?",
+         "Alter safely, with a plan"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Capacity and cost",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see when a service will run out of room and what it costs to run.",
+     "steps": [
+      "Pick one resource, such as storage, users or batch time.",
+      "Write today's use and the limit.",
+      "Estimate the growth for the next two quarters.",
+      "Write the date to act and the cost of acting late."
+     ],
+     "checkpoint": [
+      "One resource has a limit, a growth estimate and an action date."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Continuous improvement",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "turn what you learn into a better routine each week.",
+     "steps": [
+      "Pick one task that took longer than it should.",
+      "Write what slowed it.",
+      "Choose one small change and an owner.",
+      "Set a date to check that it worked."
+     ],
+     "checkpoint": [
+      "One improvement has an owner and a check date."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "The Runbook method",
+   "practice": {
+    "aff": "I write, I test, I version, and I do it with others.",
+    "vis": "See a team reading the same page at the same moment and nodding.",
+    "gra": "I am thankful for every colleague who explained how it really works.",
+    "int": "Today I will have someone else follow my steps."
+   },
+   "labs": [
+    {
+     "title": "Define the trigger and owner",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "say what starts the task and who owns it.",
+     "steps": [
+      "Pick the task you chose in the first unit.",
+      "Write the exact event that starts it: a time, an alert or a request.",
+      "Name one owner and one backup.",
+      "Write how the owner is told."
+     ],
+     "checkpoint": [
+      "The trigger is exact, and an owner and a backup are named."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Write the numbered steps",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "write the steps so that a stranger can follow them.",
+     "steps": [
+      "List every action in order, one action per line.",
+      "Start each line with a verb.",
+      "Put names of screens, jobs or commands in quotes.",
+      "Cut any step that is only a comment."
+     ],
+     "checkpoint": [
+      "Every step is a single action beginning with a verb."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Add checks and expected results",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "say what you should see after each step.",
+     "steps": [
+      "Beside each step write the expected result.",
+      "Mark the steps where a mistake would be costly.",
+      "Add a stop sign where the person must pause and verify.",
+      "Write what to do if the check fails."
+     ],
+     "checkpoint": [
+      "Every important step has an expected result and a failure action."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Add escalation and rollback",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "say when to call for help and how to undo the work.",
+     "steps": [
+      "Write the time or sign after which you must escalate.",
+      "List who to call, in order, with a backup.",
+      "Write how to undo each risky step.",
+      "Write how to confirm the undo worked."
+     ],
+     "checkpoint": [
+      "Escalation contacts and a rollback are written and tested on paper."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Test it with someone new",
+     "time": "30 min",
+     "level": "Applied",
+     "team": "Pairs",
+     "goal": "let a newcomer run the procedure, and watch.",
+     "steps": [
+      "Pick a colleague who has never done the task.",
+      "Ask them to follow your page, without your help.",
+      "Note every place they pause or ask.",
+      "Fix those places in the page."
+     ],
+     "checkpoint": [
+      "A newcomer completes the task, and the page is fixed where they paused."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Review and version",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "keep the runbook true as the system changes.",
+     "steps": [
+      "Add a version number, date and owner to the page.",
+      "Set a review date, such as every quarter.",
+      "Write what must trigger an earlier review.",
+      "Store the runbook where the team can find it."
+     ],
+     "checkpoint": [
+      "The page has a version, an owner and a review date."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Tools, templates and practice",
+   "practice": {
+    "aff": "Good templates in steady hands make calm shifts.",
+    "vis": "See your sheets filled in, dated and handed over, each one understood by a stranger.",
+    "gra": "I am thankful for simple checklists that anyone can pick up.",
+    "int": "Today I will complete one template from start to finish."
+   },
+   "labs": [
+    {
+     "title": "SOP template",
+     "time": "25 min",
+     "level": "Applied",
+     "team": "Pairs",
+     "goal": "practise filling a standard operating procedure for a real task.",
+     "steps": [
+      "Open the template.",
+      "Fill in the trigger, owner, steps, checks and escalation.",
+      "Add the version and review date.",
+      "Swap with a partner and ask them to find one unclear step."
+     ],
+     "checkpoint": [
+      "Your partner reads the SOP and finds nothing unclear."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Daily and weekly operations checklist",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "practise building a short checklist for a shift.",
+     "steps": [
+      "List what must be checked at the start of the shift.",
+      "Add what must be done each day and each week.",
+      "Mark what can be done by a tool and what by a person.",
+      "Test the checklist during one shift."
+     ],
+     "checkpoint": [
+      "A one-page checklist is used for one shift and corrected."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Incident log sheet",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "practise writing a clear record of an incident.",
+     "steps": [
+      "Open the log sheet.",
+      "Record the time, the symptom, the action and the result.",
+      "Add who was told and when.",
+      "Write one lesson for the review."
+     ],
+     "checkpoint": [
+      "A colleague can read the log and understand what happened."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Industry lens: all 11 sectors",
+   "practice": {
+    "aff": "The same calm routine can serve a patient, a customer or a city.",
+    "vis": "See one checklist repeated in a hospital, a bank and a power grid.",
+    "gra": "I am thankful for the people in every sector who keep daily life running.",
+    "int": "Today I will carry one routine from one sector into another."
+   },
+   "labs": [
+    {
+     "title": "Energy: field operations and pipeline control",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook keeps field and control-room work in step.",
+     "steps": [
+      "Pick one pipeline or well pad.",
+      "Write the trigger for a pressure or flow alarm.",
+      "Write the steps for the operator and the field team.",
+      "Add the point at which the control room must stop the line."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Materials: batch plant shift handover",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook protects quality at the change of shift.",
+     "steps": [
+      "Pick one batch plant.",
+      "List what the outgoing shift must tell the incoming shift.",
+      "Write the checks on temperature, quality and stock.",
+      "Add the steps if a batch is out of range."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industrials: plant maintenance",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook plans repair without stopping production.",
+     "steps": [
+      "Pick one machine.",
+      "Write the trigger for planned and for breakdown maintenance.",
+      "List the safety steps before any work starts.",
+      "Add the restart checks and who signs off."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Discretionary: store and web peak day",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook prepares for a sales peak.",
+     "steps": [
+      "Pick one sales event, such as a seasonal sale.",
+      "List what could fail: web, payment, stock or delivery.",
+      "Write the checks the day before and the first hour.",
+      "Add who can approve a pause or a rollback."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Staples: warehouse operations",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook keeps stock moving and safe.",
+     "steps": [
+      "Pick one warehouse.",
+      "Write the daily steps for receiving, storing and dispatch.",
+      "Add the check for expiry dates and temperature.",
+      "Write what to do if a delivery is short or damaged."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Health Care: system downtime procedures",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook keeps care safe when a system is down.",
+     "steps": [
+      "Pick one clinical system, such as the patient record.",
+      "Write how staff are told it is down.",
+      "Write the paper steps for care and for recording.",
+      "Add the steps to bring the records back in order."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Financials: end-of-day batch",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook closes the day for accounts.",
+     "steps": [
+      "Pick one end-of-day batch, such as interest or settlement.",
+      "List the jobs in order and their dependencies.",
+      "Write the check after each job.",
+      "Add the steps if a job fails before the cut-off time."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Information Technology: on-call operations",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook supports the person on call.",
+     "steps": [
+      "Pick one service and its main alert.",
+      "Write the first five minutes of the response.",
+      "Add the commands or screens, in quotes.",
+      "Write when to escalate and how to hand over."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Communication Services: network operations",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook keeps a network and its customers informed.",
+     "steps": [
+      "Pick one network event, such as a link failure.",
+      "Write how it is detected and who owns it.",
+      "Write the steps to reroute and to tell customers.",
+      "Add the steps to restore and to review."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Utilities: control-room shifts",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook gives each control-room shift the same clear start.",
+     "steps": [
+      "Pick one control room.",
+      "Write the shift start checks.",
+      "Write the steps for an outage and the call order.",
+      "Add the handover note for the next shift."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Real Estate: building operations",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see how a runbook keeps buildings safe and comfortable.",
+     "steps": [
+      "Pick one building.",
+      "List the daily checks: lifts, power, water and access.",
+      "Write the steps for a tenant complaint or a failure.",
+      "Add the vendors to call and the time limit for each."
+     ],
+     "checkpoint": [
+      "One runbook entry is written for the area, with a trigger, steps, a check and an escalation."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Global benchmarks",
+   "practice": {
+    "aff": "I learn from the masters and then make it my own.",
+    "vis": "See yourself reading a published guide and noting one habit to adopt.",
+    "gra": "I am thankful for those who publish what they learn.",
+    "int": "Today I will separate a claim from its evidence."
+   },
+   "labs": [
+    {
+     "title": "Companies to study",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "learn how leading companies describe their operations practice.",
+     "steps": [
+      "Pick one: Google (Site Reliability Engineering), Amazon, Toyota or Maersk.",
+      "Read one public guide, book chapter or article from it.",
+      "Separate the claim from the evidence.",
+      "Write one practice you could reuse. Verify current details before you rely on them."
+     ],
+     "checkpoint": [
+      "One lesson is written and the claim and evidence are separated."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industries to benchmark",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "compare one operations question across two industries.",
+     "steps": [
+      "Pick two: Utilities, Industrials or Information Technology.",
+      "Compare how each handles one routine, such as shift handover or incident response.",
+      "Note one rule that limits each.",
+      "Write one lesson that carries over."
+     ],
+     "checkpoint": [
+      "One carry-over lesson is written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Universities and institutions to follow",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "find trusted references for operations work.",
+     "steps": [
+      "Pick one: Georgia Tech (Industrial and Systems Engineering), MIT Center for Transportation and Logistics, INSEAD or ITIL (PeopleCert/Axelos).",
+      "Find one public paper, course page or guide.",
+      "Write what it says in two sentences, in your own words.",
+      "Note how you would use it in your next runbook."
+     ],
+     "checkpoint": [
+      "A reference is chosen and summarised in two sentences."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "aff": "I prepare in calm, so I can act with calm, and every shift leaves things better than I found them.",
+  "vis": "See yourself at a quiet console at night, the runbook open, the alert answered in four clear steps.",
+  "gra": "I am thankful for the people who kept the lights on while I slept.",
+  "int": "Today I will write down one step that lives only in someone's head."
+ },
+ "tagline": "Prepare. Operate. Improve.",
+ "front": {
+  "letter": {
+   "title": "A note from the Founder",
+   "paras": [
+    "Dear Learner,",
+    "Long before there were control rooms, there were keepers of lighthouses. Each night a person climbed the same stair, trimmed the same lamp and wrote the same line in the logbook. No ship ever thanked them by name. Yet whole coastlines grew safe, and trade, towns and families followed the light. That quiet, repeated care is the oldest form of operations, and it is the foundation on which every civilisation that lasted was built.",
+    "An enterprise is a coast with many ships. Orders, payments, patients and power pass through it every hour. What keeps it safe is rarely brilliance. It is a lamp trimmed on time, a step done the same way, a note left for the next keeper. The Operations Optimization Lab calls this discipline Run: prepare in calm, operate with clarity and improve after every shift.",
+    "This Runbook is a companion for that practice. We are not building a product here. We study the products and services that already exist, and learn to write down their tasks, triggers and fixes so that anyone on the team can act well, even at three in the morning. SAP is our worked example because it is a leading product and a rich one to operate. The method is product-agnostic, principle-oriented and evergreen, so it serves Microsoft, Google, Amazon or whatever you meet next. We revise it every six months.",
+    "This is what we mean by Architecting Experiences for a Better World: a well-kept runbook means a clinic stays open, a payment arrives and a village keeps its light. Care, written down, becomes a gift that outlasts the person who wrote it.",
+    "Begin each shift in stillness. Follow the page. Test it on a newcomer. And when you learn something new, write it down, so that the next keeper may climb the stair with less fear.",
+    "With gratitude, and faith in you,"
+   ],
+   "name": "Dr. Niladri Bihari Nayak",
+   "role": "Founder and Enterprise Architect, SuccessLabs Academy",
+   "photo": "founder.png"
+  },
+  "maximize": {
+   "title": "How to get the most from this book",
+   "intro": "This is a working book, not a reading book. These eight habits will return the most for the time you give it.",
+   "items": [
+    [
+     "Set your intent first",
+     "Complete the \"This Book Belongs To\" page before anything else. A goal written in your own hand pulls you forward."
+    ],
+    [
+     "Open with the daily practice",
+     "Say your affirmation, visualization, gratitude and intent aloud. It takes one minute and sets the tone for the work."
+    ],
+    [
+     "Follow the rhythm: Prepare, Operate, Improve",
+     "Prepare the page while calm. Operate by following it. Improve it after every use."
+    ],
+    [
+     "Take one lab at a time",
+     "Finish the checkpoint before you move on. Small, complete steps beat long, rushed ones."
+    ],
+    [
+     "Work on one real task",
+     "Use the same routine task through the Runbook method, so each lab builds on the last."
+    ],
+    [
+     "Write on paper first",
+     "A pen and a blank page think faster than any tool. Move to software once the steps are clear."
+    ],
+    [
+     "Test with a newcomer",
+     "If someone new can follow your page, it works. If not, the page needs one more edit."
+    ],
+    [
+     "Hand over what you learn",
+     "Share your runbook with the next shift. Teaching it once makes it yours."
+    ]
+   ]
+  },
+  "personal": {
+   "title": "This book belongs to",
+   "intro": "Take three slow breaths and settle. What you write on this page is a promise to yourself. Write it with a calm mind and an open heart.",
+   "fields": [
+    [
+     "Name",
+     "",
+     1
+    ],
+    [
+     "Address",
+     "",
+     2
+    ],
+    [
+     "My goal",
+     "What do I wish to become or achieve by the end of this book?",
+     2
+    ],
+    [
+     "My affirmation",
+     "Write it in the present tense: \"I am...\"",
+     1
+    ],
+    [
+     "My visualization",
+     "See it as already done. Where are you, what do you see, how do you feel?",
+     2
+    ],
+    [
+     "My gratitude",
+     "I am thankful for...",
+     1
+    ],
+    [
+     "My intention",
+     "With a calm mind, I intend to...",
+     2
+    ],
+    [
+     "Date and signature",
+     "",
+     1
+    ]
+   ],
+   "close": "May your effort be steady and your heart at peace."
+  }
+ },
+ "back": {
+  "tag": "ARCHITECTING EXPERIENCES FOR A BETTER WORLD",
+  "mission": [
+   "Steady",
+   "Prepared",
+   "Reliable"
+  ],
+  "quote": "The finest operations feel like nothing happened at all, because someone wrote it down first.",
+  "quote_by": "Operations Optimization Lab",
+  "fields": [
+   "Name",
+   "Phone",
+   "Address",
+   ""
+  ],
+  "site": "successlabsacademy.com"
+ },
+ "quotes": [
+  "Calm is what a good checklist feels like from the inside.",
+  "A runbook is a kindness to the person on call at three in the morning.",
+  "Write it down while you are calm, so you can follow it when you are not.",
+  "Operations is the art of making tomorrow look like today.",
+  "What is not written is not repeatable.",
+  "The best incident is the one your runbook already ended.",
+  "Every alert is a question; every runbook entry is the answer you prepared earlier.",
+  "Reliability is a habit, not a heroic act.",
+  "Name the trigger, name the owner, then name the step.",
+  "A step that cannot be checked is only a hope.",
+  "Escalate early; pride is slower than any pager.",
+  "Rollback is not defeat; it is a plan that respects the customer.",
+  "Test the procedure on someone who has never seen it.",
+  "Boring operations are the proof of excellent design.",
+  "If the same fix happens twice, write it down; if three times, automate it.",
+  "Uptime is trust, counted in minutes.",
+  "The quiet night shift holds the world together.",
+  "A target without a measure is a wish.",
+  "Measure what the customer feels, not only what the machine reports.",
+  "Alerts that cry wolf teach the team to stop listening.",
+  "Change is the most common cause of trouble, and the most common cure.",
+  "Separate the fix for today from the cure for tomorrow.",
+  "A problem is an incident that has not been understood yet.",
+  "Capacity is the promise you make before the rush arrives.",
+  "Cost is a signal; read it like any other alert.",
+  "Improvement begins with a review that blames the process, not the person.",
+  "Handover is where good operations either continue or quietly end.",
+  "Keep the procedure shorter than the panic.",
+  "One owner per task; a shared task has no owner.",
+  "A good runbook is edited by the people who use it.",
+  "Practice the bad day on a good day.",
+  "Version your procedures as carefully as your software.",
+  "The expected result is the other half of every step.",
+  "Do not trust a system you have never watched fail safely.",
+  "Simple steps, done the same way, create extraordinary reliability.",
+  "The log is the memory of the team; keep it honest.",
+  "What you review regularly, you rarely have to repair urgently.",
+  "Run toward the signal, not away from the noise.",
+  "Standard work is the floor from which improvement jumps.",
+  "Service levels are a conversation between what we promise and what we can sustain.",
+  "A calm voice on the bridge is worth more than a fast hand on the keyboard.",
+  "Make the right action the easy action.",
+  "Every shift ends with a note for the next shift.",
+  "To operate well is to care about people you will never meet.",
+  "Resilience is rehearsed, not hoped for.",
+  "Fix the system that let the mistake happen.",
+  "When in doubt, check the runbook; when the runbook is wrong, fix the runbook.",
+  "Monitoring tells you something happened; a runbook tells you what to do about it.",
+  "The finest operations feel like nothing happened at all."
+ ],
+ "shlokas": [
+  [
+   "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः",
+   "niyataṃ kuru karma tvaṃ karma jyāyo hy akarmaṇaḥ",
+   "Perform your prescribed duty; action is better than inaction.",
+   "Bhagavad Gita 3.8"
+  ],
+  [
+   "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते । स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्",
+   "nehābhikrama-nāśo 'sti pratyavāyo na vidyate; svalpam apy asya dharmasya trāyate mahato bhayāt",
+   "On this path no effort is lost; even a little of this practice protects from great fear.",
+   "Bhagavad Gita 2.40"
+  ],
+  [
+   "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन",
+   "nātyaśnatas tu yogo 'sti na caikāntam anaśnataḥ; na cāti-svapna-śīlasya jāgrato naiva cārjuna",
+   "Discipline is not for one who eats too much or too little, sleeps too much or too little.",
+   "Bhagavad Gita 6.16"
+  ],
+  [
+   "मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा । निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः",
+   "mayi sarvāṇi karmāṇi saṃnyasyādhyātma-cetasā; nirāśīr nirmamo bhūtvā yudhyasva vigata-jvaraḥ",
+   "Offering all actions with a mind fixed on the Self, free of expectation and ego, act without fever.",
+   "Bhagavad Gita 3.30"
+  ],
+  [
+   "तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्",
+   "teṣāṃ nityābhiyuktānāṃ yoga-kṣemaṃ vahāmy aham",
+   "For those steadily devoted, I carry what they lack and preserve what they have.",
+   "Bhagavad Gita 9.22"
+  ],
+  [
+   "यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः । तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर",
+   "yajñārthāt karmaṇo 'nyatra loko 'yaṃ karma-bandhanaḥ; tad-arthaṃ karma kaunteya mukta-saṅgaḥ samācara",
+   "Work done as service frees; work done for attachment binds. So act, free of attachment.",
+   "Bhagavad Gita 3.9"
+  ],
+  [
+   "ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम् । ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना",
+   "brahmārpaṇaṃ brahma havir brahmāgnau brahmaṇā hutam; brahmaiva tena gantavyaṃ brahma-karma-samādhinā",
+   "The offering, the act and the one who offers are one; absorbed in the work, one reaches the whole.",
+   "Bhagavad Gita 4.24"
+  ],
+  [
+   "मनःप्रसादः सौम्यत्वं मौनमात्मविनिग्रहः",
+   "manaḥ-prasādaḥ saumyatvaṃ maunam ātma-vinigrahaḥ",
+   "Serenity of mind, gentleness, silence and self-control.",
+   "Bhagavad Gita 17.16"
+  ],
+  [
+   "अभ्यासयोगयुक्तेन चेतसा नान्यगामिना",
+   "abhyāsa-yoga-yuktena cetasā nānya-gāminā",
+   "With a mind steadied by practice and not wandering elsewhere.",
+   "Bhagavad Gita 8.8"
+  ],
+  [
+   "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसा",
+   "brahmaṇy ādhāya karmāṇi saṅgaṃ tyaktvā karoti yaḥ; lipyate na sa pāpena padma-patram ivāmbhasā",
+   "One who acts without attachment is untouched, like a lotus leaf by water.",
+   "Bhagavad Gita 5.10"
+  ],
+  [
+   "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः",
+   "yasmān nodvijate loko lokān nodvijate ca yaḥ",
+   "One who does not disturb the world, and is not disturbed by it.",
+   "Bhagavad Gita 12.15"
+  ],
+  [
+   "यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ । समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते",
+   "yaṃ hi na vyathayanty ete puruṣaṃ puruṣarṣabha; sama-duḥkha-sukhaṃ dhīraṃ so 'mṛtatvāya kalpate",
+   "The steady one, even in pain and pleasure, whom these do not disturb, is fit for freedom.",
+   "Bhagavad Gita 2.15"
+  ],
+  [
+   "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः",
+   "duḥkheṣv anudvigna-manāḥ sukheṣu vigata-spṛhaḥ",
+   "Undisturbed in sorrow, free from craving in pleasure.",
+   "Bhagavad Gita 2.56"
+  ],
+  [
+   "कर्मण्यकर्म यः पश्येदकर्मणि च कर्म यः । स बुद्धिमान्मनुष्येषु स युक्तः कृत्स्नकर्मकृत्",
+   "karmaṇy akarma yaḥ paśyed akarmaṇi ca karma yaḥ; sa buddhimān manuṣyeṣu sa yuktaḥ kṛtsna-karma-kṛt",
+   "One who sees inaction in action and action in inaction is wise among people.",
+   "Bhagavad Gita 4.18"
+  ],
+  [
+   "यदृच्छालाभसन्तुष्टो द्वन्द्वातीतो विमत्सरः । समः सिद्धावसिद्धौ च",
+   "yadṛcchā-lābha-santuṣṭo dvandvātīto vimatsaraḥ; samaḥ siddhāv asiddhau ca",
+   "Content with what comes, beyond opposites, free of envy, steady in success and failure.",
+   "Bhagavad Gita 4.22"
+  ],
+  [
+   "रागद्वेषवियुक्तैस्तु विषयानिन्द्रियैश्चरन् । आत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति",
+   "rāga-dveṣa-viyuktais tu viṣayān indriyaiś caran; ātma-vaśyair vidheyātmā prasādam adhigacchati",
+   "Moving among things with a self-governed mind, free of attraction and aversion, one finds peace.",
+   "Bhagavad Gita 2.64"
+  ],
+  [
+   "सहसा विदधीत न क्रियामविवेकः परमापदां पदम्",
+   "sahasā vidadhīta na kriyām avivekaḥ paramāpadāṃ padam",
+   "Do not act in haste; lack of discernment is the seat of great misfortune.",
+   "Kiratarjuniya 2.30"
+  ],
+  [
+   "प्रारभ्यते न खलु विघ्नभयेन नीचैः प्रारभ्य विघ्नविहता विरमन्ति मध्याः । विघ्नैः पुनः पुनरपि प्रतिहन्यमानाः प्रारब्धमुत्तमजना न परित्यजन्ति",
+   "prārabhyate na khalu vighna-bhayena nīcaiḥ prārabhya vighna-vihatā viramanti madhyāḥ; vighnaiḥ punaḥ punar api pratihanyamānāḥ prārabdham uttama-janā na parityajanti",
+   "The low never begin for fear of obstacles; the middling stop when struck; the best, struck again and again, never abandon what they began.",
+   "Bhartrihari, Nitishataka"
+  ],
+  [
+   "उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीः",
+   "udyoginaṃ puruṣa-siṃham upaiti lakṣmīḥ",
+   "Prosperity comes to the one who works with effort, the lion among people.",
+   "Subhashita"
+  ],
+  [
+   "सर्वकर्माण्यपि सदा कुर्वाणो मद्व्यपाश्रयः । मत्प्रसादादवाप्नोति शाश्वतं पदमव्ययम्",
+   "sarva-karmāṇy api sadā kurvāṇo mad-vyapāśrayaḥ; mat-prasādād avāpnoti śāśvataṃ padam avyayam",
+   "Doing all work always with refuge in the Divine, one attains the eternal, imperishable state.",
+   "Bhagavad Gita 18.56"
+  ],
+  [
+   "देवद्विजगुरुप्राज्ञपूजनं शौचमार्जवम् । ब्रह्मचर्यमहिंसा च शारीरं तप उच्यते",
+   "deva-dvija-guru-prājña-pūjanaṃ śaucam ārjavam; brahmacaryam ahiṃsā ca śārīraṃ tapa ucyate",
+   "Respect for the wise, cleanliness, honesty, restraint and non-harm: this is called discipline of the body.",
+   "Bhagavad Gita 17.14"
+  ],
+  [
+   "कः कालः कानि मित्राणि को देशः कौ व्ययागमौ । कश्चाहं का च मे शक्तिरिति चिन्त्यं मुहुर्मुहुः",
+   "kaḥ kālaḥ kāni mitrāṇi ko deśaḥ kau vyayāgamau; kaś cāhaṃ kā ca me śaktir iti cintyaṃ muhur muhuḥ",
+   "What is the time, who are the friends, what is the place, what the income and spending, who am I, what is my strength: ponder these again and again.",
+   "Chanakya Niti"
+  ],
+  [
+   "यथा ह्येकेन चक्रेण न रथस्य गतिर्भवेत् । एवं पुरुषकारेण विना दैवं न सिध्यति",
+   "yathā hy ekena cakreṇa na rathasya gatir bhavet; evaṃ puruṣa-kāreṇa vinā daivaṃ na sidhyati",
+   "As a chariot cannot move on one wheel, so fate alone does not succeed without effort.",
+   "Subhashita"
+  ],
+  [
+   "अनिर्वेदः श्रियो मूलं अनिर्वेदः परं सुखम्",
+   "anirvedaḥ śriyo mūlaṃ anirvedaḥ paraṃ sukham",
+   "Not giving up is the root of prosperity, and not giving up is the highest joy.",
+   "Ramayana"
+  ],
+  [
+   "ऋणशेषोऽग्निशेषश्च व्याधिशेषस्तथैव च । पुनः पुनः प्रवर्धन्ते तस्माच्छेषं न कारयेत्",
+   "ṛṇa-śeṣo 'gni-śeṣaś ca vyādhi-śeṣas tathaiva ca; punaḥ punaḥ pravardhante tasmāc cheṣaṃ na kārayet",
+   "A debt, a fire or an illness left unfinished grows again and again; so leave nothing unfinished.",
+   "Subhashita"
+  ],
+  [
+   "समानी व आकूतिः समाना हृदयानि वः । समानमस्तु वो मनो यथा वः सुसहासति",
+   "samānī va ākūtiḥ samānā hṛdayāni vaḥ; samānam astu vo mano yathā vaḥ susahāsati",
+   "May your purpose be one, your hearts one, your minds one, that you may work well together.",
+   "Rigveda 10.191.4"
+  ]
+ ]
+}
