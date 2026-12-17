@@ -1,5 +1,5 @@
 # 🧪 Prototype Sketchbook
-**Product Prototyping Lab (PDL, shared acronym with Product Discovery Lab) · Intent: Prototype · prototype.successlabsacademy.com**
+**Product Prototyping Lab (PPL) · Intent: Prototype · prototype.successlabsacademy.com**
 
 > Sketch it today. Test it tomorrow. Ship the best version.
 
