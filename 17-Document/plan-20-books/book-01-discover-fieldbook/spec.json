@@ -857,11 +857,20 @@
   }
  },
  "back": {
-  "tag": "ARCHITECTING FOR A BETTER WORLD",
-  "lines": [
-   "Products change; principles stay. Keep discovering, keep understanding, keep envisioning.",
-   "Tour, Day and Week editions of this Fieldbook are coming soon, built one by one in the coming days.",
-   "successlabsacademy.com"
-  ]
+  "tag": "ARCHITECTING EXPERIENCES FOR A BETTER WORLD",
+  "mission": [
+   "Curious",
+   "Clear",
+   "Courageous"
+  ],
+  "quote": "Before you judge a product, understand the problem it was hired to solve.",
+  "quote_by": "Product Discovery Lab",
+  "fields": [
+   "Name",
+   "Phone",
+   "Address",
+   ""
+  ],
+  "site": "successlabsacademy.com"
  }
 }
