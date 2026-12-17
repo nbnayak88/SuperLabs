@@ -1,0 +1,987 @@
+{
+ "program": "Workshop",
+ "title": "Connect Pattern Book",
+ "subtitle": "Reusable patterns to connect any system to any other.",
+ "code": "SLA-20B-07",
+ "version": "1H.2027",
+ "duration": "About 4 hours, self-paced",
+ "summary": "The Connect Pattern Book is the signature book of the Integration Intelligence Lab. It is about connecting systems that already exist: describing an interface, choosing a proven pattern, mapping the data, handling failures and running the connection. It is not about building a product. SAP is used as the worked example, for instance an interface between an SAP system and a partner using SAP Integration Suite, but the book is product-agnostic, principle-oriented and evergreen: the same patterns work for Microsoft, Google, Amazon or any other platform. Each lab is short and practical, with a goal, four steps and a checkpoint. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Integration Tour, Handshake Day and Connect Week) are coming soon, and will be built one by one in the coming days.",
+ "outcomes": [
+  "Describe an interface clearly: who, what, when, how often and how much.",
+  "Tell point-to-point, hub and event-driven designs apart and choose between them.",
+  "Choose between API, file and message, and between synchronous and asynchronous.",
+  "Design the field mapping, security, error handling and retries.",
+  "Operate an interface with monitoring, ownership and documentation.",
+  "Use a catalogue sheet, a pattern selection guide and a readiness checklist.",
+  "See how the same patterns appear across the 11 GICS sectors."
+ ],
+ "agenda": [
+  [
+   "1",
+   "Start here",
+   "45 min"
+  ],
+  [
+   "2",
+   "Core concepts",
+   "1 hour 30 min"
+  ],
+  [
+   "3",
+   "The Pattern method",
+   "2 hours"
+  ],
+  [
+   "4",
+   "Tools, templates and practice",
+   "1 hour"
+  ],
+  [
+   "5",
+   "Industry lens",
+   "3 hours"
+  ],
+  [
+   "6",
+   "Global benchmarks",
+   "1 hour"
+  ]
+ ],
+ "prerequisites": [
+  "No special tools or system access. Paper, a pen and one real interface you know about are enough.",
+  "SAP is the worked example. You can substitute any product or platform you are connecting."
+ ],
+ "bring": [
+  "Printed or digital Pattern Book, a pen, plain paper, sticky notes, one real interface between two systems and a colleague as practice partner."
+ ],
+ "next7": [
+  "Complete Start here and describe your first interface on one page."
+ ],
+ "next30": [
+  "Finish the Pattern method on one real interface: description, pattern, mapping, test, failures and operation.",
+  "File one interface sheet and one readiness checklist for a colleague to review.",
+  "Watch for the Integration Tour, Handshake Day and Connect Week, coming soon."
+ ],
+ "blocked": [],
+ "units": [
+  {
+   "title": "Start here",
+   "practice": {
+    "aff": "I listen to both sides of every connection.",
+    "vis": "See two teams at one table, one diagram between them.",
+    "gra": "I am thankful for those who agreed on a format long before me.",
+    "int": "Today I will ask one question about how two systems talk."
+   },
+   "labs": [
+    {
+     "title": "Why integration is the hardest part",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "name why connecting systems is harder than building one.",
+     "steps": [
+      "Choose two systems you know that exchange data.",
+      "List three things that must be agreed: meaning, timing and format.",
+      "Write what happens when one side changes without telling the other.",
+      "Mark the agreement you think is weakest."
+     ],
+     "checkpoint": [
+      "Three agreements and one weak point are written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "How to read a pattern card",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "read a pattern card and use it to decide.",
+     "steps": [
+      "Read the pattern card layout: problem, forces, solution, trade-offs.",
+      "Pick any simple pattern, such as request and reply.",
+      "Find when it fits and when it does not.",
+      "Write one example from your work."
+     ],
+     "checkpoint": [
+      "One pattern is explained with where it fits and where it does not."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Pick your first interface",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "choose one real interface to work on through the book.",
+     "steps": [
+      "List five interfaces you know.",
+      "Score each for importance and for how often it fails.",
+      "Choose one to follow through the book.",
+      "Name its owner and its other side."
+     ],
+     "checkpoint": [
+      "One interface is chosen, with an owner and a counterpart."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Core concepts",
+   "practice": {
+    "aff": "I choose the simplest pattern that tells the truth.",
+    "vis": "See a clean map with only the lines that matter.",
+    "gra": "I am thankful for the engineers who wrote down the first standards.",
+    "int": "Today I will name one interface and what it carries."
+   },
+   "labs": [
+    {
+     "title": "Point-to-point, hub and event-driven",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "tell the three basic shapes apart and choose between them.",
+     "steps": [
+      "Draw three systems joined point to point.",
+      "Redraw them with a hub in the middle.",
+      "Redraw them with an event stream.",
+      "Write one benefit and one risk for each shape."
+     ],
+     "checkpoint": [
+      "Three drawings with one benefit and one risk each."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false,
+     "tables": [
+      {
+       "caption": "Table 1: Three shapes.",
+       "head": [
+        "Shape",
+        "Good when",
+        "Watch out for"
+       ],
+       "rows": [
+        [
+         "Point to point",
+         "Few systems, one-off link",
+         "Links multiply"
+        ],
+        [
+         "Hub",
+         "Many systems, shared rules",
+         "Hub becomes a bottleneck"
+        ],
+        [
+         "Event-driven",
+         "Many listeners, changes over time",
+         "Harder to trace"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "APIs, files and messages",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "choose the right carrier for the data.",
+     "steps": [
+      "Write what an API call, a file and a message each do.",
+      "Pick one interface from your list.",
+      "Say which carrier it uses and why.",
+      "Name one situation where another carrier would be better."
+     ],
+     "checkpoint": [
+      "One interface has a carrier chosen with a reason."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Synchronous and asynchronous",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "decide whether the caller waits or carries on.",
+     "steps": [
+      "Write when a caller must wait for the answer.",
+      "Write when it can carry on and be told later.",
+      "Pick one interface and classify it.",
+      "Write what happens if the answer is late."
+     ],
+     "checkpoint": [
+      "One interface is classified and the late-answer case is written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Security and authentication",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "protect an interface and its data.",
+     "steps": [
+      "List who may call the interface.",
+      "Choose how the caller proves who it is.",
+      "Write what data must be hidden in transit.",
+      "Write who rotates keys, and how often."
+     ],
+     "checkpoint": [
+      "A caller list, a proof method and key rotation are written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Error handling and retries",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "handle failure without losing or duplicating data.",
+     "steps": [
+      "List three failures: timeout, bad data and partner down.",
+      "Write what the system does for each.",
+      "Add a retry limit and a wait time.",
+      "Write where a failed message goes for a human to review."
+     ],
+     "checkpoint": [
+      "Three failures each have an action, and a retry limit is set."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Monitoring and ownership",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "make sure someone notices and someone acts.",
+     "steps": [
+      "List three signals: volume, errors and delay.",
+      "Set a normal range for each.",
+      "Name who is alerted and how.",
+      "Write what that person does first."
+     ],
+     "checkpoint": [
+      "Three signals, ranges, an owner and a first action are written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "The Pattern method",
+   "practice": {
+    "aff": "I describe, I choose, I map, I test and I operate.",
+    "vis": "See a clean flow lit from end to end, every step named.",
+    "gra": "I am thankful for every colleague who explained their side of the interface.",
+    "int": "Today I will write one mapping rule."
+   },
+   "labs": [
+    {
+     "title": "Describe the interface",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "write a one-page description anyone can read.",
+     "steps": [
+      "Write the two systems and the business reason.",
+      "Write what is sent, how often and how much.",
+      "Write who owns each side.",
+      "Ask the other side to correct the page."
+     ],
+     "checkpoint": [
+      "The other side has read and corrected the page."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Choose a pattern",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "pick a proven pattern for the interface.",
+     "steps": [
+      "List two or three candidate patterns.",
+      "Score each for fit, effort and risk.",
+      "Choose one and write why.",
+      "Note the pattern's known trade-offs."
+     ],
+     "checkpoint": [
+      "A pattern is chosen with scores and a reason."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Design the mapping",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "show how each field on one side becomes a field on the other.",
+     "steps": [
+      "List the fields on both sides.",
+      "Match them and note the rule when they differ.",
+      "Mark fields that are required, optional or derived.",
+      "Ask both owners to confirm the meaning."
+     ],
+     "checkpoint": [
+      "The mapping is confirmed by both owners."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Build and test the flow",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "run the interface with test data and compare the results.",
+     "steps": [
+      "Prepare five test messages, including one bad one.",
+      "Run them and check the receiving side.",
+      "Log each difference and fix it.",
+      "Repeat with a larger set."
+     ],
+     "checkpoint": [
+      "Five test messages are run, and differences are logged and fixed."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Handle failures",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "make failures visible and recoverable.",
+     "steps": [
+      "Trigger a timeout, a bad record and a duplicate on purpose.",
+      "Check what the system does with each.",
+      "Fix any message that is lost or duplicated.",
+      "Write the recovery steps for the support team."
+     ],
+     "checkpoint": [
+      "Each failure is handled and the recovery steps are written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Operate and document",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "hand the interface over to run safely.",
+     "steps": [
+      "Write the interface sheet: purpose, owners, schedule and volumes.",
+      "Add monitoring and the alert contact.",
+      "Write the steps to restart it.",
+      "Schedule a review in three months."
+     ],
+     "checkpoint": [
+      "A one-page interface sheet is complete and a review date is set."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Tools, templates and practice",
+   "practice": {
+    "aff": "A good catalogue lets a stranger see the whole estate.",
+    "vis": "See a sheet with every interface listed, owned and healthy.",
+    "gra": "I am thankful for simple lists that never forget.",
+    "int": "Today I will add one interface to a catalogue."
+   },
+   "labs": [
+    {
+     "title": "Interface catalogue sheet",
+     "time": "25 min",
+     "level": "Applied",
+     "team": "Pairs",
+     "goal": "practise cataloguing the interfaces of one area.",
+     "steps": [
+      "Open the sheet.",
+      "List five interfaces with source, target, carrier and owner.",
+      "Add volume, schedule and last problem.",
+      "Ask a partner to find one unclear row."
+     ],
+     "checkpoint": [
+      "Your partner reads the sheet and finds nothing unclear."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Pattern selection guide",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "practise choosing a pattern from a short guide.",
+     "steps": [
+      "Read the three questions: how many parties, how fast, how reliable.",
+      "Answer them for one interface.",
+      "Find the pattern the guide suggests.",
+      "Compare with your own choice."
+     ],
+     "checkpoint": [
+      "Your choice and the guide's suggestion are compared and explained."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Integration readiness checklist",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "practise checking an interface before go-live.",
+     "steps": [
+      "Open the checklist.",
+      "Tick each item with evidence: contract, test, security, monitoring, support.",
+      "Write the action for each open item.",
+      "Decide: ready, ready with actions, or not ready."
+     ],
+     "checkpoint": [
+      "Each item has evidence and a decision is recorded."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Industry lens: all 11 sectors",
+   "practice": {
+    "aff": "The same patterns can serve a patient, a customer or a city.",
+    "vis": "See one pattern card used in a hospital, a bank and a power company.",
+    "gra": "I am thankful for the people in every sector who keep systems talking.",
+    "int": "Today I will carry one pattern from one sector into another."
+   },
+   "labs": [
+    {
+     "title": "Energy: meter and field data exchange",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "connect field and meter data to the enterprise systems.",
+     "steps": [
+      "Pick one data flow, such as meter readings to billing.",
+      "Choose the carrier and the pattern.",
+      "Write what happens to a late or missing reading.",
+      "Name the owner on each side."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Materials: plant to enterprise data",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "connect plant and quality data to planning.",
+     "steps": [
+      "Pick one flow, such as batch results to planning.",
+      "Choose a file, API or message and explain why.",
+      "Write the check for missing batches.",
+      "Name the owner on each side."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industrials: shop floor to enterprise",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "connect machine data to enterprise systems.",
+     "steps": [
+      "Pick one machine signal, such as output count.",
+      "Choose the pattern, such as event stream.",
+      "Write how the enterprise side handles a burst of signals.",
+      "Write what is shown if a machine goes offline."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Discretionary: orders and inventory",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "connect online orders to stock and delivery.",
+     "steps": [
+      "Pick the order-to-stock flow.",
+      "Choose synchronous or asynchronous and explain why.",
+      "Write what happens when stock is wrong.",
+      "Name the owner of the stock figure."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Staples: retailer and supplier exchange",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "connect orders and shipment notices with partners.",
+     "steps": [
+      "Pick one partner exchange, such as order and shipping notice.",
+      "Choose a format both sides can agree.",
+      "Write what happens when a notice arrives before the order.",
+      "Write how a mismatch is reported to the partner."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Health Care: clinical data exchange",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "exchange clinical data with privacy and accuracy first.",
+     "steps": [
+      "Pick one exchange, such as lab results to a clinic.",
+      "Name the standard in use and who maintains it.",
+      "Write the patient matching check.",
+      "Write who may see the data and how this is logged."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Financials: payments and messaging",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "connect payments with exact, traceable messages.",
+     "steps": [
+      "Pick one payment flow.",
+      "Write what must be unique and never duplicated.",
+      "Write what happens on timeout: retry or investigate.",
+      "Write the daily reconciliation check."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Information Technology: partner APIs",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "offer an interface that partners can use safely.",
+     "steps": [
+      "Pick one API you offer or use.",
+      "Write the contract: inputs, outputs and limits.",
+      "Write how versions change without breaking partners.",
+      "Write the rate limit and what a caller sees when it is hit."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Communication Services: network events to billing",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "carry network usage events to billing.",
+     "steps": [
+      "Pick one event type, such as call or data session.",
+      "Choose the pattern for high volume.",
+      "Write how duplicates and late events are handled.",
+      "Write one check that usage equals billed usage."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Utilities: grid events and customer systems",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "connect grid events to customer and field systems.",
+     "steps": [
+      "Pick one event, such as an outage.",
+      "Write which systems must know and how fast.",
+      "Write what a customer sees if one system is slow.",
+      "Name the owner of the outage status."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Real Estate: property, lease and finance systems",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "connect leasing, maintenance and finance.",
+     "steps": [
+      "Pick one flow, such as lease start to billing.",
+      "Choose the carrier and pattern.",
+      "Write what happens when a lease changes mid-month.",
+      "Name the owner on each side."
+     ],
+     "checkpoint": [
+      "One interface has a pattern, a failure case and an owner, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Global benchmarks",
+   "practice": {
+    "aff": "I learn from the best and then make it my own.",
+    "vis": "See yourself reading a public pattern and noting one idea to try.",
+    "gra": "I am thankful for those who publish what they learn.",
+    "int": "Today I will separate a claim from its evidence."
+   },
+   "labs": [
+    {
+     "title": "Companies to study",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "learn how leading integration providers describe their patterns.",
+     "steps": [
+      "Pick one: SAP, MuleSoft, Boomi or the Apache Camel community.",
+      "Read one public guide or pattern page from it.",
+      "Separate the claim from the evidence.",
+      "Write one practice you could reuse. Verify current details before you rely on them."
+     ],
+     "checkpoint": [
+      "One lesson is written and the claim and evidence are separated."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industries to benchmark",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "compare how two industries standardise data exchange.",
+     "steps": [
+      "Pick two: Financials, Health Care or Industrials.",
+      "Compare their standards, such as ISO 20022 and HL7 FHIR.",
+      "Note one rule that limits each.",
+      "Write one lesson that carries over."
+     ],
+     "checkpoint": [
+      "One carry-over lesson is written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Institutions to follow",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "find trusted references for integration work.",
+     "steps": [
+      "Pick one: University of Stuttgart, Hasso Plattner Institute, HL7 International or the Enterprise Integration Patterns book by Hohpe and Woolf.",
+      "Find one public paper or guide.",
+      "Write what it says in two sentences, in your own words.",
+      "Note how you would use it in your next interface."
+     ],
+     "checkpoint": [
+      "A reference is chosen and summarised in two sentences."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "aff": "I connect with clarity, and every message I design is understood.",
+  "vis": "See two systems exchanging messages smoothly, a quiet dashboard and a team at ease.",
+  "gra": "I am thankful for the teams on the other side of every interface.",
+  "int": "Today I will write one interface down so a stranger can follow it."
+ },
+ "tagline": "Describe. Pattern. Connect.",
+ "front": {
+  "letter": {
+   "title": "A note from the Founder",
+   "paras": [
+    "Dear Learner,",
+    "Long before there were networks, there were roads, and long before roads, there were footpaths worn by people who needed to meet. Trade, language and friendship all began where two paths crossed. Every civilization is, in the end, a pattern of connections that someone chose to keep open.",
+    "An enterprise is a village made of systems. Orders live in one, people in another, money in a third, and each speaks in its own dialect. Nothing works until they talk. Yet a connection is more than a wire. It is an agreement about meaning: when I say customer, do you hear the same person? When I say yesterday, do we mean the same day?",
+    "The Integration Intelligence Lab calls this craft Connect. It does not begin with technology. It begins with a conversation between two teams, followed by a pattern that has served many before them. This Connect Pattern Book is a companion for that craft. We are not building a product here. We study how existing products and platforms are connected, and SAP is our worked example. The method is product-agnostic, principle-oriented and evergreen, so it serves Microsoft, Google, Amazon or whatever you meet next. We revise it every six months.",
+    "This is what we mean by Architecting Experiences for a Better World: a refund that reaches a customer on time, a lab result that reaches a doctor before the patient leaves, a light that comes back on after a storm. Nobody sees the connection. They only feel that things work.",
+    "Begin with the person on the other side. Describe before you decide. Choose a pattern that others have trusted. And leave a note for the stranger who will keep it running when you are gone.",
+    "With gratitude, and faith in you,"
+   ],
+   "name": "Dr. Niladri Bihari Nayak",
+   "role": "Founder and Enterprise Architect, SuccessLabs Academy",
+   "photo": "founder.png"
+  },
+  "maximize": {
+   "title": "How to get the most from this book",
+   "intro": "This is a working book, not a reading book. These eight habits will return the most for the time you give it.",
+   "items": [
+    [
+     "Set your intent first",
+     "Complete the \"This Book Belongs To\" page before anything else. A goal written in your own hand pulls you forward."
+    ],
+    [
+     "Open with the daily practice",
+     "Say your affirmation, visualization, gratitude and intent aloud. It takes one minute and sets the tone for the work."
+    ],
+    [
+     "Follow the rhythm: Describe, Pattern, Connect",
+     "Describe the interface. Choose a proven pattern. Then connect and test."
+    ],
+    [
+     "Take one lab at a time",
+     "Finish the checkpoint before you move on. Small, complete steps beat long, rushed ones."
+    ],
+    [
+     "Work on one real interface",
+     "Use the same interface through the Pattern method, so each lab builds on the last."
+    ],
+    [
+     "Draw on paper first",
+     "A pen and a blank page show the flow faster than any tool. Move to software once the idea is clear."
+    ],
+    [
+     "Meet the other side",
+     "Every interface has two owners. Show them your page before you finish it."
+    ],
+    [
+     "Share your catalogue",
+     "Show your interface sheet to a colleague. Teaching it once makes it yours."
+    ]
+   ]
+  },
+  "personal": {
+   "title": "This book belongs to",
+   "intro": "Take three slow breaths and settle. What you write on this page is a promise to yourself. Write it with a calm mind and an open heart.",
+   "fields": [
+    [
+     "Name",
+     "",
+     1
+    ],
+    [
+     "Address",
+     "",
+     2
+    ],
+    [
+     "My goal",
+     "What do I wish to become or achieve by the end of this book?",
+     2
+    ],
+    [
+     "My affirmation",
+     "Write it in the present tense: \"I am...\"",
+     1
+    ],
+    [
+     "My visualization",
+     "See it as already done. Where are you, what do you see, how do you feel?",
+     2
+    ],
+    [
+     "My gratitude",
+     "I am thankful for...",
+     1
+    ],
+    [
+     "My intention",
+     "With a calm mind, I intend to...",
+     2
+    ],
+    [
+     "Date and signature",
+     "",
+     1
+    ]
+   ],
+   "close": "May your effort be steady and your heart at peace."
+  }
+ },
+ "back": {
+  "tag": "ARCHITECTING EXPERIENCES FOR A BETTER WORLD",
+  "mission": [
+   "Clear",
+   "Connected",
+   "Reliable"
+  ],
+  "quote": "Every connection is a promise two teams make, and a pattern is how they keep it.",
+  "quote_by": "Integration Intelligence Lab",
+  "fields": [
+   "Name",
+   "Phone",
+   "Address",
+   ""
+  ],
+  "site": "successlabsacademy.com"
+ },
+ "quotes": [
+  "Every connection is a promise about what will be said and what will be heard.",
+  "Integration is the art of making two systems agree on one meaning.",
+  "A pattern is a solution that has already survived somebody else's bad day.",
+  "Connect the business first, then the systems.",
+  "The best interface is the one nobody notices.",
+  "An API is a contract; write it as if a stranger must honour it.",
+  "A message sent is not a message understood.",
+  "Retry politely, and never twice without a limit.",
+  "Name an owner for every interface, or the interface will name one for you.",
+  "A file, an API and an event are three ways of saying hello.",
+  "Point to point is easy until there are forty points.",
+  "A hub is a meeting place; a bad hub is a traffic jam.",
+  "Events let systems listen without interrupting.",
+  "Asynchronous means trusting that the answer will come, and planning for when it does not.",
+  "Security is the lock on the door and the check on the key.",
+  "Map the fields with the same care you would give a translation of a contract.",
+  "If two systems disagree, find the source of truth before you find the bug.",
+  "Monitor the connection like a pulse.",
+  "A silent failure is the most expensive kind.",
+  "Log enough to tell the story, not so much that the story is lost.",
+  "Idempotence is the quiet virtue of a safe retry.",
+  "Version your interface, because the future will want to change it.",
+  "Good errors say what happened, where, and what to do next.",
+  "Test the edge cases: the empty field, the late message, the duplicate.",
+  "One catalogue of interfaces is worth a hundred meetings.",
+  "A diagram of integrations tells you where to look when something stops.",
+  "The shortest path between two systems is rarely a straight line.",
+  "Standards are the common language that spares everyone a translator.",
+  "Decouple, so one change does not become ten.",
+  "Throttle kindly; the other side has other callers.",
+  "Data in flight deserves the same respect as data at rest.",
+  "A handshake needs two hands: agree the terms with the other team.",
+  "Reconcile at the end of the day, and sleep at night.",
+  "Idle systems are forgiving; busy ones reveal the design.",
+  "Treat an interface change like a change to a public road.",
+  "A dead letter queue is a place for problems to wait for a human.",
+  "The integration that works on Monday must still work on payday.",
+  "Do not move data you cannot explain.",
+  "Make the happy path boring and the unhappy path visible.",
+  "Many systems, one customer: connect for the person at the end.",
+  "Where two teams meet, write it down.",
+  "The best patterns are the ones you can explain on a napkin.",
+  "Observe before you optimise.",
+  "A timeout is a decision made in advance about patience.",
+  "Pick the simplest pattern that survives your real volume.",
+  "Credentials are borrowed trust; rotate them often.",
+  "Every field has an owner, a meaning and a format.",
+  "When in doubt, ask what the receiving team will do with the message.",
+  "Integration debt hides until the day of the upgrade.",
+  "Connect with intent and the enterprise starts to feel like one body.",
+  "A good connection makes two strangers feel like colleagues.",
+  "Plan for the day the partner is down.",
+  "Document the interface as though you will be on holiday when it breaks.",
+  "Backpressure is how a system says: please slow down.",
+  "Contracts first, code second.",
+  "Test with the data the partner actually sends, not the data they promised.",
+  "A pattern catalogue is a library of quiet decisions.",
+  "What you can measure, you can usually fix.",
+  "Lines on a diagram are people on a call at midnight.",
+  "Small, well-named interfaces make a large estate calm."
+ ],
+ "shlokas": [
+  [
+   "यत्र विश्वं भवत्येकनीडम्",
+   "yatra viśvaṃ bhavaty eka-nīḍam",
+   "Where the whole world becomes a single nest.",
+   "Yajurveda 32.8"
+  ],
+  [
+   "समानो मन्त्रः समितिः समानी",
+   "samāno mantraḥ samitiḥ samānī",
+   "Let our counsel be common and our gathering one.",
+   "Rigveda 10.191.3"
+  ],
+  [
+   "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन",
+   "ātmaupamyena sarvatra samaṃ paśyati yo 'rjuna",
+   "One who sees all beings by the measure of the self sees equally everywhere.",
+   "Bhagavad Gita 6.32"
+  ],
+  [
+   "समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम्",
+   "samaṃ sarveṣu bhūteṣu tiṣṭhantaṃ parameśvaram",
+   "The Supreme abides equally in all beings.",
+   "Bhagavad Gita 13.28"
+  ],
+  [
+   "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु",
+   "suhṛn-mitrāry-udāsīna-madhyastha-dveṣya-bandhuṣu",
+   "Equal toward friend and foe, neutral and mediator, the disliked and the kin.",
+   "Bhagavad Gita 6.9"
+  ],
+  [
+   "परोपकारः पुण्याय पापाय परपीडनम्",
+   "paropakāraḥ puṇyāya pāpāya para-pīḍanam",
+   "Helping others brings merit; harming others brings wrong.",
+   "Subhashita"
+  ],
+  [
+   "सत्येन धार्यते पृथ्वी",
+   "satyena dhāryate pṛthvī",
+   "The earth is upheld by truth.",
+   "Rigveda 10.85.1"
+  ],
+  [
+   "तस्मै श्रीगुरवे नमः",
+   "tasmai śrī-gurave namaḥ",
+   "Salutations to that teacher who shows the way.",
+   "Guru Stotra"
+  ],
+  [
+   "संहतिः कार्यसाधिका",
+   "saṃhatiḥ kārya-sādhikā",
+   "Unity accomplishes the task.",
+   "Hitopadesha"
+  ],
+  [
+   "सर्वेषां स्वस्तिर्भवतु सर्वेषां शान्तिर्भवतु",
+   "sarveṣāṃ svastir bhavatu sarveṣāṃ śāntir bhavatu",
+   "May there be well-being for all, may there be peace for all.",
+   "Shanti Mantra"
+  ]
+ ]
+}
