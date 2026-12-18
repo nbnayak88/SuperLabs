@@ -1,0 +1,975 @@
+{
+ "program": "Workshop",
+ "title": "Prototype Sketchbook",
+ "subtitle": "Sketch it today. Test it tomorrow. Ship the best version.",
+ "code": "SLA-20B-14",
+ "version": "1H.2027",
+ "duration": "About 4 hours, self-paced",
+ "summary": "The Prototype Sketchbook is the signature book of the Product Prototyping Lab. It is about prototyping: picking one problem, sketching many ideas, choosing and flowing the best one, building a clickable version, testing it with five users and deciding whether to iterate, pivot or build. It is not about building a finished product. SAP-style business apps and screens are used as the worked example, but the book is product-agnostic, principle-oriented and evergreen: the same method works for Microsoft, Google, Amazon or any other product. Each lab is short and practical, with a goal, four steps and a checkpoint. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Prototype Tour, Demo Day and Prototype Week) are coming soon, and will be built one by one in the coming days.",
+ "outcomes": [
+  "Say why you prototype before you build, and sketch an idea in 15 minutes.",
+  "Choose the right fidelity: paper, wireframe or clickable.",
+  "Draw user flows and screens.",
+  "Run a usability test with five users.",
+  "Use AI tools to prototype faster, with judgement.",
+  "Decide: iterate, pivot or build.",
+  "See how the same method appears across the 11 GICS sectors."
+ ],
+ "agenda": [
+  [
+   "1",
+   "Start here",
+   "45 min"
+  ],
+  [
+   "2",
+   "Core concepts",
+   "1 hour 30 min"
+  ],
+  [
+   "3",
+   "The Sketch method",
+   "2 hours"
+  ],
+  [
+   "4",
+   "Tools, templates and practice",
+   "1 hour"
+  ],
+  [
+   "5",
+   "Industry lens",
+   "3 hours"
+  ],
+  [
+   "6",
+   "Global benchmarks",
+   "1 hour"
+  ]
+ ],
+ "prerequisites": [
+  "No special tools. Paper, a pen and one real or imagined idea are enough.",
+  "SAP-style business screens are the worked example. You can substitute any product you design or support."
+ ],
+ "bring": [
+  "Printed or digital Sketchbook, a pen, plain paper, sticky notes, a timer, one idea you care about and five people willing to try it."
+ ],
+ "next7": [
+  "Complete Start here and sketch one idea in 15 minutes."
+ ],
+ "next30": [
+  "Run the Sketch method on one real problem: ten ideas, one flow, one clickable version, five tests.",
+  "File one screen sketch, one test script and one review scorecard for a colleague to review.",
+  "Watch for the Prototype Tour, Demo Day and Prototype Week, coming soon."
+ ],
+ "blocked": [],
+ "units": [
+  {
+   "title": "Start here",
+   "practice": {
+    "aff": "I begin with a pencil and an open mind.",
+    "vis": "See a page of rough boxes, each one a possible answer.",
+    "gra": "I am thankful for the designers who made drawing feel safe.",
+    "int": "Today I will draw one rough screen in ten minutes."
+   },
+   "labs": [
+    {
+     "title": "Why prototype before you build",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see what a prototype saves.",
+     "steps": [
+      "Write an idea you could build.",
+      "List three things you do not know about it.",
+      "Write how a sketch could answer each.",
+      "Write what building first would cost."
+     ],
+     "checkpoint": [
+      "Three unknowns have a sketch-based test."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "How to use the Sketchbook pages",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "use the pages as a working notebook.",
+     "steps": [
+      "Read the contents page.",
+      "Pick the three templates you will use first.",
+      "Choose one idea to carry through the book.",
+      "Write today's date on the first page."
+     ],
+     "checkpoint": [
+      "One idea is chosen and dated."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Sketch your first idea in 15 minutes",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "get a first idea on paper quickly.",
+     "steps": [
+      "Set a 15-minute timer.",
+      "Draw three rough screens.",
+      "Label what the user does on each.",
+      "Show them to one person."
+     ],
+     "checkpoint": [
+      "Three rough screens are shown to one person."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Core concepts",
+   "practice": {
+    "aff": "I match effort to what I need to learn.",
+    "vis": "See a dial from paper to clickable, set just right.",
+    "gra": "I am thankful for plain tools that let me think.",
+    "int": "Today I will remove one screen that is not needed."
+   },
+   "labs": [
+    {
+     "title": "Fidelity levels",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "choose paper, wireframe or clickable.",
+     "steps": [
+      "Write what you need to learn.",
+      "Pick the lowest fidelity that can answer it.",
+      "Write what that level cannot show.",
+      "Note when you will move up."
+     ],
+     "checkpoint": [
+      "A fidelity level is chosen with reasons."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false,
+     "tables": [
+      {
+       "caption": "Table 1: Fidelity levels.",
+       "head": [
+        "Level",
+        "Good for",
+        "Not good for"
+       ],
+       "rows": [
+        [
+         "Paper",
+         "Ideas and flow",
+         "Real interaction"
+        ],
+        [
+         "Wireframe",
+         "Layout and labels",
+         "Look and feel"
+        ],
+        [
+         "Clickable",
+         "Task testing",
+         "Real data and speed"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "User flows and screens",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "draw how a user gets a job done.",
+     "steps": [
+      "Write the user and the task.",
+      "List the steps from start to finish.",
+      "Draw one box for each screen.",
+      "Remove any step that is not needed."
+     ],
+     "checkpoint": [
+      "A flow has a user, a task and the fewest steps."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Design systems and consistency",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "keep screens consistent.",
+     "steps": [
+      "List the buttons, labels and colours you use.",
+      "Choose one style for each.",
+      "Write three rules in plain words.",
+      "Check two screens against the rules."
+     ],
+     "checkpoint": [
+      "Three design rules are written and checked."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Usability testing",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "learn how a test works.",
+     "steps": [
+      "Write one task for a user.",
+      "Decide what you will watch for.",
+      "Write what you will not say.",
+      "Plan where you will note what happens."
+     ],
+     "checkpoint": [
+      "A test has a task, signals and a silence rule."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Prototype with AI tools",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "use an AI tool to explore, not to decide.",
+     "steps": [
+      "Write a clear prompt for one screen.",
+      "Ask for three variations.",
+      "Choose one and write why.",
+      "Change two things by hand."
+     ],
+     "checkpoint": [
+      "One variation is chosen and changed by hand. Check output before sharing."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Feedback loops",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "turn feedback into the next version.",
+     "steps": [
+      "Collect five comments.",
+      "Group them into themes.",
+      "Choose one theme to act on.",
+      "Write what you will test next."
+     ],
+     "checkpoint": [
+      "Feedback is grouped and one theme is chosen."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "The Sketch method",
+   "practice": {
+    "aff": "I solve one problem at a time.",
+    "vis": "See five users finish a task and smile.",
+    "gra": "I am thankful for the users who gave me their honest time.",
+    "int": "Today I will watch one person use something and say nothing."
+   },
+   "labs": [
+    {
+     "title": "Pick the one problem to solve",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "choose a single problem.",
+     "steps": [
+      "List three problems your users have.",
+      "Rate each by pain and frequency.",
+      "Choose one.",
+      "Write it as a one-line question."
+     ],
+     "checkpoint": [
+      "One problem is written as a one-line question."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Sketch ten ideas",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "generate many rough ideas fast.",
+     "steps": [
+      "Set a ten-minute timer.",
+      "Draw ten different ideas, one box each.",
+      "Do not judge while drawing.",
+      "Mark the three you like most."
+     ],
+     "checkpoint": [
+      "Ten ideas are drawn and three are marked."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Choose and flow the best idea",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "pick one and draw its flow.",
+     "steps": [
+      "Compare the three on your problem.",
+      "Choose one and say why.",
+      "Draw its flow in five to seven screens.",
+      "Check each screen has one job."
+     ],
+     "checkpoint": [
+      "One idea has a flow of five to seven screens."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Build the clickable version",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "make the flow tappable.",
+     "steps": [
+      "Pick a tool you know.",
+      "Make each screen and link them.",
+      "Test the path yourself.",
+      "Fix anything that breaks."
+     ],
+     "checkpoint": [
+      "The whole path can be tapped from start to finish."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Test with five users",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "learn from real people.",
+     "steps": [
+      "Find five people who are not your friends.",
+      "Give each the same task.",
+      "Watch and note where they hesitate.",
+      "Thank each and ask one question."
+     ],
+     "checkpoint": [
+      "Five tests are noted with hesitation points."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Decide: iterate, pivot or build",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "decide with evidence.",
+     "steps": [
+      "List what worked and what failed.",
+      "Write the evidence for each.",
+      "Choose iterate, pivot or build.",
+      "Write the next step and date."
+     ],
+     "checkpoint": [
+      "A decision, evidence and next step are written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Tools, templates and practice",
+   "practice": {
+    "aff": "Simple templates keep my thinking clear.",
+    "vis": "See a page of screens, a script and a scorecard, all filled in.",
+    "gra": "I am thankful for plain pages that keep me honest.",
+    "int": "Today I will complete one template in full."
+   },
+   "labs": [
+    {
+     "title": "Screen sketch template",
+     "time": "25 min",
+     "level": "Applied",
+     "team": "Pairs",
+     "goal": "practise sketching a screen with notes.",
+     "steps": [
+      "Open the template.",
+      "Draw one screen and label each part.",
+      "Write the user's goal and the main action.",
+      "Show it to a colleague."
+     ],
+     "checkpoint": [
+      "A screen has labels, a goal and a main action."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Usability test script",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "practise writing a test script.",
+     "steps": [
+      "Open the template.",
+      "Write the welcome, tasks and closing questions.",
+      "Add what you will watch for.",
+      "Run it with a colleague."
+     ],
+     "checkpoint": [
+      "A colleague follows the script and finds nothing unclear."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Prototype review scorecard",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "practise scoring a prototype fairly.",
+     "steps": [
+      "Open the template.",
+      "Score clarity, flow, consistency and fit.",
+      "Write one piece of evidence for each score.",
+      "Ask a colleague to challenge one score."
+     ],
+     "checkpoint": [
+      "Each score has evidence and one has been challenged."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Industry lens: all 11 sectors",
+   "practice": {
+    "aff": "The same sketch method can serve any user in any sector.",
+    "vis": "See one method used for a nurse, a shopper and an operator.",
+    "gra": "I am thankful for the users in every sector who showed me their day.",
+    "int": "Today I will carry one sketching idea from one sector into another."
+   },
+   "labs": [
+    {
+     "title": "Energy: field and control screens",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype screens used in the field or control room.",
+     "steps": [
+      "Pick one energy user.",
+      "Write their task in rough conditions.",
+      "Sketch one screen they can use with gloves on.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Materials: quality and batch screens",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype screens for quality and batch records.",
+     "steps": [
+      "Pick one materials user.",
+      "Write the check they must record.",
+      "Sketch one entry screen.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industrials: operator dashboards",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype dashboards for operators.",
+     "steps": [
+      "Pick one operator.",
+      "Write the three things they must notice.",
+      "Sketch the dashboard.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Discretionary: shopping flows",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype a shopping flow.",
+     "steps": [
+      "Pick one shopper and one product.",
+      "Draw the flow from search to purchase.",
+      "Mark where a shopper might leave.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Staples: reorder and promotion screens",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype a simple reorder or promotion screen.",
+     "steps": [
+      "Pick one store or buyer user.",
+      "Write the reorder task.",
+      "Sketch the screen.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Health Care: patient and clinician apps",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype screens for patients and clinicians.",
+     "steps": [
+      "Pick one patient or clinician.",
+      "Write the task they do in a hurry.",
+      "Sketch a screen that forgives errors.",
+      "Write one safe way to test it."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Financials: onboarding screens",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype an onboarding flow.",
+     "steps": [
+      "Pick one new customer.",
+      "List the checks the flow must cover.",
+      "Sketch each step and its explanation.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Information Technology: developer tools",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype a tool for developers.",
+     "steps": [
+      "Pick one developer task.",
+      "Write what they type or click.",
+      "Sketch the main view.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Communication Services: content apps",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype a content app.",
+     "steps": [
+      "Pick one reader or viewer.",
+      "Sketch the first screen they see.",
+      "Mark what makes them scroll or leave.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Utilities: service and meter screens",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype a customer service screen.",
+     "steps": [
+      "Pick one customer with a problem.",
+      "Write the task: report, pay or check.",
+      "Sketch the screen.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Real Estate: viewing and booking screens",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prototype a viewing or booking flow.",
+     "steps": [
+      "Pick one tenant or buyer.",
+      "Draw the flow to book a viewing.",
+      "Mark where they might hesitate.",
+      "Write one test you would run."
+     ],
+     "checkpoint": [
+      "One screen has a user, a task and a test, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Global benchmarks",
+   "practice": {
+    "aff": "I learn from the best studios and then find my own line.",
+    "vis": "See yourself reading a public design guide and noting one idea to test.",
+    "gra": "I am thankful for those who publish what they learn about design.",
+    "int": "Today I will separate a claim from its evidence."
+   },
+   "labs": [
+    {
+     "title": "Companies to study",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "learn how leading companies describe their design practice.",
+     "steps": [
+      "Pick one: IDEO, Apple, Figma or Google Ventures (design sprint).",
+      "Read one public guide or case on design.",
+      "Separate the claim from the evidence.",
+      "Write one practice you could reuse. Verify current details before you rely on them."
+     ],
+     "checkpoint": [
+      "One lesson is written and the claim and evidence are separated."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industries to benchmark",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "compare how two industries design and test.",
+     "steps": [
+      "Pick two: Consumer Discretionary, Health Care or Information Technology.",
+      "Compare how they test and what limits them.",
+      "Note one rule that limits each.",
+      "Write one lesson that carries over."
+     ],
+     "checkpoint": [
+      "One carry-over lesson is written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Universities and institutions to follow",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "find trusted research on design and interaction.",
+     "steps": [
+      "Pick one: Stanford d.school, MIT Media Lab, Royal College of Art or Carnegie Mellon Human-Computer Interaction Institute.",
+      "Find one public paper or guide.",
+      "Write what it says in two sentences, in your own words.",
+      "Note how you would test it on a prototype."
+     ],
+     "checkpoint": [
+      "A source is chosen and summarised in two sentences."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "aff": "I draw before I decide, I listen before I defend and I change what I learn is wrong.",
+  "vis": "See a user tapping through your prototype without a single question.",
+  "gra": "I am thankful for every person who tried my rough idea and told me the truth.",
+  "int": "Today I will sketch one screen and show it to one person."
+ },
+ "tagline": "Sketch. Test. Decide.",
+ "front": {
+  "letter": {
+   "title": "A note from the Founder",
+   "paras": [
+    "Dear Learner,",
+    "Before the great temples were built, someone drew in the sand with a stick. The line was crooked and the plan was small. A friend looked at it, laughed, moved a line and added a door. The temple that rose years later carried that door in its stone, and the sand drawing was long forgotten.",
+    "A sketch is the sand drawing. It asks cheaply what the finished work will ask expensively: is this the right place, the right shape, the right door? A sketch that is wrong costs a minute. A building that is wrong costs a lifetime. That is why those who make well begin with a stick, a pencil or a sticky note, and let other people look.",
+    "The Product Prototyping Lab calls this craft Prototype. This Prototype Sketchbook is a companion for it. We are not building a product here. We study how existing products are shaped and tested, and SAP-style business screens are our worked example. The method is product-agnostic, principle-oriented and evergreen, so it serves Microsoft, Google, Amazon or whatever you design next. We revise it every six months.",
+    "This is what we mean by Architecting Experiences for a Better World: a person who opens a screen and feels, without knowing why, that someone thought of them. That feeling begins on paper, with a crooked line, and a friend who is not afraid to say, add a door.",
+    "Begin with one problem. Draw ten ideas. Let five people try the best one. Listen more than you explain. And ship the version that taught you the most.",
+    "With gratitude, and faith in you,"
+   ],
+   "name": "Dr. Niladri Bihari Nayak",
+   "role": "Founder and Enterprise Architect, SuccessLabs Academy",
+   "photo": "founder.png"
+  },
+  "maximize": {
+   "title": "How to get the most from this book",
+   "intro": "This is a working book, not a reading book. These eight habits will return the most for the time you give it.",
+   "items": [
+    [
+     "Set your intent first",
+     "Complete the \"This Book Belongs To\" page before anything else. A goal written in your own hand pulls you forward."
+    ],
+    [
+     "Open with the daily practice",
+     "Say your affirmation, visualization, gratitude and intent aloud. It takes one minute and sets the tone for the work."
+    ],
+    [
+     "Follow the rhythm: Sketch, Test, Decide",
+     "Sketch quickly. Test with real people. Decide on evidence."
+    ],
+    [
+     "Take one lab at a time",
+     "Finish the checkpoint before you move on. Small, complete steps beat long, rushed ones."
+    ],
+    [
+     "Work on one real idea",
+     "Use the same idea through the Sketch method, so each lab builds on the last."
+    ],
+    [
+     "Draw on paper first",
+     "A pen and a blank page show the gaps faster than any tool. Move to software once the idea is clear."
+    ],
+    [
+     "Test with people who are not your friends",
+     "A stranger finds what a friend politely overlooks."
+    ],
+    [
+     "Share your sketches",
+     "Show your screens and scorecard to a colleague. Teaching it once makes it yours."
+    ]
+   ]
+  },
+  "personal": {
+   "title": "This book belongs to",
+   "intro": "Take three slow breaths and settle. What you write on this page is a promise to yourself. Write it with a calm mind and an open heart.",
+   "fields": [
+    [
+     "Name",
+     "",
+     1
+    ],
+    [
+     "Address",
+     "",
+     2
+    ],
+    [
+     "My goal",
+     "What do I wish to become or achieve by the end of this book?",
+     2
+    ],
+    [
+     "My affirmation",
+     "Write it in the present tense: \"I am...\"",
+     1
+    ],
+    [
+     "My visualization",
+     "See it as already done. Where are you, what do you see, how do you feel?",
+     2
+    ],
+    [
+     "My gratitude",
+     "I am thankful for...",
+     1
+    ],
+    [
+     "My intention",
+     "With a calm mind, I intend to...",
+     2
+    ],
+    [
+     "Date and signature",
+     "",
+     1
+    ]
+   ],
+   "close": "May your effort be steady and your heart at peace."
+  }
+ },
+ "back": {
+  "tag": "ARCHITECTING EXPERIENCES FOR A BETTER WORLD",
+  "mission": [
+   "Curious",
+   "Playful",
+   "Honest"
+  ],
+  "quote": "A sketch is a question drawn in pencil, and every test is its answer.",
+  "quote_by": "Product Prototyping Lab",
+  "fields": [
+   "Name",
+   "Phone",
+   "Address",
+   ""
+  ],
+  "site": "successlabsacademy.com"
+ },
+ "quotes": [
+  "A sketch is a question drawn in pencil.",
+  "Fall in love with the problem, not the first drawing.",
+  "Ten rough ideas beat one polished guess.",
+  "Paper is the cheapest place to be wrong.",
+  "A prototype exists to be changed.",
+  "Show it before it is ready; that is when feedback is kind.",
+  "If you cannot sketch it, you cannot yet explain it.",
+  "Make it just real enough to test.",
+  "A clickable screen teaches what a long meeting cannot.",
+  "Five honest users find most of what is broken.",
+  "Watch what people do, then ask why.",
+  "A user who gets lost is giving you a map.",
+  "Never defend a sketch; learn from it.",
+  "Start with one screen and one task.",
+  "The best interface is one the user never has to think about.",
+  "Consistency is a quiet form of kindness.",
+  "A design system is a shared memory for the team.",
+  "Small boxes, big conversations.",
+  "Draw the flow before you draw the buttons.",
+  "Every extra screen is a question the user must answer.",
+  "Fidelity is a dial, not a goal.",
+  "Test the riskiest idea first.",
+  "A wireframe has no opinions about colour, so it hears more.",
+  "Throw away the first version without grief.",
+  "The prototype that teaches you something has already paid for itself.",
+  "Good feedback is specific, and good listening is silent.",
+  "Ask users to do, not to opine.",
+  "Where the finger hesitates, the design is unclear.",
+  "An idea in a drawer cannot be improved.",
+  "AI can draw quickly; only you can decide what is worth drawing.",
+  "Use the tool to explore, and your judgement to choose.",
+  "Iterate, pivot or build: decide on evidence, not on pride.",
+  "Name the assumption behind each screen.",
+  "A prototype is a promise you are free to break.",
+  "Cheap mistakes make expensive ones rare.",
+  "Design for the tired user at the end of a long day.",
+  "Accessibility is a design choice, not a late patch.",
+  "A screen should have one job.",
+  "Make the next step obvious and the wrong step hard.",
+  "Shorten the distance between idea and feedback.",
+  "The pencil is mightier than the roadmap on day one.",
+  "Test with people who are not your friends.",
+  "Let the user struggle a little before you help.",
+  "A sticky note can be a screen and a screen can be a lie.",
+  "Show the flow, and the details will find their place.",
+  "Clarity beats cleverness in every interface.",
+  "Patient design is faster than hurried rework.",
+  "The review scorecard keeps taste honest.",
+  "Build the smallest thing that can disappoint you.",
+  "Every prototype ends with a decision.",
+  "A dashboard is a sketch of what an operator must notice.",
+  "Onboarding is the first promise an app makes.",
+  "A clinician's screen must forgive a busy hand.",
+  "Developers forgive plain screens and never forgive confusion.",
+  "Content apps live or die in the first scroll.",
+  "Learn from the studios, then draw your own line.",
+  "Let the user's words become your labels.",
+  "Feedback is a gift that arrives badly wrapped.",
+  "Ship the best version, not the first one.",
+  "A good sketchbook is full of crossed-out ideas."
+ ],
+ "shlokas": [
+  [
+   "यथा खनन् खनित्रेण नरो वार्यधिगच्छति",
+   "yathā khanan khanitreṇa naro vāry adhigacchati",
+   "As one digging with a spade reaches water, so the diligent reach knowledge.",
+   "Manusmriti 2.218"
+  ],
+  [
+   "दृष्टिपूतं न्यसेत्पादं वस्त्रपूतं जलं पिबेत्",
+   "dṛṣṭi-pūtaṃ nyaset pādaṃ vastra-pūtaṃ jalaṃ pibet",
+   "Step where the eye has made it safe; drink what the cloth has made pure.",
+   "Manusmriti 6.46"
+  ],
+  [
+   "सम्यक् परीक्ष्य कर्तव्यम्",
+   "samyak parīkṣya kartavyam",
+   "Act only after careful examination.",
+   "Subhashita, to be verified"
+  ],
+  [
+   "रूपं रूपं प्रतिरूपो बभूव",
+   "rūpaṃ rūpaṃ pratirūpo babhūva",
+   "It took form after form, to reveal itself in each.",
+   "Rigveda 6.47.18"
+  ],
+  [
+   "अल्पविद्या भयङ्करी",
+   "alpa-vidyā bhayaṅkarī",
+   "Little knowledge is a dangerous thing.",
+   "Subhashita, to be verified"
+  ],
+  [
+   "विनयाद्याति पात्रताम्",
+   "vinayād yāti pātratām",
+   "Through humility one becomes fit.",
+   "Hitopadesha"
+  ],
+  [
+   "विद्वत्त्वं च नृपत्वं च नैव तुल्यं कदाचन",
+   "vidvattvaṃ ca nṛpatvaṃ ca naiva tulyaṃ kadācana",
+   "Scholarship and kingship are never equal.",
+   "Chanakya Niti"
+  ],
+  [
+   "सुखार्थी चेत् त्यजेद् विद्यां विद्यार्थी चेत् त्यजेत् सुखम्",
+   "sukhārthī cet tyajed vidyāṃ vidyārthī cet tyajet sukham",
+   "The seeker of comfort should give up study; the seeker of study, comfort.",
+   "Subhashita"
+  ]
+ ]
+}
