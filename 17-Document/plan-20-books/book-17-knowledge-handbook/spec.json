@@ -1,11 +1,11 @@
 {
  "program": "Workshop",
- "title": "Document Handbook",
+ "title": "Knowledge Handbook",
  "subtitle": "Capture what you know so the whole team can use it.",
  "code": "SLA-20B-17",
  "version": "1H.2027",
  "duration": "About 4 hours, self-paced",
- "summary": "The Document Handbook is the signature book of the Knowledge Keystone Lab. It is about capturing what you know so that a whole team can use it: choosing the right document type, writing for a reader, interviewing experts, outlining, writing and illustrating, reviewing with a first-time reader, publishing, and maintaining or retiring pages. It is not about building a documentation tool. Documentation of SAP and enterprise processes is used as the worked example, but the book is product-agnostic, principle-oriented and evergreen: the same method works for Microsoft, Google, Amazon and any other platform or team. Each lab is short and practical, with a goal, four steps and a checkpoint. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Knowledge Tour, Docs Day and Knowledge Week) are coming soon, and will be built one by one in the coming days.",
+ "summary": "The Knowledge Handbook is the signature book of the Knowledge Keystone Lab. It is about capturing what you know so that a whole team can use it: choosing the right document type, writing for a reader, interviewing experts, outlining, writing and illustrating, reviewing with a first-time reader, publishing, and maintaining or retiring pages. It is not about building a documentation tool. Documentation of SAP and enterprise processes is used as the worked example, but the book is product-agnostic, principle-oriented and evergreen: the same method works for Microsoft, Google, Amazon and any other platform or team. Each lab is short and practical, with a goal, four steps and a checkpoint. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Knowledge Tour, Docs Day and Knowledge Week) are coming soon, and will be built one by one in the coming days.",
  "outcomes": [
   "Say why documentation is a career skill and document one process in an hour.",
   "Choose between guide, procedure, reference and decision documents.",
@@ -753,7 +753,7 @@
     "Dear Learner,",
     "Long before there were libraries, there were memory keepers. In village after village, one elder carried the recipe for a medicine, the route across a river, the song that told when to plant. When the elder died without telling anyone, the village did not just lose a person. It lost a season of knowing. The first scribes were people who decided that this should not happen again.",
     "Every team has its elders. They are the person who knows why a setting was chosen, the colleague who remembers how the last go-live was rescued, the technician who can hear a fault. Most of what they know has never been written. It travels in conversations, and it leaves when they do.",
-    "The Knowledge Keystone Lab calls this craft Document. A keystone is the stone at the top of an arch that holds the rest in place. This Document Handbook is a companion for that craft. We are not building a documentation tool here. We study how existing knowledge is captured, shaped and kept alive, and SAP and enterprise processes are our worked example. The method is product-agnostic, principle-oriented and evergreen, so it serves any platform Microsoft, Google, Amazon or the next vendor offers. We revise it every six months.",
+    "The Knowledge Keystone Lab calls this craft Document. A keystone is the stone at the top of an arch that holds the rest in place. This Knowledge Handbook is a companion for that craft. We are not building a documentation tool here. We study how existing knowledge is captured, shaped and kept alive, and SAP and enterprise processes are our worked example. The method is product-agnostic, principle-oriented and evergreen, so it serves any platform Microsoft, Google, Amazon or the next vendor offers. We revise it every six months.",
     "This is what we mean by Architecting Experiences for a Better World: a newcomer who finishes a hard task alone on the first day because someone, years before, took an hour to write it down.",
     "Begin with one process. Ask the expert to show you. Write for the person who has five minutes. Test it on someone new. And keep it alive, for a page nobody maintains is only a memory in a hurry.",
     "With gratitude, and faith in you,"
