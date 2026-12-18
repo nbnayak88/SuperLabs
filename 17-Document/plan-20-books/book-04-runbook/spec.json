@@ -1,0 +1,3330 @@
+{
+ "program": "Workshop",
+ "title": "Runbook",
+ "subtitle": "Operate With Calm. Every Task, Trigger And Fix Written Down.",
+ "code": "SLA-20B-04",
+ "version": "1H.2027",
+ "duration": "About 20 hours, self-paced",
+ "summary": "The Runbook is the signature book of the Operations Optimization Lab. It is about running the products and services that already exist: writing down each task, trigger and fix so that anyone on the team can operate with calm. In this edition the worked example is SAP Enable Now, a digital adoption platform (DAP): the Manager that holds content, roles and users; Producer and Instant Producer that author simulations and guidance; and SAP Companion that shows Help Topics, Guided Tours, Learning and What's New on the screen where people work. Every lab follows the same five stages of activity: plan and architecture, provision users and access, author content, integrate and deliver in-app help, and operate, track and coordinate the rollout. Each lab covers the admin side, the operations side, process execution, a paper simulation that walks the five stages, a practice exercise with an answer and a role training plan, in about 20 hours, and names the SAP documentation to read for it. It is not about building a product. The market framing follows the Gartner Market Guide for Digital Adoption Platforms (latest seen: 31 August 2026; check for a newer edition) and its Peer Insights page, which lists WalkMe and Whatfix and does not list SAP Enable Now. SAP states that Enable Now is transitioning to WalkMe, so editions and dates must be checked against SAP's own notes before you rely on them. The book is product-agnostic, principle-oriented and evergreen: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Operations Tour, Uptime Day and Run Week) are coming soon, and will be built one by one in the coming days.",
+ "outcomes": [
+  "Plan the architecture and edition choice for SAP Enable Now, and record who owns each component.",
+  "Provision users and access in Manager so that every user is created once, with the right role.",
+  "Author and govern simulations, Guided Tours and Help Topics with Producer and Instant Producer, using a standard operating procedure.",
+  "Deliver in-app help through SAP Companion, and set service levels, monitoring and alerts that match what users feel.",
+  "Operate, track and coordinate a rollout: incidents, changes, version updates, support components and adoption numbers.",
+  "Test, version and review a runbook so that it stays true after every SAP application release.",
+  "Compare SAP Enable Now and SAP Companion with WalkMe, Whatfix and others using the Gartner Market Guide framing.",
+  "See how the same runbook pattern appears across the 11 GICS sectors."
+ ],
+ "agenda": [
+  [
+   "1",
+   "Start here",
+   "1 hour 15 min"
+  ],
+  [
+   "2",
+   "Core concepts",
+   "3 hours 30 min"
+  ],
+  [
+   "3",
+   "The Runbook method",
+   "4 hours 30 min"
+  ],
+  [
+   "4",
+   "Tools, templates and practice",
+   "3 hours"
+  ],
+  [
+   "5",
+   "Industry lens",
+   "6 hours"
+  ],
+  [
+   "6",
+   "Global benchmarks",
+   "1 hour 30 min"
+  ]
+ ],
+ "prerequisites": [
+  "No special tools or system access. Paper, a pen and one routine task you already perform are enough; access to SAP Enable Now Manager is a bonus.",
+  "SAP Enable Now is the worked example. You can substitute WalkMe, Whatfix or any other adoption platform you operate."
+ ],
+ "bring": [
+  "Printed or digital Runbook, a pen, plain paper, a timer, one in-app help task you know well and a colleague as practice partner."
+ ],
+ "next7": [
+  "Complete Start here and write your first SOP in 30 minutes: create a role and add an author in Manager."
+ ],
+ "next30": [
+  "Finish the Runbook method on one real task: trigger, steps, checks, escalation, rollback, test and review.",
+  "Check the dates for SAP Enable Now against the SAP Notes (3588576 and 52505) and file the result.",
+  "Watch for the Operations Tour, Uptime Day and Run Week, coming soon."
+ ],
+ "blocked": [],
+ "units": [
+  {
+   "title": "Start here",
+   "practice": {
+    "aff": "I write it down while I am calm.",
+    "vis": "See one clean page that a new colleague can follow without asking you.",
+    "gra": "I am thankful for the colleague who once handed me a good note.",
+    "int": "Today I will name one task that only I know how to do."
+   },
+   "labs": [
+    {
+     "title": "What a runbook is and when to write one",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "say what a runbook is, and pick the SAP Enable Now task that most needs one.",
+     "admin": [
+      "Decide where Enable Now runbooks live (a shared folder with read access for the team) and who may edit them.",
+      "Name each page by component and task, such as 'Manager - Add an author' or 'Companion - Update a help topic'.",
+      "Give platform admins and authors edit access, and everyone else read access."
+     ],
+     "ops": [
+      "Name who reads the runbook during a shift and who keeps it current.",
+      "Mark which tasks run on a clock (a version update), on an alert (a guided tour stops showing) or on a request (a new author).",
+      "Keep a printed copy for the day Manager itself is down."
+     ],
+     "steps": [
+      "List five repeat tasks of your Enable Now landscape, one from each stage: choose the edition, add a user, record a simulation, update a Companion help topic, apply a version update.",
+      "Mark the ones that are urgent, risky or known to one person only.",
+      "Pick the one that would hurt most if that person were away.",
+      "Write one sentence on what happens if it is not written down.",
+      "Write who needs the page and when."
+     ],
+     "sim": [
+      [
+       "Plan: Your Enable Now landscape sheet",
+       "List the components you run: Manager, Producer, Instant Producer, Companion",
+       "One line per component"
+      ],
+      [
+       "Provision: Manager, Administration, User",
+       "Note who can add a user alone",
+       "One name, or none, is exposed"
+      ],
+      [
+       "Author: Your authoring list",
+       "List who records in Producer and who edits in Instant Producer",
+       "Authors are named"
+      ],
+      [
+       "Deliver: The help panel in your SAP application",
+       "Note who updates the Help Topics tab after a release",
+       "An owner and a time are written"
+      ],
+      [
+       "Operate: Your Enable Now version page",
+       "Note who watches version updates and release notes",
+       "A reader and a review date are set"
+      ]
+     ],
+     "practice_ex": "A new analyst joins on Monday and must update the Companion help topic for a new application release by Friday, alone. Which of your five tasks must be written first, and why?",
+     "training": [
+      [
+       "Team member",
+       "Lists tasks and marks risk",
+       "15 min"
+      ],
+      [
+       "Team lead",
+       "Chooses which task is written first",
+       "10 min"
+      ],
+      [
+       "New joiner",
+       "Reads the first page and asks questions",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "One Enable Now task is chosen, with a reason and a named reader."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now Master Guide (components) and the SAP Enable Now page on SAP Help Portal. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Pick the task with the most marks, here the Companion update, which is urgent, risky and known to one person.",
+       "Write the cost of an error: users see old help after the release.",
+       "Name the new analyst as the reader and Friday as the date."
+      ]
+     }
+    },
+    {
+     "title": "How to read a runbook entry",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "find the six parts of an entry by reading a real Manager task: add a user and give them a role.",
+     "admin": [
+      "Set one entry layout so every Enable Now runbook has the same six parts.",
+      "Make entries searchable by component (Manager, Producer, Instant Producer, Companion) and task.",
+      "Set who approves a new entry before it is used."
+     ],
+     "ops": [
+      "Open the entry before you start the task, not during it.",
+      "Tick each step and note the time.",
+      "Report any step that is wrong or unclear the same day."
+     ],
+     "steps": [
+      "Read the six parts in Table 1.",
+      "Open the sample entry below: 'Add a user to Manager and assign roles'.",
+      "Find the trigger, owner, steps, checks, escalation and rollback.",
+      "Mark any part that is missing.",
+      "Rewrite one unclear step in plain words."
+     ],
+     "sim": [
+      [
+       "Plan: The entry header",
+       "Read: trigger = approved request; owner = platform admin",
+       "You know when to start and who is accountable"
+      ],
+      [
+       "Provision: The prerequisites line",
+       "Check: you hold the administrator role in Manager; the user's email is unique",
+       "You know if you may do it"
+      ],
+      [
+       "Author: The steps: Administration, User",
+       "Open the user management interface and add the user; select the roles in the Roles dropdown",
+       "Each step has an expected result"
+      ],
+      [
+       "Deliver: The check line",
+       "Open Manager as a learner and see the content assigned to the role",
+       "You see what the entry said you would see"
+      ],
+      [
+       "Operate: The escalation and rollback lines",
+       "Find who to call and how to remove the user's role",
+       "Both are written, with a time limit"
+      ]
+     ],
+     "practice_ex": "An entry says 'Set the user up in Manager'. Which parts are missing, and how would you rewrite it?",
+     "training": [
+      [
+       "Reader",
+       "Finds the six parts",
+       "10 min"
+      ],
+      [
+       "Author",
+       "Fixes one missing part",
+       "10 min"
+      ],
+      [
+       "Approver",
+       "Checks the layout",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "You can point to all six parts of one entry, or name the missing one."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now Manager Manual, the sections on creating roles and user management (Administration > Roles and Administration > User). Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Missing: trigger, role to be assigned, check and rollback.",
+       "Rewrite: open Administration, User; add the user; select roles in the Roles dropdown; check as that user.",
+       "Add the owner and who removes the role if the request is withdrawn."
+      ]
+     },
+     "tables": [
+      {
+       "caption": "Table 1: Parts of a runbook entry.",
+       "head": [
+        "Part",
+        "Question it answers"
+       ],
+       "rows": [
+        [
+         "Trigger",
+         "When do I start?"
+        ],
+        [
+         "Owner",
+         "Who is accountable?"
+        ],
+        [
+         "Steps",
+         "What do I do, in order?"
+        ],
+        [
+         "Checks",
+         "How do I know it worked?"
+        ],
+        [
+         "Escalation",
+         "Who do I call, and when?"
+        ],
+        [
+         "Rollback",
+         "How do I undo it safely?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Write your first SOP in 30 minutes",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "write one standard operating procedure for 'Create a role and add an author in Manager' and test it once.",
+     "admin": [
+      "Pick the template and the place to store the finished page.",
+      "Give the owner edit access and the test reader read access.",
+      "Set a review date on the page itself."
+     ],
+     "ops": [
+      "Run the SOP once, with a timer.",
+      "Note every place where you had to guess.",
+      "Update the page the same day."
+     ],
+     "steps": [
+      "Choose the task: create a role in Manager (Administration, Roles) and give it to one new author (Administration, User).",
+      "Write the trigger and owner.",
+      "Write the steps, one click each, with the result.",
+      "Write one check and one rollback.",
+      "Run it once and fix what you had to guess."
+     ],
+     "sim": [
+      [
+       "Plan: The edition sheet",
+       "Write which edition and Manager option you run (Cloud or HANA)",
+       "The option is named"
+      ],
+      [
+       "Provision: Administration, Roles",
+       "Write the step to create the role",
+       "The role appears in the list"
+      ],
+      [
+       "Author: The author's workarea",
+       "Write how the author opens Producer or Instant Producer from the Manager header bar",
+       "The link is named"
+      ],
+      [
+       "Deliver: The author's first project",
+       "Write what the author should see on first start",
+       "The check is exact"
+      ],
+      [
+       "Operate: The review line",
+       "Write the version and the date",
+       "Version 1 is stamped"
+      ]
+     ],
+     "practice_ex": "You wrote 'Create the author when ready'. Rewrite the trigger so that it works at 3 a.m.",
+     "training": [
+      [
+       "Writer",
+       "Drafts and runs the SOP",
+       "20 min"
+      ],
+      [
+       "Test reader",
+       "Follows it without help",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Signs version 1",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "A colleague ran your SOP once and reached the expected result."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now Manager Manual (roles and user management) and the Instant Producer Manual (start-up). Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Use an event, such as 'when the access request for author is approved in the ticket tool'.",
+       "Name the owner and the backup.",
+       "State who is told when it is done."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Core concepts",
+   "practice": {
+    "aff": "I run the service, and the service does not run me.",
+    "vis": "See a calm control room where every screen is green and every shift handover is clean.",
+    "gra": "I am thankful for the thinkers who gave operations its shared words.",
+    "int": "Today I will write one target and one way to measure it."
+   },
+   "labs": [
+    {
+     "title": "Operating model and roles (RACI)",
+     "time": "35 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "say who does what, and who is accountable, for each Enable Now component from planning to retirement.",
+     "admin": [
+      "Create the roles list: Enable Now platform admin, identity admin, author, content owner, Companion integrator, rollout lead.",
+      "Match each to the least access it needs in Manager (Administration, Roles) and name a deputy.",
+      "Publish the RACI where every role can read it."
+     ],
+     "ops": [
+      "Run a short handover using the RACI at each shift change.",
+      "Check every task has exactly one accountable person.",
+      "Review the RACI after each team change."
+     ],
+     "steps": [
+      "Take the components in Table 4.",
+      "For each, list one task per stage: plan, provision, author, deliver, operate.",
+      "For each task write R, A, C and I (Table 2).",
+      "Check each task has one A and add a deputy for each A."
+     ],
+     "sim": [
+      [
+       "Plan: Table 4: edition and component choice",
+       "Mark who is A for choosing Cloud or on-premise",
+       "One A is named"
+      ],
+      [
+       "Provision: Manager, Administration, User and Roles",
+       "Mark who is A for adding and removing users",
+       "Identity admin is A, with a deputy"
+      ],
+      [
+       "Author: Producer and Instant Producer",
+       "Mark who records (R) and who approves (A)",
+       "Author and content owner are different people"
+      ],
+      [
+       "Deliver: SAP Companion in the application",
+       "Mark who may switch content on for users",
+       "One A, and the rollout lead is informed"
+      ],
+      [
+       "Operate: The weekly report",
+       "Mark who reports and who reads",
+       "Reader and sender are named"
+      ]
+     ],
+     "practice_ex": "Six tasks have two people marked A. Fix the table.",
+     "training": [
+      [
+       "Service owner",
+       "Writes and signs the RACI",
+       "15 min"
+      ],
+      [
+       "Team members",
+       "Confirm their own rows",
+       "10 min"
+      ],
+      [
+       "Deputy",
+       "Rehearses taking over one A",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "Every task has one accountable person, a deputy, and the table is shared."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now Master Guide (product components) and the Manager Manual. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Keep one A per task, the person with authority to decide.",
+       "Move the other person to R or C.",
+       "Re-check that each person's load is fair."
+      ]
+     },
+     "tables": [
+      {
+       "caption": "Table 2: RACI roles.",
+       "head": [
+        "Letter",
+        "Role",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "R",
+         "Responsible",
+         "Does the work"
+        ],
+        [
+         "A",
+         "Accountable",
+         "Owns the result, one person only"
+        ],
+        [
+         "C",
+         "Consulted",
+         "Gives advice before the work"
+        ],
+        [
+         "I",
+         "Informed",
+         "Is told after the work"
+        ]
+       ]
+      },
+      {
+       "caption": "Table 4: SAP Enable Now components in this book (as named in the SAP Master Guide, Manager Manual and Cloud Edition guides; confirm for your version).",
+       "head": [
+        "Component",
+        "What it is for",
+        "Stage"
+       ],
+       "rows": [
+        [
+         "Manager",
+         "Stores and shares content in workareas; Administration holds Server Settings, Roles and User",
+         "1, 2, 3"
+        ],
+        [
+         "Producer",
+         "Authoring software to record, maintain and publish simulations",
+         "3"
+        ],
+        [
+         "Instant Producer",
+         "Lets subject matter experts create and edit guidance content; projects are kept in the Project Explorer",
+         "3"
+        ],
+        [
+         "Desktop Assistant",
+         "Learner workplace for playing content",
+         "4"
+        ],
+        [
+         "SAP Companion",
+         "In-app help panel with Help Topics, Guided Tours, Learning and What's New tabs",
+         "4"
+        ],
+        [
+         "SLC Player",
+         "Plays learning content",
+         "4"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Service levels and targets",
+     "time": "35 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "write a measurable promise for Enable Now and SAP Companion content, and the way to report it.",
+     "admin": [
+      "Define each measure exactly: what starts and stops the clock.",
+      "Set where the number comes from, such as the application release note and the Manager publish date.",
+      "Agree the report day and the report owner."
+     ],
+     "ops": [
+      "Report on the same day each month to the same people.",
+      "Flag a target at risk before it is missed.",
+      "Record each miss with its cause."
+     ],
+     "steps": [
+      "Pick one measure: working days from an application release note to updated Companion Help Topics and Guided Tours.",
+      "Write what a user notices when it is good or bad.",
+      "Set one target and the two dates that give the clock.",
+      "Write what happens when it is missed.",
+      "Draft the first monthly report line."
+     ],
+     "sim": [
+      [
+       "Plan: The edition sheet",
+       "Write which Companion content you promise to keep current",
+       "Help Topics, Guided Tours and What's New are listed or ruled out"
+      ],
+      [
+       "Provision: The user list",
+       "Write which user groups the promise covers",
+       "Groups are named"
+      ],
+      [
+       "Author: The content backlog",
+       "Record the release note date and the date new content was published from Manager",
+       "Two dates give the clock"
+      ],
+      [
+       "Deliver: The help panel",
+       "Open Help Topics, Guided Tours and What's New for one screen",
+       "A date is written for each tab"
+      ],
+      [
+       "Operate: The monthly report",
+       "Compare the result with the target",
+       "A pass or a miss is clear"
+      ]
+     ],
+     "practice_ex": "Target: updated Companion content within 5 working days of a release. A release landed on Monday 3rd and the content went live on Tuesday 11th. Was it a miss?",
+     "training": [
+      [
+       "Service owner",
+       "Sets the target with the business",
+       "15 min"
+      ],
+      [
+       "Content owner",
+       "Builds the measure and report",
+       "15 min"
+      ],
+      [
+       "Business rep",
+       "Reads the report and confirms it",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "One measure has a target, a clock and a consequence."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Authoring Guide (Help Topics, Guided Tours, What's New). Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Count working days: the 3rd to the 11th is 6 working days, so it is a miss.",
+       "Record the cause and the owner of the fix.",
+       "Report the miss with the plan to prevent it."
+      ]
+     }
+    },
+    {
+     "title": "Monitoring and alerts",
+     "time": "35 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "decide what to watch in Enable Now, when to wake someone and who answers.",
+     "admin": [
+      "List the signals: Producer and Instant Producer version check at start, Manager reachable, Companion help panel opens, user sync result.",
+      "Set each alert level, receiver and backup.",
+      "Set quiet hours, escalation timing and a test alert."
+     ],
+     "ops": [
+      "Check the signals at the start of each shift.",
+      "Acknowledge every alert and note the action.",
+      "Review noisy alerts weekly and remove those nobody acts on."
+     ],
+     "steps": [
+      "List what could go wrong: Producer will not connect, a hotspot disappears, a user cannot sign in.",
+      "Choose the three signals that show it first.",
+      "For each, write the level, receiver and first action; include the Companion rule that unstable UI element IDs make hotspots disappear and stop Guided Tours and Help Topics.",
+      "Remove any alert nobody would act on.",
+      "Test one alert end to end."
+     ],
+     "sim": [
+      [
+       "Plan: The component list",
+       "Pick one signal per component",
+       "Each component has a signal"
+      ],
+      [
+       "Provision: The user sync log",
+       "Spot a failed or duplicate user",
+       "The alert is raised and visible"
+      ],
+      [
+       "Author: The Producer diagnosis dialog (Help, Diagnosis)",
+       "Read the version and browser data",
+       "The data is saved as a text file for support"
+      ],
+      [
+       "Deliver: The help panel on the SAP application",
+       "Open it from the question mark in the shell bar",
+       "It opens, or the alert fires"
+      ],
+      [
+       "Operate: The acknowledge step",
+       "Acknowledge and note the time",
+       "The alert shows as owned"
+      ]
+     ],
+     "practice_ex": "Fifteen alerts fired after a release and only two needed action. What do you change?",
+     "training": [
+      [
+       "On-call operator",
+       "Practises acknowledging and acting",
+       "15 min"
+      ],
+      [
+       "Monitoring owner",
+       "Tunes levels and receivers",
+       "15 min"
+      ],
+      [
+       "Team lead",
+       "Reviews the weekly noise list",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "Three useful alerts exist, each with a receiver, a first action and a tested route."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion documentation on stable UI element IDs, and the Producer Manual (Diagnosis in the Help menu). Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Group alerts with the same cause, such as one changed UI element, into one.",
+       "Remove those that never need action.",
+       "Keep the two that matter, with a named receiver and first action."
+      ]
+     }
+    },
+    {
+     "title": "Incident, problem and change",
+     "time": "35 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "tell incident, problem and change apart for Enable Now, and link them in one record flow with the right SAP support component.",
+     "admin": [
+      "Set the record types and fields, including the SAP support component (for example KM-SEN-MGR for Manager, KM-SEN-IPR for Instant Producer, KM-SEN-NAV for Companion for desktop, KM-SEN-WAC for authoring Companion content).",
+      "Set who may approve a change and the approval levels.",
+      "Link records so one incident can point to one problem and one change."
+     ],
+     "ops": [
+      "Log every event as it happens.",
+      "Review open problems each week.",
+      "Hold change approvals at a fixed time, with an emergency route."
+     ],
+     "steps": [
+      "Read the three terms in Table 3.",
+      "Pick one event: a Guided Tour no longer starts after an application release.",
+      "Decide if it is an incident, problem or change.",
+      "Open the record and fill the key fields, including the support component.",
+      "Link the records and close with the result."
+     ],
+     "sim": [
+      [
+       "Plan: The event description",
+       "Choose the record type",
+       "The type is chosen with a reason"
+      ],
+      [
+       "Provision: The affected users",
+       "Check they are provisioned and hold the role",
+       "Missing users are named"
+      ],
+      [
+       "Author: The Guided Tour in the authoring tool",
+       "Find the step whose screen element changed",
+       "The faulty step is identified"
+      ],
+      [
+       "Deliver: The user's help panel",
+       "Confirm the fix as a user",
+       "The tour starts and ends"
+      ],
+      [
+       "Operate: The problem record",
+       "Link it to the incident and the change",
+       "The chain is visible from either record"
+      ]
+     ],
+     "practice_ex": "Guided Tours break after every application release for three months. Which records exist and how are they linked?",
+     "training": [
+      [
+       "Service desk",
+       "Logs and classifies",
+       "15 min"
+      ],
+      [
+       "Problem owner",
+       "Finds and removes the cause",
+       "15 min"
+      ],
+      [
+       "Change approver",
+       "Practises an approval",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "One event is classified correctly, linked across records, and given the right SAP support component."
+     ],
+     "hint": "Read in the SAP documentation: SAP Knowledge Base Article 2932558 (release cycle and maintenance strategy for SAP Enable Now) and the SAP Companion documentation. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Three incidents, one per release.",
+       "One problem record, linked to all three, about changing UI elements.",
+       "A change that adds a Companion check to the release runbook, linked to the problem."
+      ]
+     },
+     "tables": [
+      {
+       "caption": "Table 3: Incident, problem and change.",
+       "head": [
+        "Term",
+        "Question",
+        "Goal"
+       ],
+       "rows": [
+        [
+         "Incident",
+         "What is broken now?",
+         "Restore service quickly"
+        ],
+        [
+         "Problem",
+         "Why does it keep breaking?",
+         "Remove the cause"
+        ],
+        [
+         "Change",
+         "What do we want to alter?",
+         "Alter safely, with a plan"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Capacity and cost",
+     "time": "35 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see when Enable Now runs out of room, what it costs, and how the 2503 end-of-line plan changes your decision.",
+     "admin": [
+      "Set the limits that matter: authors, learners, Producer installations and workareas.",
+      "Set where usage data comes from and how often it is read.",
+      "Set a trigger for a review of the tool and the contract."
+     ],
+     "ops": [
+      "Read usage each week and record it in one sheet.",
+      "Flag any resource above its threshold.",
+      "Check unused items that still cost money."
+     ],
+     "steps": [
+      "Count your end users and Producer installations; the Master Guide recommends at least two Producer installations for each 500 end users (version 1902; confirm for yours).",
+      "Note the lifecycle dates: 2503 is stated as the final release and mainstream maintenance as ending 30 November 2030 (SAP Notes 3588576 and 52505, as given in your notes; SAP's product page says Enable Now transitions to WalkMe). Verify in the Notes.",
+      "Compare what you use with Table 5 and Table 6.",
+      "Write the decision date and the owner.",
+      "Write the cost of acting late."
+     ],
+     "sim": [
+      [
+       "Plan: The edition and workarea sheet",
+       "Write the limits of your edition",
+       "Limits are on one page"
+      ],
+      [
+       "Provision: Manager, Administration, User",
+       "Count learners and authors",
+       "Two numbers are written"
+      ],
+      [
+       "Author: The workarea content",
+       "Count projects and the share unused",
+       "Unused items are listed"
+      ],
+      [
+       "Deliver: SAP Notes and the SAP product page",
+       "Copy the dates with their source and check date",
+       "A date, source and check date are written"
+      ],
+      [
+       "Operate: The decision list",
+       "Add a decision on renewal or move to WalkMe",
+       "An owner and date are set"
+      ]
+     ],
+     "practice_ex": "You have 1,400 end users and one Producer installation. Using the guide's recommendation, what must you plan, and by when?",
+     "training": [
+      [
+       "Capacity owner",
+       "Maintains the usage sheet",
+       "10 min"
+      ],
+      [
+       "Finance partner",
+       "Checks cost of acting early or late",
+       "10 min"
+      ],
+      [
+       "Service owner",
+       "Approves the decision date",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "One resource has a limit, a decision date and an owner, and the lifecycle dates are sourced."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now Master Guide, SAP Notes 3588576 and 52505, and the SAP Enable Now product page. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "1,400 users need at least six Producer installations by that rule (two for each 500).",
+       "Plan the extra installations before the next big content push.",
+       "Record the owner and the cost of acting late."
+      ]
+     },
+     "tables": [
+      {
+       "caption": "Table 5: SAP Companion and WalkMe features side by side (from WalkMe's own mapping page, a vendor source; confirm with both vendors).",
+       "head": [
+        "Need",
+        "SAP Companion",
+        "WalkMe"
+       ],
+       "rows": [
+        [
+         "Step-by-step process help",
+         "Guided Tours",
+         "Smart Walk-Thru"
+        ],
+        [
+         "Announce what changed",
+         "What's New",
+         "Shoutout"
+        ],
+        [
+         "Show help by page and role",
+         "Context ID and business roles",
+         "Segmentation rules and rule engine"
+        ]
+       ]
+      },
+      {
+       "caption": "Table 6: Features Gartner Peer Insights lists as mandatory for digital adoption platforms (page updated September 2026; check the page before print).",
+       "head": [
+        "Feature",
+        "Plain meaning"
+       ],
+       "rows": [
+        [
+         "Content creation and management",
+         "Build and maintain guidance"
+        ],
+        [
+         "In-application contextual guidance",
+         "Step-by-step help on the screen where the user is"
+        ],
+        [
+         "Tours and bulletins",
+         "Walk-throughs and announcements"
+        ],
+        [
+         "Cross-application guidance",
+         "Help that follows the user across tools"
+        ],
+        [
+         "Analytics",
+         "See what users do and where they stop"
+        ],
+        [
+         "If/then branched guidance",
+         "Different help for different users"
+        ],
+        [
+         "Anonymised user data",
+         "Collect usage without naming people"
+        ],
+        [
+         "Surveys and feedback",
+         "Ask users if the help worked"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Continuous improvement",
+     "time": "35 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "turn what you learn about Companion content and authors' work into a better routine, week after week.",
+     "admin": [
+      "Create one improvement list the team can see.",
+      "Set a weekly review slot.",
+      "Set how a content change is approved and versioned."
+     ],
+     "ops": [
+      "Add an item whenever authors or users hit the same problem.",
+      "Review the list weekly and choose one item.",
+      "Report what improved, with a number, each month."
+     ],
+     "steps": [
+      "Pick one task that took too long, such as re-recording a simulation after a release.",
+      "Write what slowed it.",
+      "Choose one small change and an owner, such as a checklist before the release.",
+      "Update the content and its version.",
+      "Check the number again after two weeks."
+     ],
+     "sim": [
+      [
+       "Plan: The release plan",
+       "Add a content review point to every application release",
+       "A review date is set"
+      ],
+      [
+       "Provision: The author group",
+       "Choose a small test group",
+       "One group is named"
+      ],
+      [
+       "Author: The project in the authoring tool",
+       "Update the step and bump the version",
+       "The version number changes"
+      ],
+      [
+       "Deliver: The help panel",
+       "Publish to the test group first",
+       "The group sees the new version"
+      ],
+      [
+       "Operate: The monthly report",
+       "Compare hours before and after",
+       "A before and after number is recorded"
+      ]
+     ],
+     "practice_ex": "Re-recording a simulation after each release takes two days. Propose a change and a measure.",
+     "training": [
+      [
+       "Author",
+       "Raises an improvement",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Changes the content",
+       "15 min"
+      ],
+      [
+       "Team lead",
+       "Checks the result",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "One improvement is made, versioned and measured against a before number."
+     ],
+     "hint": "Read in the SAP documentation: Producer Manual and SAP Companion Authoring Guide. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Check whether the changed step can be edited rather than re-recorded.",
+       "Add a pre-release check of the screens.",
+       "Compare hours after two release cycles."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Runbook method",
+   "practice": {
+    "aff": "I write, I test, I version, and I do it with others.",
+    "vis": "See a team reading the same page at the same moment and nodding.",
+    "gra": "I am thankful for every colleague who explained how it really works.",
+    "int": "Today I will have someone else follow my steps."
+   },
+   "labs": [
+    {
+     "title": "Define the trigger and owner",
+     "time": "45 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "say exactly what starts each Enable Now activity, who owns it and who covers.",
+     "admin": [
+      "Record each trigger where it is raised: a request form, a release note, a version notice or a user-store change.",
+      "Record the owner and backup in the Manager role list (Administration, Roles).",
+      "Record how the owner is told and how fast they must answer."
+     ],
+     "ops": [
+      "Check each morning that scheduled triggers ran.",
+      "Confirm the owner acknowledged in the agreed time.",
+      "Move the task to the backup when the owner is away."
+     ],
+     "steps": [
+      "List the five stages for one SAP application: plan, provision, author, deliver, operate.",
+      "Write the exact event that starts each one.",
+      "Name one owner and one backup for each.",
+      "Write how each owner is told and the time they have.",
+      "Test one notification."
+     ],
+     "sim": [
+      [
+       "Plan: The architecture request",
+       "Write: 'when an SAP application is approved for in-app help'",
+       "The trigger is an event"
+      ],
+      [
+       "Provision: The identity feed",
+       "Write: 'when a user is added to the enterprise user store group for Enable Now'",
+       "Owner is the identity admin"
+      ],
+      [
+       "Author: The release note",
+       "Write: 'when the SAP application release note is published'",
+       "Owner is the content owner"
+      ],
+      [
+       "Deliver: The go-live calendar",
+       "Write: 'by 09:00 on release day, content is published'",
+       "A time is set"
+      ],
+      [
+       "Operate: The version notice",
+       "Write: 'when SAP announces an Enable Now version or Note change'",
+       "A reader is named"
+      ]
+     ],
+     "practice_ex": "A trigger says 'when the help looks old'. Rewrite it so a stranger can act.",
+     "training": [
+      [
+       "Owner",
+       "Accepts the trigger",
+       "10 min"
+      ],
+      [
+       "Backup",
+       "Rehearses taking over",
+       "15 min"
+      ],
+      [
+       "Team lead",
+       "Checks coverage",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "Every stage has an exact trigger, an owner and backup, and a test notice worked."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now Manager Manual and the SAP Companion Integration Guide. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Use an event: 'when the SAP application release note is published'.",
+       "Name the owner and backup.",
+       "State how they are told and the time they have."
+      ]
+     }
+    },
+    {
+     "title": "Write the numbered steps",
+     "time": "45 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "write the steps so a new colleague can publish a Guided Tour for SAP Companion without asking.",
+     "admin": [
+      "Store the steps in one numbered layout.",
+      "Name the role each step needs.",
+      "Lock a finished version and keep the old one."
+     ],
+     "ops": [
+      "Follow the steps as written, with no shortcuts.",
+      "Note every step that needed a guess.",
+      "Send fixes to the owner the same day."
+     ],
+     "steps": [
+      "Choose the task: author and publish one Guided Tour for one screen of an SAP application.",
+      "Write the steps in order, one action each, using the exact clicks from the SAP Companion Authoring Guide for your version.",
+      "Write the expected result after every step.",
+      "Add the Manager role each step needs.",
+      "Run the steps once and time them."
+     ],
+     "sim": [
+      [
+       "Plan: Manager, Workareas",
+       "Write: open the right workarea",
+       "The workarea is named"
+      ],
+      [
+       "Provision: The author's role",
+       "Write: confirm your role in Manager before you start",
+       "The role is listed"
+      ],
+      [
+       "Author: Producer or Instant Producer",
+       "Write: create the tour step by step on the live screen",
+       "Each step has a result"
+      ],
+      [
+       "Deliver: The help panel, Guided Tours tab",
+       "Write: open the tour as a user would see it",
+       "The tour starts and ends cleanly"
+      ],
+      [
+       "Operate: The log sheet",
+       "Write: note the publish time and version",
+       "The time is logged"
+      ]
+     ],
+     "practice_ex": "A step says 'Set up the tour'. Break it into steps that a newcomer can follow.",
+     "training": [
+      [
+       "Writer",
+       "Writes the steps",
+       "20 min"
+      ],
+      [
+       "Newcomer",
+       "Follows them",
+       "15 min"
+      ],
+      [
+       "Owner",
+       "Approves",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "A newcomer follows the steps once and reaches the end."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Authoring Guide, the section on Guided Tours. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Open Manager, choose the workarea, and open the authoring tool from the header bar.",
+       "Create the tour one action per step and check each result on the live screen.",
+       "Open it from the Guided Tours tab as a user and log the time."
+      ]
+     }
+    },
+    {
+     "title": "Add checks and expected results",
+     "time": "45 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "add a check after every risky step so that errors show early, including the stable-ID check for SAP Companion.",
+     "admin": [
+      "Add a check line to each step that changes what users will see.",
+      "Add a final check from the user's point of view.",
+      "Set the result a check must show to pass."
+     ],
+     "ops": [
+      "Do the check before the next step.",
+      "Stop and escalate when a check fails.",
+      "Record the checks done and the result."
+     ],
+     "steps": [
+      "Take the steps from the last lab.",
+      "Mark the steps that change what users see.",
+      "Write the check and expected result for each, including: does the hotspot still sit on its screen element (unstable IDs make hotspots disappear)?",
+      "Add a final check on the user's own screen.",
+      "Run it and record the results."
+     ],
+     "sim": [
+      [
+       "Plan: The workarea name",
+       "Check that you are in the test workarea",
+       "The name says test"
+      ],
+      [
+       "Provision: The test user's role",
+       "Check the test user exists once and holds the Learner role",
+       "One account, no duplicates"
+      ],
+      [
+       "Author: The recorded steps",
+       "Check each step against the live screen",
+       "No step is out of line"
+      ],
+      [
+       "Deliver: The test user's help panel",
+       "Open Guided Tours and Help Topics",
+       "Tours start and hotspots show"
+      ],
+      [
+       "Operate: The release notes",
+       "Check the next release for changed screens",
+       "Affected content is listed"
+      ]
+     ],
+     "practice_ex": "A guided tour plays but its hotspot sits on the wrong field after a release. Which check should have caught it, and when?",
+     "training": [
+      [
+       "Author",
+       "Adds checks",
+       "15 min"
+      ],
+      [
+       "Reviewer",
+       "Runs them",
+       "20 min"
+      ],
+      [
+       "Owner",
+       "Approves",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "Every user-visible step has a check, and a user-side check closes the run."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion documentation on stable UI element IDs and the SAP Companion Authoring Guide. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "The hotspot check against the live screen after the release.",
+       "Run it before publishing, not after.",
+       "Add it to the release checklist."
+      ]
+     }
+    },
+    {
+     "title": "Add escalation and rollback",
+     "time": "45 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "write who to call, by when, and how to take a bad publish back.",
+     "admin": [
+      "Write the escalation list: owner, backup, platform admin, SAP support with the right component (KM-SEN-MGR, KM-SEN-IPR, KM-SEN-NAV or KM-SEN-WAC).",
+      "Keep the previous content version available.",
+      "Set time limits for each level."
+     ],
+     "ops": [
+      "Escalate on time, not on hope.",
+      "Use the rollback line when the check fails twice.",
+      "Log who was called and when."
+     ],
+     "steps": [
+      "Write the first escalation point and its time limit.",
+      "Write the second point, SAP support: save the Producer diagnosis as a text file (Help menu, Diagnosis) and attach it.",
+      "Write how to unpublish content and restore the last good version.",
+      "Write how to tell users.",
+      "Rehearse once in a test workarea."
+     ],
+     "sim": [
+      [
+       "Plan: The escalation list",
+       "Check names and numbers are current",
+       "Every line has a name and a number"
+      ],
+      [
+       "Provision: The Manager role list",
+       "Check the contacts hold the roles they need",
+       "Roles are in place"
+      ],
+      [
+       "Author: The content versions",
+       "Find the previous good version",
+       "The version is available"
+      ],
+      [
+       "Deliver: The help panel",
+       "Confirm users no longer see the bad content",
+       "Users see the earlier help or none"
+      ],
+      [
+       "Operate: The log sheet",
+       "Record the call, the action and the time",
+       "A full line is written"
+      ]
+     ],
+     "practice_ex": "A new Guided Tour hides a button on a live screen. It is 08:50 and users start at 09:00. What do you do, in order?",
+     "training": [
+      [
+       "On-call",
+       "Practises the call and the undo",
+       "20 min"
+      ],
+      [
+       "Platform admin",
+       "Restores the version",
+       "15 min"
+      ],
+      [
+       "Owner",
+       "Approves the log",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "The escalation list has times, and a rollback has been rehearsed."
+     ],
+     "hint": "Read in the SAP documentation: Producer Manual (Diagnosis) and the SAP Knowledge Base for component KM-SEN. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Take the tour out of the help panel first, because users start in ten minutes.",
+       "Check as a user that the screen is clean.",
+       "Call the owner, log it, then fix and retest later."
+      ]
+     }
+    },
+    {
+     "title": "Test it with someone new",
+     "time": "45 min",
+     "level": "Applied",
+     "team": "Pairs",
+     "goal": "learn from a newcomer who runs your Enable Now steps without your help.",
+     "admin": [
+      "Give the newcomer the Manager role the entry says is needed.",
+      "Provide a test workarea and a test account.",
+      "Provide a timer and a blank notes page."
+     ],
+     "ops": [
+      "Do not speak while the newcomer works.",
+      "Note each place where they pause.",
+      "Fix the page the same day."
+     ],
+     "steps": [
+      "Choose a partner who has not run the entry.",
+      "Hand over the entry and say nothing more.",
+      "Note every pause, question and wrong click.",
+      "Fix the page where they paused.",
+      "Run it again and compare the time."
+     ],
+     "sim": [
+      [
+       "Plan: The task brief",
+       "Give a one-line goal",
+       "The partner starts without a briefing"
+      ],
+      [
+       "Provision: Manager, Workareas",
+       "Watch them find the workarea",
+       "Missing access is noted"
+      ],
+      [
+       "Author: Producer or Instant Producer",
+       "Watch them record and edit",
+       "Pauses are counted"
+      ],
+      [
+       "Deliver: The test user's help panel",
+       "Ask them to check the result",
+       "They find the result or note why not"
+      ],
+      [
+       "Operate: The notes page",
+       "Agree the fixes",
+       "Three fixes are listed with owners"
+      ]
+     ],
+     "practice_ex": "Your newcomer paused at step 3 and opened the wrong tool from the header bar twice. What do you change?",
+     "training": [
+      [
+       "Writer",
+       "Observes and fixes",
+       "20 min"
+      ],
+      [
+       "Newcomer",
+       "Runs the entry",
+       "20 min"
+      ],
+      [
+       "Owner",
+       "Re-approves",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "A second run is faster and has fewer pauses."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now Desktop Components guide (starting Producer and Instant Producer from Manager). Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Name the header-bar link in the step and show where it is.",
+       "Add the expected result after the click.",
+       "Re-test with another newcomer."
+      ]
+     }
+    },
+    {
+     "title": "Review and version",
+     "time": "45 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "keep each Enable Now entry true by dating, numbering and reviewing it against releases.",
+     "admin": [
+      "Set a version rule: major for a changed step, minor for wording.",
+      "Set a review date on every entry, and one after every SAP application release and every Enable Now update.",
+      "Archive old versions without deleting them."
+     ],
+     "ops": [
+      "Check the date on an entry before using it.",
+      "Log what changed in each version.",
+      "Review all entries after a major release."
+     ],
+     "steps": [
+      "Open five entries and note their version and date.",
+      "Mark those older than the review rule.",
+      "Review one against the live screen and the release notes.",
+      "Update the text and the version.",
+      "Set the next review date."
+     ],
+     "sim": [
+      [
+       "Plan: The release plan",
+       "List entries affected by the next release",
+       "Affected entries are named"
+      ],
+      [
+       "Provision: The Manager role list",
+       "Check the reviewer still holds the role",
+       "A current reviewer is named"
+      ],
+      [
+       "Author: The content item",
+       "Compare with the live screen",
+       "Differences are listed"
+      ],
+      [
+       "Deliver: The help panel",
+       "Replace the content with the new version",
+       "Users see the new version"
+      ],
+      [
+       "Operate: The version log",
+       "Record what changed and why",
+       "A dated line is added"
+      ]
+     ],
+     "practice_ex": "An entry is 14 months old and the SAP application changed twice. Do you trust it? What do you do?",
+     "training": [
+      [
+       "Reviewer",
+       "Compares with the live screen",
+       "15 min"
+      ],
+      [
+       "Owner",
+       "Updates and versions",
+       "20 min"
+      ],
+      [
+       "Team lead",
+       "Checks the review calendar",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "Every entry has a version, a date and a next review date."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now release notes and What's New guide for your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Do not trust it; mark it 'under review'.",
+       "Compare each step with the live screen and the release notes.",
+       "Update, bump the version and set a new review date."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Tools, templates and practice",
+   "practice": {
+    "aff": "Good templates in steady hands make calm shifts.",
+    "vis": "See your sheets filled in, dated and handed over, each one understood by a stranger.",
+    "gra": "I am thankful for simple checklists that anyone can pick up.",
+    "int": "Today I will complete one template from start to finish."
+   },
+   "labs": [
+    {
+     "title": "SOP template",
+     "time": "60 min",
+     "level": "Applied",
+     "team": "Pairs",
+     "goal": "practise filling a standard operating procedure for 'Update a Help Topic in SAP Companion after an application release', with a drill.",
+     "admin": [
+      "Set up the template with locked headings and free text for steps.",
+      "Set the storage place and naming rule.",
+      "Set the review and approval fields."
+     ],
+     "ops": [
+      "Use the same template for every procedure.",
+      "Review filled templates at each shift handover.",
+      "Retire old versions the day a new one is approved."
+     ],
+     "steps": [
+      "Open the template.",
+      "Fill in the trigger, owner, steps, checks and escalation.",
+      "Add the rollback and the version and review date.",
+      "Swap with a partner and ask them to find one unclear step.",
+      "Fix the page, reissue it and run it once as a drill."
+     ],
+     "sim": [
+      [
+       "Plan: The template header",
+       "Fill in the application, the workarea and the trigger",
+       "The header is complete"
+      ],
+      [
+       "Provision: The access section",
+       "List the Manager roles and the identity source",
+       "Roles match your role list"
+      ],
+      [
+       "Author: The steps area",
+       "Enter the authoring steps with results",
+       "Every step has a result"
+      ],
+      [
+       "Deliver: The delivery section",
+       "Enter the tab (Help Topics) and the screen",
+       "Tab and screen are named"
+      ],
+      [
+       "Operate: The partner's review",
+       "Receive one unclear point and fix it",
+       "One fix is made"
+      ]
+     ],
+     "practice_ex": "Fill the template for 'Add a new user to Enable Now'. What would a second reader ask?",
+     "training": [
+      [
+       "Writer",
+       "Fills the template",
+       "25 min"
+      ],
+      [
+       "Partner",
+       "Reviews and drills",
+       "20 min"
+      ],
+      [
+       "Approver",
+       "Signs and files",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "Your partner reads and runs the SOP and finds nothing unclear."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Authoring Guide (Help Topics) and the Manager Manual (user management). Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Ask for proof of identity and the approver first.",
+       "Ask what to do if the email already exists, since user sync must not create duplicates.",
+       "Ask who is told when the user is added."
+      ]
+     }
+    },
+    {
+     "title": "Daily and weekly operations checklist",
+     "time": "60 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "build a one-page checklist that covers the five stages every day and every week.",
+     "admin": [
+      "Set the checklist as a printed page and as a shared file.",
+      "Set who signs the daily and weekly pages.",
+      "Set where finished checklists are kept."
+     ],
+     "ops": [
+      "Run the checklist at the same time each day.",
+      "Tick, time and initial each line.",
+      "Hand over open lines to the next shift."
+     ],
+     "steps": [
+      "Write five daily checks, one for each stage.",
+      "Write five weekly checks, such as failed user sync, stale Companion content and Producer version.",
+      "Add the owner and expected result to each.",
+      "Run the daily list once.",
+      "Fix the lines that were unclear."
+     ],
+     "sim": [
+      [
+       "Plan: Daily: Manager and workareas",
+       "Confirm Manager opens and workareas are listed",
+       "A tick and a time"
+      ],
+      [
+       "Provision: Daily: users",
+       "Confirm user sync ran and no duplicates exist",
+       "A tick, or an incident number"
+      ],
+      [
+       "Author: Daily: content",
+       "Confirm new requests are on the backlog",
+       "Open items are counted"
+      ],
+      [
+       "Deliver: Daily: the help panel",
+       "Open the question mark in the shell bar and one tour",
+       "The panel and tour open"
+      ],
+      [
+       "Operate: Weekly: versions and release notes",
+       "Confirm Producer versions and read the notes",
+       "Versions and a date are written"
+      ]
+     ],
+     "practice_ex": "Your daily list has 22 lines and nobody finishes it. What do you cut or move?",
+     "training": [
+      [
+       "Operator",
+       "Runs the checklist",
+       "20 min"
+      ],
+      [
+       "Owner",
+       "Reviews weekly lines",
+       "20 min"
+      ],
+      [
+       "Team lead",
+       "Signs the week",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "One daily and one weekly checklist have been run, signed and filed."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now Cloud Edition System Requirements guide and the Manager Manual. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Keep lines that protect users or content, or that someone acts on.",
+       "Move rare checks to the weekly list.",
+       "Cut lines nobody has acted on in a month."
+      ]
+     }
+    },
+    {
+     "title": "Incident log sheet",
+     "time": "60 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "keep one log that shows what broke in Enable Now, what was done and what was learned.",
+     "admin": [
+      "Set the log fields: time, stage, component, SAP support component, symptom, action, owner, result.",
+      "Set who may edit the log and who reads it.",
+      "Set the review rhythm for the log."
+     ],
+     "ops": [
+      "Write each entry as it happens.",
+      "Close each entry with the result and a check.",
+      "Review the log weekly for patterns."
+     ],
+     "steps": [
+      "Open the log sheet.",
+      "Fill one entry from a real or sample event, such as Producer cannot connect to Manager.",
+      "Add the stage and the component.",
+      "Write the first action and the result.",
+      "Link it to a problem if it repeats."
+     ],
+     "sim": [
+      [
+       "Plan: The log header",
+       "Enter the time, the stage and the component",
+       "All fields are filled"
+      ],
+      [
+       "Provision: The user list",
+       "Note the affected users and role",
+       "Scope is written"
+      ],
+      [
+       "Author: The workarea and project",
+       "Note the item involved",
+       "The item name is written"
+      ],
+      [
+       "Deliver: The help panel or authoring tool",
+       "Note what the user or author saw",
+       "The symptom is exact"
+      ],
+      [
+       "Operate: The result field",
+       "Write the fix, the check and the owner",
+       "The line is closed"
+      ]
+     ],
+     "practice_ex": "Three entries in a month say 'tour not showing'. What do you add to the log?",
+     "training": [
+      [
+       "Operator",
+       "Writes entries",
+       "20 min"
+      ],
+      [
+       "Problem owner",
+       "Reviews patterns",
+       "20 min"
+      ],
+      [
+       "Team lead",
+       "Reads weekly",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "One entry is complete from symptom to result, with its stage and component named."
+     ],
+     "hint": "Read in the SAP documentation: SAP Knowledge Base for component KM-SEN and the Producer Manual (Diagnosis). Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Add a problem record that links the three.",
+       "Add the common cause, such as the release that changed the screen.",
+       "Add a preventive check to the release runbook."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Industry lens: all 11 sectors",
+   "practice": {
+    "aff": "The same calm routine can serve a patient, a customer or a city.",
+    "vis": "See one checklist repeated in a hospital, a bank and a power grid.",
+    "gra": "I am thankful for the people in every sector who keep daily life running.",
+    "int": "Today I will carry one routine from one sector into another."
+   },
+   "labs": [
+    {
+     "title": "Energy: field operations and pipeline control",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for field operations and pipeline control in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app used for work orders and permits); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for field technician, control operator and supervisor (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: record the permit and isolation steps in Producer, and let the safety approver sign the wording before publish."
+     ],
+     "ops": [
+      "Deliver: put the permit steps in the Guided Tours tab and a short Help Topic with the stop rule on the permit screen.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick one permit task and the screen it lives on.",
+      "Plan the workarea and name the safety approver.",
+      "Provision the field and control roles.",
+      "Author the tour and the Help Topic, and get the approver's sign-off.",
+      "Check the tour after each release and log where users stop."
+     ],
+     "sim": [
+      [
+       "Plan: The permit task and approver sheet",
+       "Name the screen and the approver",
+       "One owner and one approver"
+      ],
+      [
+       "Provision: Administration, Roles and User",
+       "Add field and control roles",
+       "Each role sees its own content"
+      ],
+      [
+       "Author: Producer",
+       "Record the permit steps",
+       "Steps match the live screen"
+      ],
+      [
+       "Deliver: The help panel on the permit screen",
+       "Open Guided Tours and Help Topics as a technician",
+       "The tour starts in context"
+      ],
+      [
+       "Operate: The usage notes",
+       "Log where users stop",
+       "One stop point is logged"
+      ]
+     ],
+     "practice_ex": "A pressure alarm needs the permit steps within two minutes. Write the first five steps a Guided Tour shows.",
+     "training": [
+      [
+       "Field technician",
+       "Follows the tour on a test permit",
+       "15 min"
+      ],
+      [
+       "Control operator",
+       "Checks the stop point",
+       "10 min"
+      ],
+      [
+       "Safety approver",
+       "Signs the wording",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "One safety task has a tour, a Help Topic with the stop rule, and a named approver."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Open the permit screen and the help panel.",
+       "Show the check, the stop condition and who to call.",
+       "Log the use and review the wording after each release."
+      ]
+     }
+    },
+    {
+     "title": "Materials: batch plant shift handover",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for batch plant shift handover in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app for batch records and handover notes); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for operator, shift lead and quality checker (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: record the handover screens in Instant Producer so shift leads can edit the wording themselves, with the owner approving."
+     ],
+     "ops": [
+      "Deliver: show a What's New note when the handover form changes, and a Guided Tour for the new fields.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick the handover screen.",
+      "Plan the workarea and the owner.",
+      "Provision operators and shift leads.",
+      "Author the handover tour in Instant Producer.",
+      "Check completion and fix the field where users stop."
+     ],
+     "sim": [
+      [
+       "Plan: The handover form",
+       "List the required fields",
+       "Every field has a reason"
+      ],
+      [
+       "Provision: Administration, User",
+       "Assign shift leads their role",
+       "Each lead is provisioned"
+      ],
+      [
+       "Author: Instant Producer, Project Explorer",
+       "Create the handover project",
+       "The project shows in the explorer"
+      ],
+      [
+       "Deliver: The help panel, What's New tab",
+       "Add a note for the changed form",
+       "The note appears for the lead"
+      ],
+      [
+       "Operate: The usage notes",
+       "Find the field skipped most",
+       "One field is chosen for a fix"
+      ]
+     ],
+     "practice_ex": "Leads skip the 'open deviations' field. What do you change in the tour?",
+     "training": [
+      [
+       "Shift lead",
+       "Runs the tour at handover",
+       "15 min"
+      ],
+      [
+       "Quality checker",
+       "Reviews completeness",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Adjusts the tour",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "The handover tour is live and one skipped field has been fixed."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Make the field's purpose visible in the step.",
+       "Add a check before submit.",
+       "Compare skipped fields after two weeks."
+      ]
+     }
+    },
+    {
+     "title": "Industrials: plant maintenance",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for plant maintenance in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app for maintenance notifications and work orders); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for planner, technician and storekeeper (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: record the confirmation steps in Producer and keep them in one Manager workarea per plant."
+     ],
+     "ops": [
+      "Deliver: add Help Topic bubbles on the confirmation fields and a Guided Tour for closing an order.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick one work-order step with many errors.",
+      "Plan the workarea per plant.",
+      "Provision planner and technician roles.",
+      "Author the closing tour and the field bubbles.",
+      "Review stop points after each release."
+     ],
+     "sim": [
+      [
+       "Plan: The work-order process sheet",
+       "Pick the step with most errors",
+       "One step is chosen"
+      ],
+      [
+       "Provision: Administration, Roles",
+       "Add planner and technician roles",
+       "Roles see matching help"
+      ],
+      [
+       "Author: Producer",
+       "Record the confirmation steps",
+       "Each step has a result"
+      ],
+      [
+       "Deliver: The help panel, Help Topics tab",
+       "Open the bubbles on the confirmation screen",
+       "Hotspots sit on the fields"
+      ],
+      [
+       "Operate: The error report",
+       "Compare errors before and after",
+       "A number is recorded"
+      ]
+     ],
+     "practice_ex": "Technicians close orders without hours. Write the bubble text and tour step that should fix it.",
+     "training": [
+      [
+       "Technician",
+       "Runs the tour",
+       "15 min"
+      ],
+      [
+       "Planner",
+       "Reviews errors",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Updates content",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "One maintenance step has a tour, a bubble and a before and after count."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Add a Help Topic bubble on the hours field.",
+       "Add a tour step that says to enter hours before saving.",
+       "Compare orders without hours after two weeks."
+      ]
+     }
+    },
+    {
+     "title": "Consumer Discretionary: store and web peak day",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for store and web peak days in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app for orders and returns); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for seasonal staff, store lead and support agent (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: record a short returns tour and prepare a What's New note for the peak period."
+     ],
+     "ops": [
+      "Deliver: set the What's New note and the returns Guided Tour to be ready before the peak date.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick the peak-day screen.",
+      "Plan the content two weeks ahead.",
+      "Provision seasonal users with an end date.",
+      "Author the tour and the note.",
+      "Watch the first day and fix the top stop."
+     ],
+     "sim": [
+      [
+       "Plan: The peak calendar",
+       "Set the content go-live date",
+       "A date before the peak is written"
+      ],
+      [
+       "Provision: Administration, User",
+       "Set seasonal access with an end date",
+       "Access ends on the date"
+      ],
+      [
+       "Author: Producer",
+       "Record the returns tour",
+       "The tour has five steps or fewer"
+      ],
+      [
+       "Deliver: The help panel, What's New and Guided Tours tabs",
+       "Open both as new staff",
+       "Both open in context"
+      ],
+      [
+       "Operate: The first-day notes",
+       "Read the top stop",
+       "One fix is logged"
+      ]
+     ],
+     "practice_ex": "Twenty seasonal staff start on Friday. List the five things to be ready by Thursday.",
+     "training": [
+      [
+       "Seasonal staff",
+       "Runs the tour",
+       "10 min"
+      ],
+      [
+       "Store lead",
+       "Checks the first day",
+       "15 min"
+      ],
+      [
+       "Owner",
+       "Fixes the top stop",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "A peak-day tour is ready, access has an end date, and the top stop is fixed."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Access set with an end date.",
+       "Tour and note published and tested with new staff.",
+       "An owner named for day-one fixes."
+      ]
+     }
+    },
+    {
+     "title": "Consumer Staples: warehouse operations",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for warehouse operations in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app for goods receipt and picking); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for receiver, picker and supervisor (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: record the steps in Producer and add each floor language as a separate piece of content."
+     ],
+     "ops": [
+      "Deliver: deliver the goods-receipt tour on the floor device through the help panel, and test the panel on that device.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick one warehouse screen.",
+      "Plan the languages and the devices.",
+      "Provision floor roles.",
+      "Author and publish the tour in each language.",
+      "Review stop points weekly."
+     ],
+     "sim": [
+      [
+       "Plan: The floor and device list",
+       "Note the languages and devices",
+       "Both are written"
+      ],
+      [
+       "Provision: Administration, Roles",
+       "Add receiver and picker roles",
+       "Roles are matched"
+      ],
+      [
+       "Author: Producer",
+       "Record the pick steps",
+       "Each step has a result"
+      ],
+      [
+       "Deliver: The help panel on the floor device",
+       "Open the question mark and the tour",
+       "The panel fits the screen"
+      ],
+      [
+       "Operate: The stop notes",
+       "Find the step where pickers stop",
+       "One step is flagged"
+      ]
+     ],
+     "practice_ex": "Pickers confirm the wrong location. What does the tour change?",
+     "training": [
+      [
+       "Picker",
+       "Runs the tour",
+       "10 min"
+      ],
+      [
+       "Supervisor",
+       "Checks the stop notes",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Updates the step",
+       "15 min"
+      ]
+     ],
+     "checkpoint": [
+      "One floor task has a tour on the floor device, and one stop point is fixed."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Add a step that compares the location label with the screen.",
+       "Show the label in the tour.",
+       "Compare wrong-location counts after two weeks."
+      ]
+     }
+    },
+    {
+     "title": "Health Care: system downtime procedures",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for system downtime procedures in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app that is down and the recovery screens); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for ward clerk, nurse lead and IT on-call (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: keep downtime steps outside the system, for example on paper, and never record real patient data; use sample records on a test system only."
+     ],
+     "ops": [
+      "Deliver: print the downtime steps, and keep the on-screen Help Topic for recovery after the system is back.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick the downtime procedure.",
+      "Plan paper and screen versions.",
+      "Provision roles with least access.",
+      "Author the steps with sample records only.",
+      "Review after each downtime drill."
+     ],
+     "sim": [
+      [
+       "Plan: The downtime procedure sheet",
+       "Name the paper copy and where it is kept",
+       "A printed copy exists"
+      ],
+      [
+       "Provision: Administration, Roles",
+       "Add ward clerk and IT on-call roles",
+       "Roles see matching help"
+      ],
+      [
+       "Author: Producer on a test system",
+       "Record with sample data",
+       "No real patient data appears"
+      ],
+      [
+       "Deliver: The help panel after recovery",
+       "Open the recovery Help Topic",
+       "The recovery steps are visible"
+      ],
+      [
+       "Operate: The drill log",
+       "Note delays and wrong steps",
+       "Two fixes are listed"
+      ]
+     ],
+     "practice_ex": "The main system is down for 40 minutes. Which guidance must be readable, and where?",
+     "training": [
+      [
+       "Ward clerk",
+       "Reads the paper copy",
+       "10 min"
+      ],
+      [
+       "IT on-call",
+       "Runs recovery steps",
+       "15 min"
+      ],
+      [
+       "Nurse lead",
+       "Signs the drill",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "A downtime guide exists on paper and on screen, built with sample data only."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "The paper copy of the downtime steps, at the ward.",
+       "The recovery steps for IT on-call.",
+       "A rule that no real patient data is used in recordings."
+      ]
+     }
+    },
+    {
+     "title": "Financials: end-of-day batch",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for end-of-day batch in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app for batch monitoring and approvals); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for operator, controller and approver (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: record in a test client with fictional data, and show the control and the approver's name in the step text."
+     ],
+     "ops": [
+      "Deliver: put the approval checkpoint in a Guided Tour and the control rule in a Help Topic on the batch screen.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick one batch checkpoint.",
+      "Plan the owner and the control wording.",
+      "Provision operator and approver roles.",
+      "Author the tour and the Help Topic on a test client.",
+      "Review evidence and stop points each month."
+     ],
+     "sim": [
+      [
+       "Plan: The batch run sheet",
+       "Mark the control checkpoint",
+       "One checkpoint is named"
+      ],
+      [
+       "Provision: Administration, User",
+       "Add approvers and backups",
+       "Every approver has a backup"
+      ],
+      [
+       "Author: Producer on a test client",
+       "Record with fictional data",
+       "No real account data appears"
+      ],
+      [
+       "Deliver: The help panel on the batch screen",
+       "Open the tour at the checkpoint",
+       "The approval step is shown"
+      ],
+      [
+       "Operate: The monthly notes",
+       "Read the stop points",
+       "One change is raised"
+      ]
+     ],
+     "practice_ex": "The batch stops at 02:10 awaiting approval. What does the tour tell the operator?",
+     "training": [
+      [
+       "Operator",
+       "Follows the tour",
+       "15 min"
+      ],
+      [
+       "Approver",
+       "Practises the approval",
+       "10 min"
+      ],
+      [
+       "Controller",
+       "Reviews the evidence",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "One checkpoint has a tour, an approver with a backup, and a test-only recording."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Show the approval needed and who gives it.",
+       "Call the backup if there is no answer in the set time.",
+       "Log the action for the controller."
+      ]
+     }
+    },
+    {
+     "title": "Information Technology: on-call operations",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for on-call operations of SAP Enable Now itself in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (Manager and the identity provisioning setup); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for on-call engineer, platform admin and author (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: write the platform's own on-call runbook: user sync with SCIM through SAP Cloud Identity Services, and the SAP support component to use."
+     ],
+     "ops": [
+      "Deliver: give on-call the steps in the runbook, and a Help Topic for authors on how to raise a request.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick the platform incident: a failed user sync.",
+      "Plan the on-call owner.",
+      "Provision on-call roles in Manager.",
+      "Author the recovery steps.",
+      "Review the incident log weekly."
+     ],
+     "sim": [
+      [
+       "Plan: The on-call roster",
+       "Name the engineer and backup",
+       "Both are named"
+      ],
+      [
+       "Provision: The identity provisioning log",
+       "Read the failed record",
+       "The failed user is found"
+      ],
+      [
+       "Author: The recovery steps",
+       "Follow them in a test tenant",
+       "The user is created once"
+      ],
+      [
+       "Deliver: The user's help panel",
+       "Check the user sees content",
+       "Content shows for the user"
+      ],
+      [
+       "Operate: The incident log",
+       "Record action, time and component (KM-SEN-MGR)",
+       "A line is closed"
+      ]
+     ],
+     "practice_ex": "At 02:00 twenty new users are not synced. What are the first three steps?",
+     "training": [
+      [
+       "On-call engineer",
+       "Runs the recovery",
+       "20 min"
+      ],
+      [
+       "Platform admin",
+       "Reviews the steps",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Approves",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "One on-call recovery is written, tested in a test tenant, and logged."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Check the provisioning log for the failed records and the cause.",
+       "Fix the cause (for example a duplicate email) and re-run for those users.",
+       "Log the incident and tell the owner."
+      ]
+     }
+    },
+    {
+     "title": "Communication Services: network operations",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for network operations support in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app for orders and trouble tickets); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for service agent, network engineer and team lead (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: record the ticket steps in Producer and add a bubble on the fault-location field."
+     ],
+     "ops": [
+      "Deliver: add a bubble in Help Topics on the fault-location field and a Guided Tour for raising a clean ticket.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick the ticket screen.",
+      "Plan the workarea and the owner.",
+      "Provision agent roles.",
+      "Author the bubble and the tour.",
+      "Review ticket quality each week."
+     ],
+     "sim": [
+      [
+       "Plan: The ticket quality sheet",
+       "Pick the field most often wrong",
+       "One field is chosen"
+      ],
+      [
+       "Provision: Administration, Roles",
+       "Add agent roles",
+       "Roles are matched"
+      ],
+      [
+       "Author: Producer",
+       "Record the ticket steps",
+       "Each step has a result"
+      ],
+      [
+       "Deliver: The help panel, Help Topics tab",
+       "Open the bubble on the field",
+       "The hotspot sits on the field"
+      ],
+      [
+       "Operate: The weekly quality notes",
+       "Compare wrong fields",
+       "A before and after count"
+      ]
+     ],
+     "practice_ex": "Agents leave the fault location empty. Write the bubble text that fixes it.",
+     "training": [
+      [
+       "Service agent",
+       "Runs the tour",
+       "10 min"
+      ],
+      [
+       "Network engineer",
+       "Checks ticket quality",
+       "10 min"
+      ],
+      [
+       "Owner",
+       "Updates the content",
+       "15 min"
+      ]
+     ],
+     "checkpoint": [
+      "One ticket field has a bubble, a tour step and a before and after count."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Say why the field matters and show an example value.",
+       "Add the tour step that requires it.",
+       "Compare empty fields after two weeks."
+      ]
+     }
+    },
+    {
+     "title": "Utilities: control-room shifts",
+     "time": "33 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for control-room shifts in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app for the shift log and handover); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for operator, shift lead and engineer (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: record the log steps in Producer in a fixed order."
+     ],
+     "ops": [
+      "Deliver: put the handover in a Guided Tour with the signature step last.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick the shift handover screen.",
+      "Plan the workarea and the owner.",
+      "Provision control-room roles.",
+      "Author the handover tour.",
+      "Review each week."
+     ],
+     "sim": [
+      [
+       "Plan: The shift calendar",
+       "Set the handover time",
+       "Time and place are written"
+      ],
+      [
+       "Provision: Administration, User",
+       "Assign control-room roles",
+       "Each role is provisioned"
+      ],
+      [
+       "Author: Producer",
+       "Record the log steps",
+       "The order is fixed"
+      ],
+      [
+       "Deliver: The help panel, Guided Tours tab",
+       "Open the handover tour as a lead",
+       "The signature step is last"
+      ],
+      [
+       "Operate: The weekly notes",
+       "Count unsigned handovers",
+       "A number is recorded"
+      ]
+     ],
+     "practice_ex": "Two handovers a week are unsigned. What does the tour change?",
+     "training": [
+      [
+       "Operator",
+       "Runs the tour",
+       "10 min"
+      ],
+      [
+       "Shift lead",
+       "Signs the handover",
+       "10 min"
+      ],
+      [
+       "Engineer",
+       "Reviews open items",
+       "15 min"
+      ]
+     ],
+     "checkpoint": [
+      "The handover tour is live and unsigned handovers are counted."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Place the signature step last and mark it required in the step text.",
+       "Show who signs.",
+       "Compare unsigned handovers after two weeks."
+      ]
+     }
+    },
+    {
+     "title": "Real Estate: building operations",
+     "time": "30 min",
+     "level": "Applied",
+     "team": "Individual",
+     "goal": "see how a runbook keeps SAP Enable Now content for building operations in step, from planning to day-to-day running.",
+     "admin": [
+      "Plan: pick the Manager workarea and the SAP application (the app for service requests and leases); check in SAP's SAP Companion integration table that the application supports the content you need.",
+      "Provision: create Manager roles for facility technician, property manager and tenant desk (Administration, Roles), assign them (Administration, User), and keep email addresses unique so user sync creates no duplicates.",
+      "Author: record the intake steps in Instant Producer so the tenant desk lead can edit the wording."
+     ],
+     "ops": [
+      "Deliver: add a Help Topic on the request screen with a sample unit number and a Guided Tour for intake.",
+      "Operate: log where users stop, and check hotspots after every release, because unstable UI element IDs make hotspots disappear.",
+      "Review the content after every SAP application release and every Enable Now update."
+     ],
+     "steps": [
+      "Pick the service request screen.",
+      "Plan the workarea and the owner.",
+      "Provision desk and technician roles.",
+      "Author the intake tour and the Help Topic.",
+      "Review each month."
+     ],
+     "sim": [
+      [
+       "Plan: The request types",
+       "List the three most common",
+       "Three types are named"
+      ],
+      [
+       "Provision: Administration, Roles",
+       "Add desk and technician roles",
+       "Roles see their help"
+      ],
+      [
+       "Author: Instant Producer, Project Explorer",
+       "Create the intake project",
+       "The project shows in the explorer"
+      ],
+      [
+       "Deliver: The help panel on the request screen",
+       "Open the Help Topic",
+       "The unit number help shows"
+      ],
+      [
+       "Operate: The monthly notes",
+       "Count requests with no location",
+       "A number is recorded"
+      ]
+     ],
+     "practice_ex": "Requests arrive with no unit number. What does the Help Topic add?",
+     "training": [
+      [
+       "Desk agent",
+       "Runs the tour",
+       "10 min"
+      ],
+      [
+       "Technician",
+       "Reviews requests",
+       "10 min"
+      ],
+      [
+       "Property manager",
+       "Reads the notes",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "One request type has a Help Topic, a tour and a before and after count."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, SAP Companion Authoring Guide and the Manager Manual; confirm menu names in your version. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Make the unit number a required step in the tour.",
+       "Show a sample value in the Help Topic.",
+       "Compare empty locations after a month."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Global benchmarks",
+   "practice": {
+    "aff": "I learn from the masters and then make it my own.",
+    "vis": "See yourself reading a published guide and noting one habit to adopt.",
+    "gra": "I am thankful for those who publish what they learn.",
+    "int": "Today I will separate a claim from its evidence."
+   },
+   "labs": [
+    {
+     "title": "Companies to study",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "learn how SAP, WalkMe, Whatfix and leading operators describe adoption and operations, and take one habit.",
+     "admin": [
+      "Choose a source you can read and keep.",
+      "Note its date, so you know it is current.",
+      "Set a place to store your notes."
+     ],
+     "ops": [
+      "Read with a runbook in mind: what is the trigger, the check, the escalation?",
+      "Note how the source treats failure and review.",
+      "Compare with your own routine."
+     ],
+     "steps": [
+      "Pick one operations source: Google (Site Reliability Engineering), Amazon, Toyota or Maersk.",
+      "Pick one adoption source from Table 7: SAP (Enable Now and WalkMe), WalkMe or Whatfix.",
+      "Read one public page from each, using the SAP Enable Now product page for SAP.",
+      "Separate the claim from the evidence.",
+      "Write one practice you could reuse and add it to your improvement list."
+     ],
+     "sim": [
+      [
+       "Plan: The SAP Enable Now product page",
+       "Read the transition to WalkMe and note the date",
+       "The claim and the date are written"
+      ],
+      [
+       "Provision: The WalkMe mapping page",
+       "Read the page and compare with Table 5",
+       "Three pairs are checked"
+      ],
+      [
+       "Author: The Whatfix page for the Gartner Market Guide",
+       "Mark claim and evidence",
+       "Each claim has a source or a flag"
+      ],
+      [
+       "Deliver: The operations source",
+       "Find one stated practice",
+       "The practice is paraphrased"
+      ],
+      [
+       "Operate: Your improvement list",
+       "Add one habit",
+       "It has an owner"
+      ]
+     ],
+     "practice_ex": "Name one operations practice and one adoption practice, and the evidence behind each.",
+     "training": [
+      [
+       "Learner",
+       "Reads and notes",
+       "20 min"
+      ],
+      [
+       "Partner",
+       "Challenges the claim",
+       "5 min"
+      ],
+      [
+       "Lead",
+       "Chooses what to adopt",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "One lesson is written and the claim and evidence are separated."
+     ],
+     "hint": "Read in the SAP documentation: SAP Enable Now product page and the Gartner Peer Insights page for digital adoption platforms. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "State each practice in one sentence.",
+       "State what shows it works, and flag what is only a vendor claim.",
+       "Say how you would test it locally."
+      ]
+     },
+     "tables": [
+      {
+       "caption": "Table 7: Products listed on the Gartner Peer Insights page for digital adoption platforms (selected, checked December 2026; SAP Enable Now was not listed).",
+       "head": [
+        "Product",
+        "Vendor on the page"
+       ],
+       "rows": [
+        [
+         "WalkMe Digital Adoption Platform",
+         "SAP (WalkMe)"
+        ],
+        [
+         "Whatfix Digital Adoption Platform",
+         "Whatfix"
+        ],
+        [
+         "Pendo",
+         "Pendo"
+        ],
+        [
+         "Oracle Guided Learning",
+         "Oracle"
+        ],
+        [
+         "Userlane",
+         "Userlane"
+        ],
+        [
+         "Apty",
+         "Apty"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Industries to benchmark",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "compare how Utilities, Industrials and Information Technology run guidance for their users in SAP applications.",
+     "admin": [
+      "Choose three public sources, one per industry.",
+      "Note the date of each.",
+      "Set a sheet to compare them."
+     ],
+     "ops": [
+      "Look for how each industry treats shift work, safety and change.",
+      "Note where in-app help would help most.",
+      "Compare with your own sector."
+     ],
+     "steps": [
+      "Pick Utilities, Industrials and Information Technology.",
+      "Find one public example of operations practice in each.",
+      "Write what each does at the five stages.",
+      "Mark the stage where the three differ most.",
+      "Write one lesson for your sector."
+     ],
+     "sim": [
+      [
+       "Plan: The Utilities source",
+       "Note the planning habit",
+       "One habit is written"
+      ],
+      [
+       "Provision: The Industrials source",
+       "Note how users are set up",
+       "One habit is written"
+      ],
+      [
+       "Author: The Information Technology source",
+       "Note how content is authored and reviewed",
+       "One habit is written"
+      ],
+      [
+       "Deliver: The comparison sheet",
+       "Note how help reaches users",
+       "Three rows are filled"
+      ],
+      [
+       "Operate: The lesson line",
+       "Write one lesson for your sector",
+       "The lesson has an owner"
+      ]
+     ],
+     "practice_ex": "Which stage differs most across the three industries, and why?",
+     "training": [
+      [
+       "Learner",
+       "Fills the sheet",
+       "15 min"
+      ],
+      [
+       "Partner",
+       "Challenges one claim",
+       "5 min"
+      ],
+      [
+       "Lead",
+       "Picks the lesson",
+       "10 min"
+      ]
+     ],
+     "checkpoint": [
+      "A three-industry sheet exists with one lesson for your sector."
+     ],
+     "hint": "Read in the SAP documentation: SAP Companion Integration Guide, for the list of applications and their level of integration. Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "Compare the five stages across the three sources.",
+       "Pick the stage with the biggest gap.",
+       "Write a lesson and name an owner."
+      ]
+     }
+    },
+    {
+     "title": "Universities and institutions to follow",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "find institutions and research houses whose public work helps you run services and adoption well.",
+     "admin": [
+      "Choose from: Georgia Tech (Industrial and Systems Engineering), MIT Center for Transportation and Logistics, INSEAD, ITIL (PeopleCert) and Gartner research.",
+      "Note the date of each page.",
+      "Set a reading list."
+     ],
+     "ops": [
+      "Read open pages only; do not rely on paid content you have not seen.",
+      "Verify details before use.",
+      "Note which ideas fit your five stages."
+     ],
+     "steps": [
+      "Pick one institution and one public page.",
+      "Write the claim in your own words.",
+      "Find the stage it supports best.",
+      "Note the date; for Gartner, the Market Guide for Digital Adoption Platforms was last seen dated 31 August 2026, so check for a newer one.",
+      "Add it to your reading list."
+     ],
+     "sim": [
+      [
+       "Plan: The institution page",
+       "Read the opening lines",
+       "The topic is clear"
+      ],
+      [
+       "Provision: The programme or guide page",
+       "Find who it is for",
+       "The audience is written"
+      ],
+      [
+       "Author: The method section",
+       "Find one method for authoring or review",
+       "The method is paraphrased"
+      ],
+      [
+       "Deliver: The delivery or training section",
+       "Compare with your own delivery",
+       "A match or a gap is noted"
+      ],
+      [
+       "Operate: The reading list",
+       "Add the page with its date",
+       "The page and date are saved"
+      ]
+     ],
+     "practice_ex": "Name one idea from an institution and the stage it supports.",
+     "training": [
+      [
+       "Learner",
+       "Reads and notes",
+       "20 min"
+      ],
+      [
+       "Partner",
+       "Checks the claim",
+       "5 min"
+      ],
+      [
+       "Lead",
+       "Adds to the reading list",
+       "5 min"
+      ]
+     ],
+     "checkpoint": [
+      "One institution page is read, dated and linked to one stage."
+     ],
+     "hint": "Read in the SAP documentation: The Gartner Peer Insights page and the SAP Enable Now page on SAP Help Portal (choose version 2503 for the latest Companion documentation). Product-agnostic: other adoption platforms such as WalkMe, Whatfix, Pendo or Userlane follow the same five stages. SAP Enable Now is the worked example, and menu names can change by version, so confirm them in your tenant.",
+     "reflection": false,
+     "solution": {
+      "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
+      "steps": [
+       "State the idea in one sentence.",
+       "Name the stage it supports.",
+       "Say how you would apply it locally."
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "aff": "I prepare in calm, so I can act with calm, and every shift leaves things better than I found them.",
+  "vis": "See yourself at a quiet console at night, the runbook open, the alert answered in four clear steps.",
+  "gra": "I am thankful for the people who kept the lights on while I slept.",
+  "int": "Today I will write down one step that lives only in someone's head."
+ },
+ "tagline": "Prepare. Operate. Improve.",
+ "front": {
+  "letter": {
+   "title": "A note from the Founder",
+   "paras": [
+    "Dear Learner,",
+    "Long before there were control rooms, there were keepers of lighthouses. Each night a person climbed the same stair, trimmed the same lamp and wrote the same line in the logbook. No ship ever thanked them by name. Yet whole coastlines grew safe, and trade, towns and families followed the light. That quiet, repeated care is the oldest form of operations, and it is the foundation on which every civilisation that lasted was built.",
+    "An enterprise is a coast with many ships. Orders, payments, patients and power pass through it every hour. What keeps it safe is rarely brilliance. It is a lamp trimmed on time, a step done the same way, a note left for the next keeper. The Operations Optimization Lab calls this discipline Run: prepare in calm, operate with clarity and improve after every shift.",
+    "This Runbook is a companion for that practice. We are not building a product here. We study the products and services that already exist, and learn to write down their tasks, triggers and fixes so that anyone on the team can act well, even at three in the morning. In this edition our worked example is the quiet layer that helps people use their software: SAP Enable Now, with its Manager, Producer, Instant Producer and SAP Companion. The method is product-agnostic, principle-oriented and evergreen, so it serves the other digital adoption platforms in the market, such as WalkMe, Whatfix, Pendo, Userlane or Oracle Guided Learning, as well as whatever you meet next. We revise it every six months.",
+    "This is what we mean by Architecting Experiences for a Better World: a well-kept runbook means a clinic stays open, a payment arrives and a village keeps its light. Care, written down, becomes a gift that outlasts the person who wrote it.",
+    "Begin each shift in stillness. Follow the page. Test it on a newcomer. And when you learn something new, write it down, so that the next keeper may climb the stair with less fear.",
+    "With gratitude, and faith in you,"
+   ],
+   "name": "Dr. Niladri Bihari Nayak",
+   "role": "Founder and Enterprise Architect, SuccessLabs Academy",
+   "photo": "founder.png"
+  },
+  "maximize": {
+   "title": "How to get the most from this book",
+   "intro": "This is a working book, not a reading book. These eight habits will return the most for the time you give it.",
+   "items": [
+    [
+     "Set your intent first",
+     "Complete the \"This Book Belongs To\" page before anything else. A goal written in your own hand pulls you forward."
+    ],
+    [
+     "Open with the daily practice",
+     "Say your affirmation, visualization, gratitude and intent aloud. It takes one minute and sets the tone for the work."
+    ],
+    [
+     "Follow the rhythm: Prepare, Operate, Improve",
+     "Prepare the page while calm. Operate by following it. Improve it after every use."
+    ],
+    [
+     "Take one lab at a time",
+     "Finish the checkpoint before you move on. Small, complete steps beat long, rushed ones."
+    ],
+    [
+     "Work on one real task",
+     "Use the same routine task through the Runbook method, so each lab builds on the last."
+    ],
+    [
+     "Write on paper first",
+     "A pen and a blank page think faster than any tool. Move to software once the steps are clear."
+    ],
+    [
+     "Test with a newcomer",
+     "If someone new can follow your page, it works. If not, the page needs one more edit."
+    ],
+    [
+     "Hand over what you learn",
+     "Share your runbook with the next shift. Teaching it once makes it yours."
+    ]
+   ]
+  },
+  "personal": {
+   "title": "This book belongs to",
+   "intro": "Take three slow breaths and settle. What you write on this page is a promise to yourself. Write it with a calm mind and an open heart.",
+   "fields": [
+    [
+     "Name",
+     "",
+     1
+    ],
+    [
+     "Address",
+     "",
+     2
+    ],
+    [
+     "My goal",
+     "What do I wish to become or achieve by the end of this book?",
+     2
+    ],
+    [
+     "My affirmation",
+     "Write it in the present tense: \"I am...\"",
+     1
+    ],
+    [
+     "My visualization",
+     "See it as already done. Where are you, what do you see, how do you feel?",
+     2
+    ],
+    [
+     "My gratitude",
+     "I am thankful for...",
+     1
+    ],
+    [
+     "My intention",
+     "With a calm mind, I intend to...",
+     2
+    ],
+    [
+     "Date and signature",
+     "",
+     1
+    ]
+   ],
+   "close": "May your effort be steady and your heart at peace."
+  }
+ },
+ "back": {
+  "tag": "ARCHITECTING EXPERIENCES FOR A BETTER WORLD",
+  "mission": [
+   "Steady",
+   "Prepared",
+   "Reliable"
+  ],
+  "quote": "The finest operations feel like nothing happened at all, because someone wrote it down first.",
+  "quote_by": "Operations Optimization Lab",
+  "fields": [
+   "Name",
+   "Phone",
+   "Address",
+   ""
+  ],
+  "site": "successlabsacademy.com"
+ },
+ "quotes": [
+  "Calm is what a good checklist feels like from the inside.",
+  "A runbook is a kindness to the person on call at three in the morning.",
+  "Write it down while you are calm, so you can follow it when you are not.",
+  "Operations is the art of making tomorrow look like today.",
+  "What is not written is not repeatable.",
+  "The best incident is the one your runbook already ended.",
+  "Every alert is a question; every runbook entry is the answer you prepared earlier.",
+  "Reliability is a habit, not a heroic act.",
+  "Name the trigger, name the owner, then name the step.",
+  "A step that cannot be checked is only a hope.",
+  "Escalate early; pride is slower than any pager.",
+  "Rollback is not defeat; it is a plan that respects the customer.",
+  "Test the procedure on someone who has never seen it.",
+  "Boring operations are the proof of excellent design.",
+  "If the same fix happens twice, write it down; if three times, automate it.",
+  "Uptime is trust, counted in minutes.",
+  "The quiet night shift holds the world together.",
+  "A target without a measure is a wish.",
+  "Measure what the customer feels, not only what the machine reports.",
+  "Alerts that cry wolf teach the team to stop listening.",
+  "Change is the most common cause of trouble, and the most common cure.",
+  "Separate the fix for today from the cure for tomorrow.",
+  "A problem is an incident that has not been understood yet.",
+  "Capacity is the promise you make before the rush arrives.",
+  "Cost is a signal; read it like any other alert.",
+  "Improvement begins with a review that blames the process, not the person.",
+  "Handover is where good operations either continue or quietly end.",
+  "Keep the procedure shorter than the panic.",
+  "One owner per task; a shared task has no owner.",
+  "A good runbook is edited by the people who use it.",
+  "Practice the bad day on a good day.",
+  "Version your procedures as carefully as your software.",
+  "The expected result is the other half of every step.",
+  "Do not trust a system you have never watched fail safely.",
+  "Simple steps, done the same way, create extraordinary reliability.",
+  "The log is the memory of the team; keep it honest.",
+  "What you review regularly, you rarely have to repair urgently.",
+  "Run toward the signal, not away from the noise.",
+  "Standard work is the floor from which improvement jumps.",
+  "Service levels are a conversation between what we promise and what we can sustain.",
+  "A calm voice on the bridge is worth more than a fast hand on the keyboard.",
+  "Make the right action the easy action.",
+  "Every shift ends with a note for the next shift.",
+  "To operate well is to care about people you will never meet.",
+  "Resilience is rehearsed, not hoped for.",
+  "Fix the system that let the mistake happen.",
+  "When in doubt, check the runbook; when the runbook is wrong, fix the runbook.",
+  "Monitoring tells you something happened; a runbook tells you what to do about it.",
+  "The finest operations feel like nothing happened at all."
+ ],
+ "shlokas": [
+  [
+   "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः",
+   "niyataṃ kuru karma tvaṃ karma jyāyo hy akarmaṇaḥ",
+   "Perform your prescribed duty; action is better than inaction.",
+   "Bhagavad Gita 3.8"
+  ],
+  [
+   "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते । स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्",
+   "nehābhikrama-nāśo 'sti pratyavāyo na vidyate; svalpam apy asya dharmasya trāyate mahato bhayāt",
+   "On this path no effort is lost; even a little of this practice protects from great fear.",
+   "Bhagavad Gita 2.40"
+  ],
+  [
+   "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन",
+   "nātyaśnatas tu yogo 'sti na caikāntam anaśnataḥ; na cāti-svapna-śīlasya jāgrato naiva cārjuna",
+   "Discipline is not for one who eats too much or too little, sleeps too much or too little.",
+   "Bhagavad Gita 6.16"
+  ],
+  [
+   "मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा । निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः",
+   "mayi sarvāṇi karmāṇi saṃnyasyādhyātma-cetasā; nirāśīr nirmamo bhūtvā yudhyasva vigata-jvaraḥ",
+   "Offering all actions with a mind fixed on the Self, free of expectation and ego, act without fever.",
+   "Bhagavad Gita 3.30"
+  ],
+  [
+   "तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्",
+   "teṣāṃ nityābhiyuktānāṃ yoga-kṣemaṃ vahāmy aham",
+   "For those steadily devoted, I carry what they lack and preserve what they have.",
+   "Bhagavad Gita 9.22"
+  ],
+  [
+   "यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः । तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर",
+   "yajñārthāt karmaṇo 'nyatra loko 'yaṃ karma-bandhanaḥ; tad-arthaṃ karma kaunteya mukta-saṅgaḥ samācara",
+   "Work done as service frees; work done for attachment binds. So act, free of attachment.",
+   "Bhagavad Gita 3.9"
+  ],
+  [
+   "ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम् । ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना",
+   "brahmārpaṇaṃ brahma havir brahmāgnau brahmaṇā hutam; brahmaiva tena gantavyaṃ brahma-karma-samādhinā",
+   "The offering, the act and the one who offers are one; absorbed in the work, one reaches the whole.",
+   "Bhagavad Gita 4.24"
+  ],
+  [
+   "मनःप्रसादः सौम्यत्वं मौनमात्मविनिग्रहः",
+   "manaḥ-prasādaḥ saumyatvaṃ maunam ātma-vinigrahaḥ",
+   "Serenity of mind, gentleness, silence and self-control.",
+   "Bhagavad Gita 17.16"
+  ],
+  [
+   "अभ्यासयोगयुक्तेन चेतसा नान्यगामिना",
+   "abhyāsa-yoga-yuktena cetasā nānya-gāminā",
+   "With a mind steadied by practice and not wandering elsewhere.",
+   "Bhagavad Gita 8.8"
+  ],
+  [
+   "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसा",
+   "brahmaṇy ādhāya karmāṇi saṅgaṃ tyaktvā karoti yaḥ; lipyate na sa pāpena padma-patram ivāmbhasā",
+   "One who acts without attachment is untouched, like a lotus leaf by water.",
+   "Bhagavad Gita 5.10"
+  ],
+  [
+   "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः",
+   "yasmān nodvijate loko lokān nodvijate ca yaḥ",
+   "One who does not disturb the world, and is not disturbed by it.",
+   "Bhagavad Gita 12.15"
+  ],
+  [
+   "यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ । समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते",
+   "yaṃ hi na vyathayanty ete puruṣaṃ puruṣarṣabha; sama-duḥkha-sukhaṃ dhīraṃ so 'mṛtatvāya kalpate",
+   "The steady one, even in pain and pleasure, whom these do not disturb, is fit for freedom.",
+   "Bhagavad Gita 2.15"
+  ],
+  [
+   "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः",
+   "duḥkheṣv anudvigna-manāḥ sukheṣu vigata-spṛhaḥ",
+   "Undisturbed in sorrow, free from craving in pleasure.",
+   "Bhagavad Gita 2.56"
+  ],
+  [
+   "कर्मण्यकर्म यः पश्येदकर्मणि च कर्म यः । स बुद्धिमान्मनुष्येषु स युक्तः कृत्स्नकर्मकृत्",
+   "karmaṇy akarma yaḥ paśyed akarmaṇi ca karma yaḥ; sa buddhimān manuṣyeṣu sa yuktaḥ kṛtsna-karma-kṛt",
+   "One who sees inaction in action and action in inaction is wise among people.",
+   "Bhagavad Gita 4.18"
+  ],
+  [
+   "यदृच्छालाभसन्तुष्टो द्वन्द्वातीतो विमत्सरः । समः सिद्धावसिद्धौ च",
+   "yadṛcchā-lābha-santuṣṭo dvandvātīto vimatsaraḥ; samaḥ siddhāv asiddhau ca",
+   "Content with what comes, beyond opposites, free of envy, steady in success and failure.",
+   "Bhagavad Gita 4.22"
+  ],
+  [
+   "रागद्वेषवियुक्तैस्तु विषयानिन्द्रियैश्चरन् । आत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति",
+   "rāga-dveṣa-viyuktais tu viṣayān indriyaiś caran; ātma-vaśyair vidheyātmā prasādam adhigacchati",
+   "Moving among things with a self-governed mind, free of attraction and aversion, one finds peace.",
+   "Bhagavad Gita 2.64"
+  ],
+  [
+   "सहसा विदधीत न क्रियामविवेकः परमापदां पदम्",
+   "sahasā vidadhīta na kriyām avivekaḥ paramāpadāṃ padam",
+   "Do not act in haste; lack of discernment is the seat of great misfortune.",
+   "Kiratarjuniya 2.30"
+  ],
+  [
+   "प्रारभ्यते न खलु विघ्नभयेन नीचैः प्रारभ्य विघ्नविहता विरमन्ति मध्याः । विघ्नैः पुनः पुनरपि प्रतिहन्यमानाः प्रारब्धमुत्तमजना न परित्यजन्ति",
+   "prārabhyate na khalu vighna-bhayena nīcaiḥ prārabhya vighna-vihatā viramanti madhyāḥ; vighnaiḥ punaḥ punar api pratihanyamānāḥ prārabdham uttama-janā na parityajanti",
+   "The low never begin for fear of obstacles; the middling stop when struck; the best, struck again and again, never abandon what they began.",
+   "Bhartrihari, Nitishataka"
+  ],
+  [
+   "उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीः",
+   "udyoginaṃ puruṣa-siṃham upaiti lakṣmīḥ",
+   "Prosperity comes to the one who works with effort, the lion among people.",
+   "Subhashita"
+  ],
+  [
+   "सर्वकर्माण्यपि सदा कुर्वाणो मद्व्यपाश्रयः । मत्प्रसादादवाप्नोति शाश्वतं पदमव्ययम्",
+   "sarva-karmāṇy api sadā kurvāṇo mad-vyapāśrayaḥ; mat-prasādād avāpnoti śāśvataṃ padam avyayam",
+   "Doing all work always with refuge in the Divine, one attains the eternal, imperishable state.",
+   "Bhagavad Gita 18.56"
+  ],
+  [
+   "देवद्विजगुरुप्राज्ञपूजनं शौचमार्जवम् । ब्रह्मचर्यमहिंसा च शारीरं तप उच्यते",
+   "deva-dvija-guru-prājña-pūjanaṃ śaucam ārjavam; brahmacaryam ahiṃsā ca śārīraṃ tapa ucyate",
+   "Respect for the wise, cleanliness, honesty, restraint and non-harm: this is called discipline of the body.",
+   "Bhagavad Gita 17.14"
+  ],
+  [
+   "कः कालः कानि मित्राणि को देशः कौ व्ययागमौ । कश्चाहं का च मे शक्तिरिति चिन्त्यं मुहुर्मुहुः",
+   "kaḥ kālaḥ kāni mitrāṇi ko deśaḥ kau vyayāgamau; kaś cāhaṃ kā ca me śaktir iti cintyaṃ muhur muhuḥ",
+   "What is the time, who are the friends, what is the place, what the income and spending, who am I, what is my strength: ponder these again and again.",
+   "Chanakya Niti"
+  ],
+  [
+   "यथा ह्येकेन चक्रेण न रथस्य गतिर्भवेत् । एवं पुरुषकारेण विना दैवं न सिध्यति",
+   "yathā hy ekena cakreṇa na rathasya gatir bhavet; evaṃ puruṣa-kāreṇa vinā daivaṃ na sidhyati",
+   "As a chariot cannot move on one wheel, so fate alone does not succeed without effort.",
+   "Subhashita"
+  ],
+  [
+   "अनिर्वेदः श्रियो मूलं अनिर्वेदः परं सुखम्",
+   "anirvedaḥ śriyo mūlaṃ anirvedaḥ paraṃ sukham",
+   "Not giving up is the root of prosperity, and not giving up is the highest joy.",
+   "Ramayana"
+  ],
+  [
+   "ऋणशेषोऽग्निशेषश्च व्याधिशेषस्तथैव च । पुनः पुनः प्रवर्धन्ते तस्माच्छेषं न कारयेत्",
+   "ṛṇa-śeṣo 'gni-śeṣaś ca vyādhi-śeṣas tathaiva ca; punaḥ punaḥ pravardhante tasmāc cheṣaṃ na kārayet",
+   "A debt, a fire or an illness left unfinished grows again and again; so leave nothing unfinished.",
+   "Subhashita"
+  ],
+  [
+   "समानी व आकूतिः समाना हृदयानि वः । समानमस्तु वो मनो यथा वः सुसहासति",
+   "samānī va ākūtiḥ samānā hṛdayāni vaḥ; samānam astu vo mano yathā vaḥ susahāsati",
+   "May your purpose be one, your hearts one, your minds one, that you may work well together.",
+   "Rigveda 10.191.4"
+  ]
+ ]
+}

@@ -137,9 +137,9 @@ def sections(s, base):
             if lab.get('scenario'): b.append(f'<p>{E(lab["scenario"])}</p>')
             if lab.get('goal'): b.append(f'<div class="goal"><b>You will be able to</b> {E(lab["goal"])}</div>')
             H3=lambda t: f'<h3 class="keepnext">{E(t)}</h3>'
-            if lab.get('admin'): b += [H3('Admin side: set it up first'), ul(lab['admin'])]
-            if lab.get('ops'): b += [H3('Operations side: run it day to day'), ul(lab['ops'])]
-            if lab.get('admin') or lab.get('ops'): b.append(H3('Process execution: end to end'))
+            if lab.get('admin'): b += [H3(lab.get('admin_h','Admin side: set it up first')), ul(lab['admin'])]
+            if lab.get('ops'): b += [H3(lab.get('ops_h','Operations side: run it day to day')), ul(lab['ops'])]
+            if lab.get('admin') or lab.get('ops'): b.append(H3(lab.get('exec_h','Process execution: end to end')))
             b.append(ul(lab['steps'], 'ol'))                       # steps run unbroken
             b += [table(t) for t in lab.get('tables', [])]         # tables follow the steps
             if lab.get('sim'): b += [H3('Simulation: click through it on paper'), table({'caption':'Walk each screen in order. Cover the last column, act, then check.','head':['Screen','What you see','What you do','What should happen'],'rows':[[str(i)]+list(r) for i,r in enumerate(lab['sim'],1)]})]
