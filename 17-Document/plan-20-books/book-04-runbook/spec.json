@@ -5,15 +5,15 @@
  "code": "SLA-20B-04",
  "version": "1H.2027",
  "duration": "About 20 hours, self-paced",
- "summary": "The Runbook is the signature book of the Operations Optimization Lab. It is about running the products and services that already exist: writing down each task, trigger and fix so that anyone on the team can operate with calm. It covers both sides of the work: the admin side (set-up, access, triggers, alerts) and the operations side (running, checking, escalating and improving), with simulation and practice in every lab, in about 20 hours. It is not about building a product. SAP is used as the worked example, for instance a nightly batch job and a month-end close in SAP S/4HANA, with SAP Cloud ALM as one example of monitoring tooling, but the book is product-agnostic, principle-oriented and evergreen: the same method works for Microsoft, Google, Amazon or any other product. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Operations Tour, Uptime Day and Run Week) are coming soon, and will be built one by one in the coming days.",
+ "summary": "The Runbook is the signature book of the Operations Optimization Lab. It is about running the products and services that already exist: writing down each task, trigger and fix so that anyone on the team can operate with calm. In this edition the worked example is a digital adoption platform (DAP), the layer that puts guided tours, help topics and learning on the screen where people work, with SAP Enable Now as the focus and WalkMe and Whatfix as comparators. Every lab follows the same five stages of activity: plan and architecture, provision users and access, author content, integrate and deliver in-app help, and operate, track and coordinate the rollout. Each lab covers the admin side, the operations side, process execution, a paper simulation that walks the five stages, a practice exercise with an answer and a role training plan, in about 20 hours. It is not about building a product. The market framing follows the Gartner Market Guide for Digital Adoption Platforms (latest seen: 31 August 2026; check for a newer edition) and its Peer Insights page, which lists WalkMe and Whatfix and does not list SAP Enable Now. SAP states that Enable Now is transitioning to WalkMe, so dates and editions must be verified against SAP's own notes before you rely on them. The book is product-agnostic, principle-oriented and evergreen: the same method works for Microsoft, Google, Amazon or any other product. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Operations Tour, Uptime Day and Run Week) are coming soon, and will be built one by one in the coming days.",
  "outcomes": [
-  "Set up and administer a service: roles, access, triggers, alerts and templates.",
-  "Run it day to day: who does what, the checks, and what to do when it fails.",
-  "Execute any process end to end with a standard operating procedure: trigger, owner, numbered steps and expected results.",
-  "Practise by simulation: click through each process on paper, answer practice exercises and plan role training.",
-  "Set service levels, monitoring and alerts that match what the customer feels.",
-  "Handle incident, problem and change with clear escalation and rollback.",
-  "Test, version and review a runbook so that it stays true.",
+  "Plan the architecture and edition choice for in-app help, and record who owns each part.",
+  "Provision users and access so that every user is created once, with the right role.",
+  "Author and govern guided tours, help topics and learning content with a standard operating procedure.",
+  "Deliver in-app help and set service levels, monitoring and alerts that match what users feel.",
+  "Operate, track and coordinate a rollout: incidents, changes, upgrades, backups and adoption numbers.",
+  "Test, version and review a runbook so that it stays true after every release.",
+  "Compare SAP Enable Now with WalkMe, Whatfix and others using the Gartner Market Guide framing.",
   "See how the same runbook pattern appears across the 11 GICS sectors."
  ],
  "agenda": [
@@ -49,18 +49,18 @@
   ]
  ],
  "prerequisites": [
-  "No special tools or system access. Paper, a pen and one real routine task you already perform are enough.",
-  "SAP is the worked example. You can substitute any product or platform you operate."
+  "No special tools or system access. Paper, a pen and one routine task you already perform are enough; access to SAP Enable Now or any adoption platform is a bonus.",
+  "SAP Enable Now is the worked example. You can substitute WalkMe, Whatfix or any other product or platform you operate."
  ],
  "bring": [
-  "Printed or digital Runbook, a pen, plain paper, a timer, one routine task or service you know well and a colleague as practice partner."
+  "Printed or digital Runbook, a pen, plain paper, a timer, one in-app help task you know well and a colleague as practice partner."
  ],
  "next7": [
-  "Complete Start here and write your first SOP in 30 minutes."
+  "Complete Start here and write your first SOP in 30 minutes, for one in-app help task."
  ],
  "next30": [
   "Finish the Runbook method on one real task: trigger, steps, checks, escalation, rollback, test and review.",
-  "File one incident log entry and review it with the team.",
+  "Check the dates for your adoption platform against the supplier's own notes, and file the result.",
   "Watch for the Operations Tour, Uptime Day and Run Week, coming soon."
  ],
  "blocked": [],
@@ -79,42 +79,52 @@
      "time": "20 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "say what a runbook is, how it differs from a how-to, and decide which tasks need one.",
+     "goal": "say what a runbook is, and pick the in-app help task that most needs one.",
      "admin": [
-      "Decide where runbooks will live (a shared folder or tool) and who may edit them.",
-      "Agree one naming rule, such as service, task and version.",
-      "Give the team read access, and give owners edit access."
+      "Decide where runbooks will live, such as a shared folder or the content library, and who may edit them.",
+      "Agree one naming rule: tool, task and version.",
+      "Give authors and admins edit access, and everyone else read access."
      ],
      "ops": [
-      "Name who reads the runbook during a shift, and who keeps it current.",
-      "Note which tasks run on a clock, which on an alert and which on a request.",
+      "Name who reads the runbook during a shift and who keeps it current.",
+      "Note which tasks run on a clock (a monthly upgrade), on an alert (guidance not showing) or on a request (a new tour).",
       "Keep a printed copy for the day the tool itself is down."
      ],
      "steps": [
-      "List five tasks you or your team repeat each week.",
-      "Mark the ones that are urgent, risky or done by one person only.",
+      "List five repeat tasks of your adoption platform, such as publish a tour, add a user, update a help topic after a release.",
+      "Mark the ones that are urgent, risky or known to one person only.",
       "Pick the one that would hurt most if the expert were away.",
-      "Write one sentence: what happens if this is not written down.",
-      "Write who would need this page, and when."
+      "Write one sentence: what happens if it is not written down.",
+      "Write who needs this page, and when."
      ],
      "sim": [
       [
-       "A blank page titled with your task",
-       "Write the title, the owner and the trigger",
-       "The page has three lines and no steps yet"
+       "Plan: A blank page titled with your task",
+       "Write title, owner and trigger",
+       "Three lines and no steps yet"
       ],
       [
-       "Your list of five tasks",
-       "Mark each as urgent, risky or single-person",
-       "At least one task carries two or more marks"
+       "Provision: The list of who may use the tool",
+       "Mark who could do the task alone",
+       "One name, or none, is exposed"
       ],
       [
-       "The chosen task",
-       "Write the cost of it going wrong once",
-       "One clear sentence of consequence"
+       "Author: The task you chose, in an authoring tool",
+       "List what you would record or edit",
+       "The task has a clear start and end"
+      ],
+      [
+       "Deliver: The place where users see guidance",
+       "Name who sees the result and when",
+       "A reader and a time are written"
+      ],
+      [
+       "Operate: Your calendar",
+       "Set a first review date",
+       "A date and an owner are set"
       ]
      ],
-     "practice_ex": "A new analyst joins on Monday and must run the month-end report alone on Friday. Which of your five tasks must be written first, and why?",
+     "practice_ex": "A new analyst joins on Monday and must update the help topic for the new release by Friday, alone. Which of your five tasks must be written first, and why?",
      "training": [
       [
        "Team member",
@@ -135,14 +145,14 @@
      "checkpoint": [
       "One task is chosen, with a reason and a named reader."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
        "Pick the task with the most marks (urgent, risky, single-person).",
-       "Name the consequence of an error, such as a late or wrong report.",
-       "Write that task first, and record the owner and trigger."
+       "Name the cost of an error, such as users seeing old steps after a release.",
+       "Write that task first and name the new analyst as its reader."
       ]
      }
     },
@@ -151,70 +161,80 @@
      "time": "25 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "read an entry and find its trigger, owner, steps, checks and escalation.",
+     "goal": "find the six parts of an entry and use them under pressure.",
      "admin": [
-      "Check each entry shows its version, owner and review date.",
-      "Check the entry points to the access or role needed to follow it.",
-      "Check linked tools and screens are named exactly as they appear."
+      "Set one entry layout so every runbook has the same six parts.",
+      "Make entries searchable by tool, task and trigger.",
+      "Set who approves a new entry before it is used."
      ],
      "ops": [
-      "Before you start a task, read the whole entry once, not step by step.",
-      "Confirm the trigger is real: is this the moment the entry describes?",
-      "Keep the entry open and tick steps as you go."
+      "Open the entry before you start the task, not during it.",
+      "Tick each step as you go and note the time.",
+      "Report any step that is wrong or unclear the same day."
      ],
      "steps": [
-      "Open any simple runbook or procedure.",
-      "Find the trigger and the owner.",
-      "Read all steps once, then follow them in order.",
-      "Find the expected result of each step and the escalation line.",
-      "Write one question the entry does not answer."
+      "Read the six parts in Table 1.",
+      "Open one entry, such as 'Publish a guided tour'.",
+      "Find the trigger, owner, steps, checks, escalation and rollback.",
+      "Mark any part that is missing.",
+      "Rewrite one unclear step in plain words."
      ],
      "sim": [
       [
-       "Entry header with version and owner",
-       "Check the date and owner are current",
-       "Both are shown, and the date is recent"
+       "Plan: The entry header",
+       "Read the trigger and owner",
+       "You know when to start and who is accountable"
       ],
       [
-       "Step list",
-       "Follow step 1 and look for its expected result",
-       "The result is written beside the step"
+       "Provision: The prerequisites line",
+       "Check access and roles named",
+       "You know if you may do it"
       ],
       [
-       "Bottom of the entry",
-       "Find the escalation line",
-       "A name, a time and a contact are given"
+       "Author: The numbered steps",
+       "Follow step 1 to step 3 in the authoring tool",
+       "Each step has an expected result"
+      ],
+      [
+       "Deliver: The check line",
+       "Open the guidance as a user would",
+       "You see what the entry said you would see"
+      ],
+      [
+       "Operate: The escalation and rollback lines",
+       "Find who to call and how to undo",
+       "Both are written, with a time limit"
       ]
      ],
-     "practice_ex": "Read the sample entry in Table 1 and list what is missing.",
+     "practice_ex": "An entry says 'Publish the tour and make sure it works'. Which parts are missing, and how would you rewrite it?",
      "training": [
       [
-       "Operator",
-       "Reads and follows an entry",
-       "15 min"
-      ],
-      [
-       "Reviewer",
-       "Checks the entry against the parts list",
-       "15 min"
-      ],
-      [
-       "Owner",
-       "Fixes the gaps found",
+       "Reader",
+       "Finds the six parts",
        "10 min"
+      ],
+      [
+       "Author",
+       "Fixes one missing part",
+       "10 min"
+      ],
+      [
+       "Approver",
+       "Checks the layout",
+       "5 min"
       ]
      ],
      "checkpoint": [
-      "You can point to each part of the entry, and you hold one open question."
+      "You can point to all six parts of one entry, or name the missing one."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "The owner has no backup named.",
-       "Step 3 has no expected result.",
-       "There is no rollback line."
+       "Missing: exact trigger, numbered steps, expected result, escalation.",
+       "Rewrite as numbered steps with the result after each one.",
+       "Add who to call and how to unpublish."
       ]
      },
      "tables": [
@@ -247,7 +267,7 @@
         ],
         [
          "Rollback",
-         "How do I undo it?"
+         "How do I undo it safely?"
         ]
        ]
       }
@@ -258,71 +278,80 @@
      "time": "30 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "write a short standard operating procedure for one routine task, end to end.",
+     "goal": "write one standard operating procedure for a real in-app help task and test it once.",
      "admin": [
-      "Note the access, role or tool the task needs.",
-      "Note the master data or inputs the task depends on.",
-      "Note any approval needed before starting."
+      "Pick the template and the place to store the finished page.",
+      "Give the owner edit access and the test reader read access.",
+      "Set a review date on the page itself."
      ],
      "ops": [
-      "Say who runs it, when and for how long.",
-      "Say what is checked at the end, and who is told.",
-      "Say what to do when it fails halfway."
+      "Run the SOP once, with a timer.",
+      "Note every place where you had to guess.",
+      "Update the page the same day."
      ],
      "steps": [
-      "Name the task and the moment it starts.",
-      "List the inputs and access needed.",
-      "Write the steps in order, each beginning with a verb.",
-      "After each step write what you should see.",
-      "Add who to call if the result is not what you expected.",
-      "Add how to undo it."
+      "Choose one small task, such as 'Publish one guided tour to a test group'.",
+      "Write the trigger and the owner.",
+      "Write the steps from the authoring tool to the user's screen.",
+      "Write one check and one rollback.",
+      "Run it once, and fix what you had to guess."
      ],
      "sim": [
       [
-       "Your blank SOP page",
-       "Fill title, trigger and owner",
-       "Top of page is complete"
+       "Plan: The task and the trigger",
+       "Write both in one sentence",
+       "A stranger knows when to start"
       ],
       [
-       "Your step list",
-       "Add an expected result to each step",
-       "No step is left without a result"
+       "Provision: The access line",
+       "Write which roles are needed",
+       "The roles match your user list"
       ],
       [
-       "Your finished page",
-       "Hand it to a partner and time them",
-       "They finish without asking you"
+       "Author: The authoring steps",
+       "Write each click as a numbered step",
+       "Every step has a visible result"
+      ],
+      [
+       "Deliver: The test group's screen",
+       "Write what the user should see",
+       "The check is exact"
+      ],
+      [
+       "Operate: The review line",
+       "Write the version and date",
+       "Version 1 is stamped"
       ]
      ],
-     "practice_ex": "Write an SOP for 'restart a stuck nightly job' for someone who has never seen it.",
+     "practice_ex": "You wrote 'Publish when ready'. Rewrite the trigger so that it works at 3 a.m.",
      "training": [
       [
        "Writer",
-       "Drafts the SOP",
+       "Drafts and runs the SOP",
        "20 min"
       ],
       [
-       "Partner",
-       "Follows it cold and notes pauses",
-       "15 min"
+       "Test reader",
+       "Follows it without help",
+       "10 min"
       ],
       [
        "Owner",
-       "Approves and files it",
+       "Signs version 1",
        "5 min"
       ]
      ],
      "checkpoint": [
-      "One SOP has a trigger, steps, expected results, escalation and rollback."
+      "A colleague ran your SOP once and reached the expected result."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Trigger: the job has not finished by the agreed time.",
-       "Steps: check status, read the error, restart once, check output.",
-       "Escalate if the second run also fails, and name the contact."
+       "Use an event or a time, such as 'when the release note is published' or 'by 09:00 on release day'.",
+       "Name the owner and the backup.",
+       "State who is told when it is done."
       ]
      }
     }
@@ -342,39 +371,48 @@
      "time": "35 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "say who does what, and who is accountable, for one service from set-up to shutdown.",
+     "goal": "say who does what, and who is accountable, for in-app help from set-up to retirement.",
      "admin": [
-      "Create the roles list and match each role to access rights (least access needed).",
-      "Record deputies for every role, and the rule for who covers a leave.",
+      "Create the roles: platform admin, identity admin, content author, content owner, rollout lead.",
+      "Match each role to the least access it needs, and name a deputy for each.",
       "Publish the RACI where every role can read it."
      ],
      "ops": [
       "Run a short handover at each shift change using the RACI.",
-      "Check every alert and task has one accountable person.",
+      "Check every task has exactly one accountable person.",
       "Review the RACI after each team change."
      ],
      "steps": [
-      "Pick one service, such as the nightly batch run in SAP S/4HANA.",
-      "List six tasks that keep it healthy.",
-      "For each task, write who is responsible, accountable, consulted and informed (Table 2).",
-      "Check that every task has exactly one accountable person.",
-      "Add a deputy for each accountable person."
+      "Pick one service: in-app help for one SAP application, delivered with SAP Enable Now.",
+      "List six tasks, one or more for each stage: plan, provision, author, deliver, operate.",
+      "For each task write R, A, C and I (Table 2).",
+      "Check each task has one A, and add a deputy for each A."
      ],
      "sim": [
       [
-       "Your task list",
-       "Add the R, A, C, I letters per task",
-       "Every row has one A"
+       "Plan: The architecture decision sheet",
+       "Mark who is A for the edition and component choice",
+       "One A is named"
       ],
       [
-       "The RACI table",
-       "Check no person is A for everything",
-       "Load is shared and clear"
+       "Provision: The user and access list",
+       "Mark who is A for adding and removing users",
+       "Identity admin is A, with a deputy"
       ],
       [
-       "A leave calendar",
-       "Name who covers each A during leave",
-       "No task is uncovered"
+       "Author: The content backlog",
+       "Mark who writes (R) and who approves (A)",
+       "Author and owner are different people"
+      ],
+      [
+       "Deliver: The delivery settings",
+       "Mark who may switch a tour on for users",
+       "One A, and the rollout lead is informed"
+      ],
+      [
+       "Operate: The weekly report",
+       "Mark who reports and who reads",
+       "Reader and sender are named"
       ]
      ],
      "practice_ex": "Six tasks have two people marked A. Fix the table.",
@@ -398,12 +436,12 @@
      "checkpoint": [
       "Every task has one accountable person, a deputy, and the table is shared."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "For each task keep one A, the person with the authority to decide.",
+       "Keep one A per task, the person with authority to decide.",
        "Move the other person to R or C.",
        "Re-check that each person's load is fair."
       ]
@@ -446,47 +484,56 @@
      "time": "35 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "write a promise to the customer that you can measure, and the way to report it.",
+     "goal": "write a measurable promise for in-app help and the way to report it.",
      "admin": [
       "Define each measure exactly: what starts and stops the clock.",
-      "Set where the measure is collected and who may change it.",
-      "Agree the reporting period and the report owner."
+      "Set where the number comes from, such as the platform's usage analytics.",
+      "Agree the report day and the report owner."
      ],
      "ops": [
-      "Report the measure on a regular day and send it to the same people.",
-      "Flag when a target is at risk before it is missed.",
+      "Report on the same day each month to the same people.",
+      "Flag a target at risk before it is missed.",
       "Record each miss with its cause."
      ],
      "steps": [
-      "Pick one service and its main customer.",
-      "Write what the customer notices when it is good or bad.",
-      "Choose one measure and one target, such as time to restore.",
-      "Write how it is measured and where the number comes from.",
+      "Pick one measure, such as days from an application release to updated guidance.",
+      "Write what the user notices when it is good or bad.",
+      "Set one target and one data source.",
       "Write what happens when the target is missed.",
       "Draft the first monthly report line."
      ],
      "sim": [
       [
-       "The service description",
-       "Write the customer's view of good and bad",
-       "One line each, in the customer's words"
+       "Plan: The architecture sheet",
+       "Write which analytics source will be used",
+       "The data source is named"
       ],
       [
-       "The measure sheet",
-       "Define start and stop of the clock",
-       "Two events are named exactly"
+       "Provision: The user list",
+       "Note who is counted as an active user",
+       "The count rule is exact"
       ],
       [
-       "A sample month of data",
-       "Compute the result against the target",
-       "A pass or miss is clear"
+       "Author: The content backlog",
+       "Mark the date a release note arrived and the date guidance went live",
+       "Two dates give the clock"
+      ],
+      [
+       "Deliver: The usage dashboard",
+       "Read how many users opened a tour",
+       "A number and a date are written"
+      ],
+      [
+       "Operate: The monthly report",
+       "Compare the result with the target",
+       "A pass or a miss is clear"
       ]
      ],
-     "practice_ex": "Target: restore within 4 hours. An incident ran 09:10 to 14:30. Was it a miss? What do you record?",
+     "practice_ex": "Target: updated guidance within 5 working days of a release. A release landed on Monday 3rd and guidance went live on Tuesday 11th. Was it a miss?",
      "training": [
       [
        "Service owner",
-       "Sets the target with the customer",
+       "Sets the target with the business",
        "15 min"
       ],
       [
@@ -495,20 +542,20 @@
        "15 min"
       ],
       [
-       "Customer rep",
+       "Business rep",
        "Reads the report and confirms it",
        "5 min"
       ]
      ],
      "checkpoint": [
-      "One service has a measure, a target, a data source and a consequence."
+      "One measure has a target, a data source and a consequence."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Duration is 5 hours 20 minutes, so it is a miss.",
+       "Count working days: the 3rd to the 11th is 6 working days, so it is a miss.",
        "Record the cause and the owner of the fix.",
        "Report the miss with the plan to prevent it."
       ]
@@ -521,41 +568,50 @@
      "team": "Individual",
      "goal": "decide what to watch, when to wake someone, and who answers.",
      "admin": [
-      "List the signals to be collected and the source of each.",
-      "Set each alert level and who receives it, with a backup.",
+      "List the signals: user sync result, content availability, help layer loading, storage.",
+      "Set each alert level, the receiver and a backup.",
       "Set quiet hours, escalation timing and a test alert."
      ],
      "ops": [
       "Check the dashboard at the start of each shift.",
-      "Acknowledge every alert, and record the action taken.",
+      "Acknowledge every alert and note the action.",
       "Review noisy alerts weekly and remove those nobody acts on."
      ],
      "steps": [
-      "List what could go wrong with your service.",
+      "List what could go wrong with in-app help.",
       "Choose the three signals that show it first.",
-      "For each, write the level that raises an alert and who receives it.",
-      "Write the first action for each alert.",
+      "For each, write the alert level, the receiver and the first action.",
       "Remove any alert nobody would act on.",
       "Test one alert end to end."
      ],
      "sim": [
       [
-       "The dashboard",
-       "Spot the signal that has crossed its level",
+       "Plan: The component list",
+       "Choose what to watch for each component",
+       "Each component has one signal"
+      ],
+      [
+       "Provision: The user sync log",
+       "Spot a failed or duplicate user",
        "The alert is raised and visible"
       ],
       [
-       "The alert message",
-       "Open it and read the first action",
-       "The action is written in the alert"
+       "Author: The content library",
+       "Spot a step that no longer matches the screen",
+       "The item is flagged for repair"
       ],
       [
-       "The acknowledge button",
+       "Deliver: The help layer on the application",
+       "Open it as a user",
+       "It loads, or the alert fires"
+      ],
+      [
+       "Operate: The acknowledge button",
        "Acknowledge and note the time",
        "The alert shows as owned"
       ]
      ],
-     "practice_ex": "Fifteen alerts fired last night and only two needed action. What do you change?",
+     "practice_ex": "Fifteen alerts fired after a release and only two needed action. What do you change?",
      "training": [
       [
        "On-call operator",
@@ -576,13 +632,13 @@
      "checkpoint": [
       "Three useful alerts exist, each with a receiver, a first action and a tested route."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
        "Group alerts with the same cause into one.",
-       "Raise the level on those that never need action, or remove them.",
+       "Remove those that never need action.",
        "Keep the two that matter, with a named receiver and first action."
       ]
      }
@@ -595,40 +651,49 @@
      "goal": "tell incident, problem and change apart, and link them in one record flow.",
      "admin": [
       "Set the record types and the fields each needs.",
-      "Set who may approve a change and the approval levels.",
+      "Set who may approve a change, and the approval levels.",
       "Link records so one incident can point to one problem and one change."
      ],
      "ops": [
-      "Log every event as it happens, not afterwards.",
+      "Log every event as it happens.",
       "Review open problems each week.",
       "Hold change approvals at a fixed time, with an emergency route."
      ],
      "steps": [
       "Read the three terms in Table 3.",
-      "Pick one real event from the last month.",
+      "Pick one event: guidance stopped showing after a browser or application update.",
       "Write whether it was an incident, a problem or a change.",
       "Open the right record and fill the key fields.",
-      "Link the records to each other.",
-      "Close with the result and who confirmed it."
+      "Link the records and close with the result."
      ],
      "sim": [
       [
-       "Event description",
-       "Choose the record type",
-       "Incident is chosen for something broken now"
+       "Plan: The event description",
+       "Decide if it is an incident, problem or change",
+       "The type is chosen with a reason"
       ],
       [
-       "The incident record",
-       "Fill time, symptom, action",
-       "The record reads clearly alone"
+       "Provision: The access list",
+       "Check the affected users are all provisioned",
+       "Missing users are named"
       ],
       [
-       "The link field",
-       "Link to a problem record",
+       "Author: The content item",
+       "Find the step that broke",
+       "The faulty step is identified"
+      ],
+      [
+       "Deliver: The user's screen",
+       "Confirm the fix as a user",
+       "Guidance shows correctly"
+      ],
+      [
+       "Operate: The problem record",
+       "Link it to the incident and the change",
        "The chain is visible from either record"
       ]
      ],
-     "practice_ex": "A job fails every month-end for three months. Which records exist and how are they linked?",
+     "practice_ex": "Tours break after every application release for three months. Which records exist and how are they linked?",
      "training": [
       [
        "Service desk",
@@ -649,14 +714,14 @@
      "checkpoint": [
       "One event is classified correctly and linked across records."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Three incidents, one per failure.",
+       "Three incidents, one per release.",
        "One problem record, linked to all three.",
-       "A change to fix the cause, linked to the problem."
+       "A change to fix the cause, such as a check before each release, linked to the problem."
       ]
      },
      "tables": [
@@ -692,11 +757,11 @@
      "time": "35 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "see when a service will run out of room and what it costs to run.",
+     "goal": "see when the service will run out of room and what it costs, including the move to a newer tool.",
      "admin": [
-      "Set the limits that matter: storage, users, batch time or licences.",
+      "Set the limits that matter: users, authors, storage and tenants.",
       "Set where usage data comes from and how often it is read.",
-      "Set a threshold that triggers a capacity review."
+      "Set a threshold that triggers a review of the tool and the contract."
      ],
      "ops": [
       "Read usage each week and record it in one sheet.",
@@ -704,31 +769,40 @@
       "Check unused items that still cost money."
      ],
      "steps": [
-      "Pick one resource, such as storage, users or batch time.",
+      "Pick one resource: users, authors or storage.",
       "Write today's use and the limit.",
-      "Plot the last six readings.",
-      "Estimate the growth for the next two quarters.",
-      "Write the date to act and the cost of acting late.",
-      "Name the owner of the action."
+      "Read the supplier's published dates for your product and note them (for SAP Enable Now, SAP states a transition to WalkMe; verify release and maintenance dates against the SAP Notes).",
+      "Compare the features you rely on with Table 4.",
+      "Write the date to decide and the owner."
      ],
      "sim": [
       [
-       "The usage sheet",
-       "Add this week's reading",
-       "A new row appears in the trend"
+       "Plan: The edition and component sheet",
+       "Write the limits of your edition",
+       "Limits are on one page"
       ],
       [
-       "The trend line",
-       "Project two quarters ahead",
-       "The limit date is visible"
+       "Provision: The user list",
+       "Count licensed and active users",
+       "Two numbers are written"
       ],
       [
-       "The action list",
-       "Add a capacity review on that date",
+       "Author: The content library",
+       "Count items and the share unused",
+       "Unused items are listed"
+      ],
+      [
+       "Deliver: The published dates page",
+       "Copy the end-of-maintenance date and its source",
+       "A date, a source and a check date are written"
+      ],
+      [
+       "Operate: The decision list",
+       "Add a review of the tool on a set date",
        "An owner and date are set"
       ]
      ],
-     "practice_ex": "Storage is 70 per cent full and grows 5 points a month. When must you act?",
+     "practice_ex": "Your contract allows 500 users, 430 are active and 40 are added each quarter. When must you act?",
      "training": [
       [
        "Capacity owner",
@@ -737,71 +811,123 @@
       ],
       [
        "Finance partner",
-       "Checks cost of acting early vs late",
+       "Checks cost of acting early or late",
        "10 min"
       ],
       [
        "Service owner",
-       "Approves the action date",
+       "Approves the decision date",
        "5 min"
       ]
      ],
      "checkpoint": [
-      "One resource has a limit, a trend, an action date and an owner."
+      "One resource has a limit, a trend, a decision date and an owner."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "The limit is reached in six months.",
-       "Act with lead time, for example at 85 per cent, in three months.",
+       "Headroom is 70 users; at 40 a quarter the limit is reached in under two quarters.",
+       "Act with lead time: start the review next quarter.",
        "Record the owner and the cost of acting late."
       ]
-     }
+     },
+     "tables": [
+      {
+       "caption": "Table 4: Features Gartner Peer Insights lists as mandatory for digital adoption platforms (page updated September 2026; check the page before print).",
+       "head": [
+        "Feature",
+        "Plain meaning"
+       ],
+       "rows": [
+        [
+         "Content creation and management",
+         "Build and maintain guidance"
+        ],
+        [
+         "In-application contextual guidance",
+         "Step-by-step help on the screen where the user is"
+        ],
+        [
+         "Tours and bulletins",
+         "Walk-throughs and announcements"
+        ],
+        [
+         "Cross-application guidance",
+         "Help that follows the user across tools"
+        ],
+        [
+         "Analytics",
+         "See what users do and where they stop"
+        ],
+        [
+         "If/then branched guidance",
+         "Different help for different users"
+        ],
+        [
+         "Anonymised user data",
+         "Collect usage without naming people"
+        ],
+        [
+         "Surveys and feedback",
+         "Ask users if the help worked"
+        ]
+       ]
+      }
+     ]
     },
     {
      "title": "Continuous improvement",
      "time": "35 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "turn what you learn into a better routine, week after week.",
+     "goal": "turn what the analytics show into a better guide, week after week.",
      "admin": [
-      "Create one improvement list that the team can see.",
-      "Set a regular review slot and its attendees.",
-      "Set how a change to a runbook is approved and versioned."
+      "Create one improvement list the team can see.",
+      "Set a weekly review slot.",
+      "Set how a content change is approved and versioned."
      ],
      "ops": [
-      "Add an item whenever something took longer than it should.",
+      "Add an item whenever users stop at the same step.",
       "Review the list weekly and choose one item.",
       "Report what improved, with a number, each month."
      ],
      "steps": [
-      "Pick one task that took longer than it should.",
-      "Write what slowed it.",
+      "Pick one tour where many users stop at the same step.",
+      "Write what slowed them.",
       "Choose one small change and an owner.",
-      "Update the runbook and its version.",
-      "Set a date to check that it worked.",
-      "Record the before and after number."
+      "Update the content and its version.",
+      "Check the number again after two weeks."
      ],
      "sim": [
       [
-       "The improvement list",
-       "Add the slow task",
-       "A new line with an owner"
+       "Plan: The edition and rollout plan",
+       "Add a review point for every release",
+       "A review date is set"
       ],
       [
-       "The runbook",
-       "Edit the step and bump the version",
+       "Provision: The user groups",
+       "Choose a small test group for the change",
+       "One group is named"
+      ],
+      [
+       "Author: The content item",
+       "Shorten the step and bump the version",
        "The version number changes"
       ],
       [
-       "The review date",
-       "Return and measure",
+       "Deliver: The help layer",
+       "Publish to the test group first",
+       "The group sees the new version"
+      ],
+      [
+       "Operate: The usage report",
+       "Compare completion before and after",
        "A before and after number is recorded"
       ]
      ],
-     "practice_ex": "A task takes 40 minutes because of one manual check. Propose an improvement and a measure.",
+     "practice_ex": "Half of users leave a six-step tour at step 4. Propose a change and a measure.",
      "training": [
       [
        "Team member",
@@ -810,7 +936,7 @@
       ],
       [
        "Owner",
-       "Changes the runbook",
+       "Changes the content",
        "15 min"
       ],
       [
@@ -820,16 +946,16 @@
       ]
      ],
      "checkpoint": [
-      "One improvement is made, versioned, and measured against a before number."
+      "One improvement is made, versioned and measured against a before number."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Automate or pre-fill the check, or move it earlier.",
-       "Owner updates the runbook and its version.",
-       "Measure the minutes saved after two weeks."
+       "Check step 4 for a vague or wrong instruction, and shorten it.",
+       "Owner updates the content and its version.",
+       "Compare completion after two weeks."
       ]
      }
     }
@@ -849,43 +975,52 @@
      "time": "45 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "say exactly what starts the task, who owns it, and who covers.",
+     "goal": "say exactly what starts each stage, who owns it and who covers.",
      "admin": [
-      "Record the trigger in the system that raises it, such as a schedule, an alert rule or a request form.",
-      "Record the owner and backup in the access list.",
-      "Record how the owner is notified and how fast they must answer."
+      "Record each trigger where it is raised: a release note, a schedule, a request form or an alert.",
+      "Record the owner and backup for each stage in the access list.",
+      "Record how the owner is told and how fast they must answer."
      ],
      "ops": [
       "Check each morning that scheduled triggers ran.",
-      "Confirm the owner acknowledged within the agreed time.",
-      "Move the task to the backup when the owner is unavailable."
+      "Confirm the owner acknowledged in the agreed time.",
+      "Move the task to the backup when the owner is away."
      ],
      "steps": [
-      "Pick the task you chose in the first unit.",
-      "Write the exact event that starts it: a time, an alert or a request.",
-      "Name one owner and one backup.",
-      "Write how the owner is told.",
-      "Write the time within which they must act.",
-      "Test the notification once."
+      "List the five stages for one application: plan, provision, author, deliver, operate.",
+      "Write the exact event that starts each one.",
+      "Name one owner and one backup for each.",
+      "Write how each owner is told and the time they have.",
+      "Test one notification."
      ],
      "sim": [
       [
-       "The trigger setting",
-       "Check the schedule or rule",
-       "Time or condition is exact"
+       "Plan: The architecture request",
+       "Write: 'when a new application is approved for in-app help'",
+       "The trigger is an event, not a feeling"
       ],
       [
-       "The notification",
-       "Send a test",
-       "The owner receives it"
+       "Provision: The joiner and leaver feed",
+       "Write: 'when the user store changes'",
+       "Owner is the identity admin"
       ],
       [
-       "The acknowledge step",
-       "Owner confirms",
-       "A time is recorded"
+       "Author: The release note",
+       "Write: 'when the application release note is published'",
+       "Owner is the content owner"
+      ],
+      [
+       "Deliver: The go-live calendar",
+       "Write: 'by 09:00 on release day'",
+       "A time is set"
+      ],
+      [
+       "Operate: The weekly report slot",
+       "Write: 'every Monday at 10:00'",
+       "A report owner is named"
       ]
      ],
-     "practice_ex": "Trigger says 'when the report looks late'. Rewrite it so a stranger can act.",
+     "practice_ex": "A trigger says 'when the guidance looks old'. Rewrite it so a stranger can act.",
      "training": [
       [
        "Owner",
@@ -904,16 +1039,16 @@
       ]
      ],
      "checkpoint": [
-      "The trigger is exact, an owner and backup are named, and a test notice worked."
+      "Every stage has an exact trigger, an owner and backup, and a test notice worked."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Use a time or a rule, such as 'report not in folder by 07:00'.",
+       "Use an event: 'when the application release note is published'.",
        "Name the owner and backup.",
-       "State how they are notified."
+       "State how they are told and the time they have."
       ]
      }
     },
@@ -922,71 +1057,80 @@
      "time": "45 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "write the steps so that a stranger can follow them to the same result.",
+     "goal": "write the steps so that a new colleague can publish in-app help without asking.",
      "admin": [
-      "List the access, tools and inputs each step needs.",
-      "Name screens, jobs and files exactly as they appear.",
-      "Set the template, so every entry looks the same."
+      "Store the steps in one numbered layout.",
+      "Name the access each step needs.",
+      "Lock a finished version and keep the old one."
      ],
      "ops": [
-      "Follow the steps without skipping, even when you know them.",
-      "Note any step that was unclear while you worked.",
-      "Hand the notes to the owner after the shift."
+      "Follow the steps as written, with no shortcuts.",
+      "Note every step that needed a guess.",
+      "Send fixes to the owner the same day."
      ],
      "steps": [
-      "List every action in order, one action per line.",
-      "Start each line with a verb.",
-      "Put names of screens, jobs or commands in quotes.",
-      "Add the input and output of each step.",
-      "Cut any step that is only a comment.",
-      "Read it aloud as a stranger."
+      "Choose the task: record, review and publish one guided tour for one screen.",
+      "Write the steps in order, one action each.",
+      "Write the expected result after every step.",
+      "Add the access or role each step needs.",
+      "Run the steps once and time them."
      ],
      "sim": [
       [
-       "The raw action list",
-       "Split any line holding two actions",
-       "One action per line"
+       "Plan: The edition and tenant",
+       "Write: open the right environment",
+       "The environment is named"
       ],
       [
-       "The step list",
-       "Add quotes around exact names",
-       "Names match the screen"
+       "Provision: The access check",
+       "Write: confirm your role before you start",
+       "The role is listed"
       ],
       [
-       "The finished page",
-       "Read it aloud",
-       "No line needs explaining"
+       "Author: The authoring tool",
+       "Write: record the screen, one action per step",
+       "Each step has a result"
+      ],
+      [
+       "Deliver: The review copy",
+       "Write: preview as a user would see it",
+       "Preview matches the screen"
+      ],
+      [
+       "Operate: The publish and report step",
+       "Write: publish to the test group and note the time",
+       "The time is logged"
       ]
      ],
-     "practice_ex": "Rewrite 'Run the job and check it is fine' as numbered steps.",
+     "practice_ex": "A step says 'Set up the tour'. Break it into steps that a newcomer can follow.",
      "training": [
       [
        "Writer",
-       "Drafts the steps",
+       "Writes the steps",
        "20 min"
       ],
       [
-       "Stranger",
-       "Reads aloud and flags unclear lines",
+       "Newcomer",
+       "Follows them",
        "15 min"
       ],
       [
        "Owner",
-       "Approves wording",
+       "Approves",
        "10 min"
       ]
      ],
      "checkpoint": [
-      "Every step is a single action beginning with a verb, with exact names."
+      "A newcomer follows the steps once and reaches the end."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "1. Open 'Job Monitor' and select the nightly job.",
-       "2. Start the job and note the time.",
-       "3. Check status reads 'Finished' and the output file exists."
+       "Open the authoring tool; create a new item; name it by the rule.",
+       "Record the screen, one action per step, and check each result.",
+       "Preview, then publish to the test group and log the time."
       ]
      }
     },
@@ -995,71 +1139,80 @@
      "time": "45 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "say what you should see after each step, and what to do if you do not.",
+     "goal": "add a check after every risky step, so that errors show early.",
      "admin": [
-      "Define the correct result for each step in measurable terms.",
-      "Define the stop points where work must pause.",
-      "Define what evidence to keep, such as a screenshot or a log line."
+      "Add a check line to each step that changes something users will see.",
+      "Add a final check from the user's point of view.",
+      "Set the number a check must show to pass."
      ],
      "ops": [
-      "Check the result before moving to the next step.",
-      "Stop at each stop sign and verify with a second person if marked.",
-      "Keep the evidence with the shift record."
+      "Do the check before the next step.",
+      "Stop and escalate when a check fails.",
+      "Record the checks done and the result."
      ],
      "steps": [
-      "Beside each step write the expected result.",
-      "Mark the steps where a mistake would be costly.",
-      "Add a stop sign where the person must pause and verify.",
-      "Write what to do if the check fails.",
-      "Write what evidence to keep.",
-      "Test one check by causing a safe failure."
+      "Take the steps from the last lab.",
+      "Mark the steps that change what users see.",
+      "Write the check and expected result for each.",
+      "Add a final check on the user's own screen.",
+      "Run it and record the results."
      ],
      "sim": [
       [
-       "Step 3 result",
-       "Compare with the expected result",
-       "A match or a mismatch is clear"
+       "Plan: The environment name",
+       "Check that you are in the test environment",
+       "The label says test"
       ],
       [
-       "A stop sign",
-       "Pause and verify with a partner",
-       "Both confirm before going on"
+       "Provision: The user sync result",
+       "Check that the test user exists once",
+       "One account, no duplicates"
       ],
       [
-       "A failed check",
-       "Follow the failure action",
-       "The path leads to a fix or an escalation"
+       "Author: The recorded steps",
+       "Check that each step still matches the screen",
+       "No step is out of line"
+      ],
+      [
+       "Deliver: The user's screen",
+       "Open the tour with the test account",
+       "The tour starts and ends cleanly"
+      ],
+      [
+       "Operate: The usage report",
+       "Check the first views appear",
+       "A count above zero is shown"
       ]
      ],
-     "practice_ex": "Step 4 deletes old files. Add a check and a stop sign.",
+     "practice_ex": "A tour plays but one button text has changed. Which check should have caught it, and when?",
      "training": [
       [
-       "Operator",
-       "Practises checks and stops",
+       "Author",
+       "Adds checks",
+       "15 min"
+      ],
+      [
+       "Reviewer",
+       "Runs them",
        "20 min"
       ],
       [
-       "Checker",
-       "Plays the second person",
-       "10 min"
-      ],
-      [
        "Owner",
-       "Reviews failures",
-       "15 min"
+       "Approves",
+       "10 min"
       ]
      ],
      "checkpoint": [
-      "Every costly step has an expected result, a stop sign and a failure action."
+      "Every user-visible step has a check and an expected result, and a user-side check closes the run."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Expected result: only files older than the limit are listed.",
-       "Stop sign: a second person confirms the list.",
-       "If the list is wrong, stop and escalate."
+       "The step check after recording, comparing the button text with the live screen.",
+       "Run it before the preview, not after publishing.",
+       "Add it to the checklist."
       ]
      }
     },
@@ -1068,71 +1221,80 @@
      "time": "45 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "say when to call for help, and how to undo the work safely.",
+     "goal": "write who to call, by when, and how to undo a bad publish.",
      "admin": [
-      "Store the escalation contacts and backups in one place, kept current.",
-      "Store the rollback material: a backup or the previous version.",
-      "Set how long a rollback may take and who may order it."
+      "Write the escalation list: owner, backup, platform admin, supplier support.",
+      "Keep the previous content version available.",
+      "Set time limits for each level."
      ],
      "ops": [
-      "Escalate at the time written, not later.",
-      "Order a rollback only on the written criteria.",
-      "Record every escalation and rollback in the shift log."
+      "Escalate on time, not on hope.",
+      "Use the rollback line when the check fails twice.",
+      "Log who was called and when."
      ],
      "steps": [
-      "Write the time or sign after which you must escalate.",
-      "List who to call, in order, with a backup.",
-      "Write how to undo each risky step.",
-      "Write how to confirm the undo worked.",
-      "Write who is told after a rollback.",
-      "Practise the rollback on paper, step by step."
+      "Write the first escalation point and its time limit.",
+      "Write the second point, including supplier support, with the information to send.",
+      "Write how to unpublish and restore the last good version.",
+      "Write how to tell users.",
+      "Rehearse once in a test environment."
      ],
      "sim": [
       [
-       "The clock at 30 minutes",
-       "Reach the escalation point",
-       "The call is made on time"
+       "Plan: The escalation list",
+       "Check names and numbers are current",
+       "Every line has a name and a number"
       ],
       [
-       "The undo step",
-       "Perform the rollback",
-       "The earlier state returns"
+       "Provision: The access list",
+       "Check the escalation contacts have the roles they need",
+       "Roles are in place"
       ],
       [
-       "The confirm check",
-       "Verify the state",
-       "It matches the before state"
+       "Author: The content versions",
+       "Find the previous good version",
+       "The version is available"
+      ],
+      [
+       "Deliver: The published item",
+       "Unpublish it and confirm users no longer see it",
+       "Users see the previous help or none"
+      ],
+      [
+       "Operate: The log sheet",
+       "Record the call, the action and the time",
+       "A full line is written"
       ]
      ],
-     "practice_ex": "A run is 40 minutes late; the limit was 30. What do you do and in what order?",
+     "practice_ex": "A new tour hides a button on a live screen. It is 08:50 and users start at 09:00. What do you do, in order?",
      "training": [
       [
-       "Operator",
-       "Practises the call and the rollback",
+       "On-call",
+       "Practises the call and the undo",
        "20 min"
       ],
       [
-       "Manager",
-       "Practises the decision",
-       "10 min"
+       "Platform admin",
+       "Restores the version",
+       "15 min"
       ],
       [
        "Owner",
-       "Updates contacts",
-       "15 min"
+       "Approves the log",
+       "10 min"
       ]
      ],
      "checkpoint": [
-      "Escalation contacts and a rollback are written and walked through on paper."
+      "The escalation list has times, and a rollback has been rehearsed."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Escalate now to the first contact, and note the time.",
-       "If the contact does not answer within the stated time, call the backup.",
-       "Decide rollback by the written criteria, with the owner."
+       "Unpublish the tour first, because users start in ten minutes.",
+       "Confirm the screen is clean as a user.",
+       "Call the owner, log it, and fix and retest later."
       ]
      }
     },
@@ -1141,71 +1303,80 @@
      "time": "45 min",
      "level": "Applied",
      "team": "Pairs",
-     "goal": "let a newcomer run the procedure while you watch, and fix every place they pause.",
+     "goal": "learn from a newcomer who runs the steps without your help.",
      "admin": [
-      "Prepare a safe practice environment or a dry run.",
-      "Give the newcomer only the access the task needs.",
-      "Prepare a sheet to note pauses, errors and questions."
+      "Give the newcomer the access that the entry says is needed.",
+      "Provide a test environment and a test account.",
+      "Provide a timer and a blank notes page."
      ],
      "ops": [
-      "Do not help unless safety is at risk.",
-      "Time the run and compare with the target.",
-      "Record each pause and its cause."
+      "Do not speak while the newcomer works.",
+      "Note each place where they pause.",
+      "Fix the page the same day."
      ],
      "steps": [
-      "Pick a colleague who has never done the task.",
-      "Ask them to follow your page, without your help.",
-      "Note every place they pause or ask.",
-      "Fix those places in the page.",
-      "Run it again with a second newcomer.",
-      "Record the time and the errors, before and after."
+      "Choose a partner who has not run the entry.",
+      "Hand over the entry and say nothing more.",
+      "Note every pause, question and wrong click.",
+      "Fix the page where they paused.",
+      "Run it again and compare the time."
      ],
      "sim": [
       [
-       "The dry-run area",
-       "Newcomer starts at step 1",
-       "They begin without help"
+       "Plan: The task brief",
+       "Give a one-line goal",
+       "The partner starts without a briefing"
       ],
       [
-       "A pause at step 4",
-       "Observer notes the question",
-       "The question is on the sheet"
+       "Provision: The access page",
+       "Watch them find their access",
+       "Missing access is noted"
       ],
       [
-       "The updated page",
-       "Second newcomer runs it",
-       "Fewer pauses than before"
+       "Author: The authoring tool",
+       "Watch them record and edit",
+       "Pauses are counted"
+      ],
+      [
+       "Deliver: The test user's screen",
+       "Ask them to check the result",
+       "They find the result or note why not"
+      ],
+      [
+       "Operate: The notes page",
+       "Agree the fixes",
+       "Three fixes are listed with owners"
       ]
      ],
-     "practice_ex": "The newcomer paused five times. Which pauses show a runbook fault and which a training gap?",
+     "practice_ex": "Your newcomer paused at step 3 and clicked the wrong menu twice. What do you change?",
      "training": [
       [
-       "Newcomer",
-       "Runs the task cold",
+       "Writer",
+       "Observes and fixes",
        "20 min"
       ],
       [
-       "Observer",
-       "Notes pauses without helping",
-       "15 min"
+       "Newcomer",
+       "Runs the entry",
+       "20 min"
       ],
       [
        "Owner",
-       "Fixes the page",
-       "10 min"
+       "Re-approves",
+       "5 min"
       ]
      ],
      "checkpoint": [
-      "A newcomer completes the task, and the page is fixed where they paused."
+      "A second run is faster and has fewer pauses."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Pauses at unclear wording or missing results are runbook faults.",
-       "Pauses about the tool itself are training gaps.",
-       "Fix the first in the page, and add the second to the training plan."
+       "Name the menu in the step and show where it is.",
+       "Add the expected result after the click.",
+       "Re-test with another newcomer."
       ]
      }
     },
@@ -1214,71 +1385,80 @@
      "time": "45 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "keep the runbook true as the system and the team change.",
+     "goal": "keep each entry true by dating, numbering and reviewing it.",
      "admin": [
-      "Set the version rules: number, date, author and change note.",
-      "Set the review cycle and what triggers an earlier review.",
-      "Store old versions so any can be recovered."
+      "Set a version rule: major for a changed step, minor for wording.",
+      "Set a review date on every entry, and every application release.",
+      "Archive old versions without deleting them."
      ],
      "ops": [
-      "Check the review date at each shift start.",
-      "Review a runbook after any incident that used it.",
-      "Retire entries that no longer apply."
+      "Check the date on an entry before using it.",
+      "Log what changed in each version.",
+      "Review all entries after a major release or a platform upgrade."
      ],
      "steps": [
-      "Add a version number, date and owner to the page.",
-      "Set a review date, such as every quarter.",
-      "Write what must trigger an earlier review.",
-      "Store the runbook where the team can find it.",
-      "Record the change note.",
-      "Tell the team what changed."
+      "Open five entries and note their version and date.",
+      "Mark those older than the review rule.",
+      "Review one against the live screen and the platform release notes.",
+      "Update the text and the version.",
+      "Set the next review date."
      ],
      "sim": [
       [
-       "The page footer",
-       "Add version, date, owner",
-       "All three present"
+       "Plan: The release plan",
+       "List entries affected by the next release",
+       "Affected entries are named"
       ],
       [
-       "The calendar",
-       "Book the next review",
-       "An invite exists"
+       "Provision: The role list",
+       "Check the reviewer still holds the role",
+       "A current reviewer is named"
       ],
       [
-       "The shared folder",
-       "Save and notify",
-       "The team sees the new version"
+       "Author: The content item",
+       "Compare with the live screen",
+       "Differences are listed"
+      ],
+      [
+       "Deliver: The published guidance",
+       "Replace it with the new version",
+       "Users see the new version"
+      ],
+      [
+       "Operate: The version log",
+       "Record what changed and why",
+       "A dated line is added"
       ]
      ],
-     "practice_ex": "An upgrade changes a screen name. What triggers a review, and what do you update?",
+     "practice_ex": "An entry is 14 months old and the application changed twice. Do you trust it? What do you do?",
      "training": [
       [
-       "Owner",
-       "Maintains versions",
-       "15 min"
-      ],
-      [
        "Reviewer",
-       "Checks the change",
+       "Compares with the live screen",
        "15 min"
       ],
       [
-       "Team",
-       "Reads change notes",
-       "15 min"
+       "Owner",
+       "Updates and versions",
+       "20 min"
+      ],
+      [
+       "Team lead",
+       "Checks the review calendar",
+       "10 min"
       ]
      ],
      "checkpoint": [
-      "The page has a version, an owner, a review trigger and a stored history."
+      "Every entry has a version, a date and a next review date."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "A system change triggers an immediate review.",
-       "Update the exact screen names and the screenshots.",
-       "Bump the version and tell the team."
+       "Do not trust it; mark it 'under review'.",
+       "Compare each step with the live screen and the release notes.",
+       "Update, bump the version and set a new review date."
       ]
      }
     }
@@ -1298,11 +1478,11 @@
      "time": "60 min",
      "level": "Applied",
      "team": "Pairs",
-     "goal": "practise filling a standard operating procedure for a real task, with a simulation drill.",
+     "goal": "practise filling a standard operating procedure for 'Publish a Help Topic in SAP Companion', with a drill.",
      "admin": [
       "Set up the template with locked headings and free text for steps.",
       "Set the storage place and naming rule.",
-      "Set review and approval fields."
+      "Set the review and approval fields."
      ],
      "ops": [
       "Use the same template for every procedure.",
@@ -1314,27 +1494,36 @@
       "Fill in the trigger, owner, steps, checks and escalation.",
       "Add the rollback and the version and review date.",
       "Swap with a partner and ask them to find one unclear step.",
-      "Fix the page and reissue it.",
-      "Run the SOP once as a drill and time it."
+      "Fix the page, reissue it and run it once as a drill."
      ],
      "sim": [
       [
-       "Blank template",
-       "Fill header and trigger",
-       "Header is complete"
+       "Plan: The template header",
+       "Fill in the edition, component and trigger",
+       "The header is complete"
       ],
       [
-       "The steps area",
-       "Enter steps with results",
+       "Provision: The access section",
+       "List the roles and the identity source",
+       "Roles match your list"
+      ],
+      [
+       "Author: The steps area",
+       "Enter the authoring steps with results",
        "Every step has a result"
       ],
       [
-       "The partner's review",
-       "Receive one unclear point",
+       "Deliver: The delivery section",
+       "Enter where the topic appears and for whom",
+       "Audience and screen are named"
+      ],
+      [
+       "Operate: The partner's review",
+       "Receive one unclear point and fix it",
        "One fix is made"
       ]
      ],
-     "practice_ex": "Fill the template for 'reset a user's access'. What would a second reader ask?",
+     "practice_ex": "Fill the template for 'Add a new user to in-app help'. What would a second reader ask?",
      "training": [
       [
        "Writer",
@@ -1355,14 +1544,14 @@
      "checkpoint": [
       "Your partner reads and runs the SOP and finds nothing unclear."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Ask for proof of identity first.",
-       "Ask what to do if the user is not found.",
-       "Ask who approves the access and who is told."
+       "Ask for proof of identity and the approver first.",
+       "Ask what to do if the email already exists, since duplicates must be avoided.",
+       "Ask who is told when the user is added."
       ]
      }
     },
@@ -1371,71 +1560,80 @@
      "time": "60 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "practise building a short checklist for a shift, then use it for real.",
+     "goal": "build a one-page checklist that covers the five stages every day and every week.",
      "admin": [
-      "Set the checklist format: tick box, time, initials.",
-      "Set where completed checklists are kept.",
-      "Set who reviews missed items."
+      "Set the checklist as a printed page and as a shared file.",
+      "Set who signs the daily and weekly pages.",
+      "Set where finished checklists are kept."
      ],
      "ops": [
-      "Complete the checklist during the shift, not at its end.",
-      "Escalate any item that cannot be done.",
-      "Hand the signed checklist to the next shift."
+      "Run the checklist at the same time each day.",
+      "Tick, time and initial each line.",
+      "Hand over open lines to the next shift."
      ],
      "steps": [
-      "List what must be checked at the start of the shift.",
-      "Add what must be done each day and each week.",
-      "Mark what can be done by a tool and what by a person.",
-      "Add the time limit for each item.",
-      "Use the checklist during one shift.",
-      "Correct the list from what you learned."
+      "Write five daily checks, one for each stage.",
+      "Write five weekly checks, such as review of failed users and stale content.",
+      "Add the owner and expected result to each.",
+      "Run the daily list once.",
+      "Fix the lines that were unclear."
      ],
      "sim": [
       [
-       "The start-of-shift list",
-       "Tick each check as done",
-       "Time and initials are recorded"
+       "Plan: The daily line: environments",
+       "Confirm environments and release notes are reviewed",
+       "A tick and a time"
       ],
       [
-       "A missed item",
-       "Escalate it",
-       "The escalation is logged"
+       "Provision: The daily line: user sync",
+       "Confirm sync ran and no duplicates exist",
+       "A tick, or an incident number"
       ],
       [
-       "The handover",
-       "Sign and hand over",
-       "Next shift confirms receipt"
+       "Author: The daily line: content",
+       "Confirm new requests are on the backlog",
+       "Open items are counted"
+      ],
+      [
+       "Deliver: The daily line: delivery",
+       "Open one tour as a user",
+       "The tour starts cleanly"
+      ],
+      [
+       "Operate: The weekly line: usage and backup",
+       "Read usage and confirm the last backup",
+       "Numbers and a date are written"
       ]
      ],
-     "practice_ex": "Your shift list has 40 items. Cut it to the 12 that matter.",
+     "practice_ex": "Your daily list has 22 lines and nobody finishes it. What do you cut or move?",
      "training": [
       [
        "Operator",
-       "Uses the list live",
-       "30 min"
+       "Runs the checklist",
+       "20 min"
       ],
       [
-       "Lead",
-       "Reviews the missed items",
-       "15 min"
+       "Owner",
+       "Reviews weekly lines",
+       "20 min"
       ],
       [
-       "Next shift",
-       "Confirms the handover",
-       "15 min"
+       "Team lead",
+       "Signs the week",
+       "10 min"
       ]
      ],
      "checkpoint": [
-      "A one-page checklist is used for one real shift and then corrected."
+      "One daily and one weekly checklist have been run, signed and filed."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Drop items no one acts on.",
-       "Merge items that check the same thing.",
-       "Move rare checks to the weekly list."
+       "Keep lines that protect users or data, or that someone acts on.",
+       "Move rare checks to the weekly list.",
+       "Cut lines nobody has acted on in a month."
       ]
      }
     },
@@ -1444,71 +1642,80 @@
      "time": "60 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "practise writing a clear record of an incident and running a short review.",
+     "goal": "keep one log that shows what broke, what was done and what was learned.",
      "admin": [
-      "Set the log sheet fields and their order.",
-      "Set who may open, edit and close a record.",
-      "Set the review slot after major incidents."
+      "Set the log fields: time, stage, symptom, action, owner, result.",
+      "Set who may edit the log and who reads it.",
+      "Set the review rhythm for the log."
      ],
      "ops": [
-      "Write the log while the incident runs, with times.",
-      "Tell stakeholders at the times written in the runbook.",
-      "Close only when the service is confirmed restored."
+      "Write each entry as it happens.",
+      "Close each entry with the result and a check.",
+      "Review the log weekly for patterns."
      ],
      "steps": [
       "Open the log sheet.",
-      "Record the time, the symptom, the action and the result.",
-      "Add who was told and when.",
-      "Record the root cause when known.",
-      "Write one lesson and one follow-up action.",
-      "Hold a ten-minute review with the team."
+      "Fill one entry from a real or sample event, such as users cannot see the help layer.",
+      "Add the stage it belongs to.",
+      "Write the first action and the result.",
+      "Link it to a problem if it repeats."
      ],
      "sim": [
       [
-       "The log",
-       "Record the first entry",
-       "Time and symptom are present"
+       "Plan: The log header",
+       "Enter the time and the stage",
+       "Both fields are filled"
       ],
       [
-       "The update",
-       "Add each action with time",
-       "A timeline forms"
+       "Provision: The user list",
+       "Note the affected users and group",
+       "Scope is written"
       ],
       [
-       "The review",
-       "Agree one follow-up",
-       "An owner and date are set"
+       "Author: The content item",
+       "Note any item involved",
+       "The item name is written"
+      ],
+      [
+       "Deliver: The help layer",
+       "Note what the user saw",
+       "The symptom is exact"
+      ],
+      [
+       "Operate: The result field",
+       "Write the fix, the check and the owner",
+       "The line is closed"
       ]
      ],
-     "practice_ex": "Write the log for a 90-minute outage you saw. What is the lesson?",
+     "practice_ex": "Three entries in a month say 'tour not showing'. What do you add to the log?",
      "training": [
       [
-       "Responder",
-       "Writes the log live",
-       "30 min"
+       "Operator",
+       "Writes entries",
+       "20 min"
       ],
       [
-       "Lead",
-       "Facilitates the review",
-       "15 min"
+       "Problem owner",
+       "Reviews patterns",
+       "20 min"
       ],
       [
-       "Owner",
-       "Updates the runbook",
-       "15 min"
+       "Team lead",
+       "Reads weekly",
+       "10 min"
       ]
      ],
      "checkpoint": [
-      "A colleague can read the log and understand what happened and what changes."
+      "One entry is complete from symptom to result, with its stage named."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Timeline from detect to restore.",
-       "Cause, such as a missed step or a change.",
-       "Lesson with an owner, such as add a check to the runbook."
+       "Add a problem record that links the three.",
+       "Add the common cause, such as the release that changed the screen.",
+       "Add a preventive check to the release runbook."
       ]
      }
     }
@@ -1528,73 +1735,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook keeps field and control-room work in step, from set-up to shutdown.",
+     "goal": "see how a runbook keeps in-app guidance for field operations and pipeline control in step, from planning to day-to-day running.",
      "admin": [
-      "Set alarm limits for pressure and flow, and who may change them.",
-      "Set access for the control room and for the field team.",
-      "Set the call tree for an alarm."
+      "Plan the guidance for the work-order and permit screens, and record who owns it.",
+      "Provision the right users by role, such as field technician, control operator and supervisor.",
+      "Author short topics for permit, isolation and handback steps, and keep control-room wording exact."
      ],
      "ops": [
-      "Watch pressure and flow trends each hour.",
-      "Confirm field readings match the control room.",
-      "Log every alarm, valve move and call."
+      "Run the guidance checks each shift: a technician can open the permit topic and the steps match the screen.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one pipeline or well pad.",
-      "Write the trigger for a pressure or flow alarm.",
-      "Write the steps for the operator and the field team.",
-      "Add the point at which the control room must stop the line.",
-      "Write the restart checks and who signs off.",
-      "Record the event in the log."
+      "Pick one field task, such as a permit to work.",
+      "Plan who owns the guidance and who approves safety wording.",
+      "Provision the field and control roles.",
+      "Author and deliver the steps and a stop point for the control room.",
+      "Add the check and the review after each release."
      ],
      "sim": [
       [
-       "Alarm panel shows low pressure",
-       "Acknowledge and read the first action",
-       "The alarm is owned and logged"
+       "Plan: The task and the owner sheet",
+       "Name the permit task and the safety approver",
+       "One owner and one approver"
       ],
       [
-       "Field reading",
-       "Compare with the control room",
-       "Values agree or a fault is flagged"
+       "Provision: The role list",
+       "Add field and control roles",
+       "Each role sees its own topics"
       ],
       [
-       "Stop point reached",
-       "Order the line stopped",
-       "The line is safe and the call is made"
+       "Author: The authoring tool",
+       "Record the permit steps",
+       "Steps match the live screen"
+      ],
+      [
+       "Deliver: The permit screen",
+       "Open the help as a technician",
+       "The topic appears in context"
+      ],
+      [
+       "Operate: The usage report",
+       "Check where users stop",
+       "One stop point is logged"
       ]
      ],
-     "practice_ex": "Pressure falls 12 per cent in 10 minutes. Write the first five steps for the operator.",
+     "practice_ex": "A pressure alarm needs the permit steps within two minutes. Write the first five steps users see.",
      "training": [
       [
-       "Control operator",
-       "Alarm response drill",
-       "20 min"
-      ],
-      [
        "Field technician",
-       "Visual check and report back",
+       "Follows the topic on a test permit",
        "15 min"
       ],
       [
-       "Supervisor",
-       "Stop and restart decision",
+       "Control operator",
+       "Checks the stop point",
+       "10 min"
+      ],
+      [
+       "Safety approver",
+       "Signs the wording",
        "10 min"
       ]
      ],
      "checkpoint": [
-      "One runbook entry covers alarm, steps, stop point, restart and log."
+      "One safety task has guidance, a named approver and a tested stop point."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Acknowledge and note the time.",
-       "Check the field reading against the panel.",
-       "Call the field team and ask for a visual check.",
-       "Stop the line at the written limit.",
-       "Escalate and log."
+       "Open the permit topic from the screen.",
+       "State the check, the stop condition and who to call.",
+       "Log the use and review the wording after each release."
       ]
      }
     },
@@ -1603,71 +1817,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook protects quality at the change of shift.",
+     "goal": "see how a runbook keeps in-app guidance for batch plant shift handover in step, from planning to day-to-day running.",
      "admin": [
-      "Set recipe parameters and who may change them.",
-      "Set the handover form and the access to batch records.",
-      "Set quality limits and the release rule."
+      "Plan the guidance for the batch record and handover screens, and record who owns it.",
+      "Provision the right users by role, such as operator, shift lead and quality checker.",
+      "Author a handover topic with a fixed order of fields."
      ],
      "ops": [
-      "Walk the plant with the incoming lead at each handover.",
-      "Check batch records are complete before release.",
-      "Hold any batch out of range."
+      "Run the guidance checks each shift: each shift lead completes the handover topic before leaving.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one batch plant.",
-      "List what the outgoing shift must tell the incoming shift.",
-      "Write the checks on temperature, quality and stock.",
-      "Add the steps if a batch is out of range.",
-      "Record the decision to release or hold.",
-      "Sign the handover together."
+      "Pick the handover screen.",
+      "Plan the guidance and its owner.",
+      "Provision operators and shift leads.",
+      "Author the handover steps and deliver them on the screen.",
+      "Check completion and fix the field where users stop."
      ],
      "sim": [
       [
-       "Handover form",
-       "Fill open batches and issues",
-       "Nothing is left unsaid"
+       "Plan: The handover form",
+       "List the required fields",
+       "Every field has a reason"
       ],
       [
-       "Batch record",
-       "Check temperature and sample result",
-       "A value is in range or flagged"
+       "Provision: The shift roster",
+       "Match roles to the guidance",
+       "Each lead is provisioned"
       ],
       [
-       "Out-of-range value",
-       "Hold the batch",
-       "The batch is blocked and noted"
+       "Author: The authoring tool",
+       "Record the field order",
+       "The order matches the screen"
+      ],
+      [
+       "Deliver: The handover screen",
+       "Open the guidance as a shift lead",
+       "The next field is highlighted"
+      ],
+      [
+       "Operate: The usage report",
+       "Find the field skipped most",
+       "One field is chosen for a fix"
       ]
      ],
-     "practice_ex": "A batch temperature is 3 degrees above limit at handover. What does the incoming lead do?",
+     "practice_ex": "Leads skip the 'open deviations' field. What do you change in the guidance?",
      "training": [
       [
-       "Outgoing lead",
-       "Fills the handover",
+       "Shift lead",
+       "Runs the topic at handover",
        "15 min"
       ],
       [
-       "Incoming lead",
-       "Challenges the form",
-       "15 min"
+       "Quality checker",
+       "Reviews completeness",
+       "10 min"
       ],
       [
-       "Quality officer",
-       "Holds or releases",
+       "Owner",
+       "Adjusts the guidance",
        "10 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers handover, checks, hold and release."
+      "The handover topic is live and one skipped field has been fixed."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Hold the batch.",
-       "Call quality and the outgoing lead.",
-       "Decide to rework or scrap, and log it."
+       "Make the field's purpose visible in the step.",
+       "Place a check before submit.",
+       "Compare skip rates after two weeks."
       ]
      }
     },
@@ -1676,72 +1899,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook plans repair without stopping production longer than needed.",
+     "goal": "see how a runbook keeps in-app guidance for plant maintenance in step, from planning to day-to-day running.",
      "admin": [
-      "Set the machine list and criticality ranking.",
-      "Set permit-to-work and safety lock rules.",
-      "Set spare-part stock levels and their locations."
+      "Plan the guidance for the notification and work-order screens, and record who owns it.",
+      "Provision the right users by role, such as planner, technician and storekeeper.",
+      "Author guidance for notifications, task lists and confirmations."
      ],
      "ops": [
-      "Open a work order for each repair.",
-      "Check safety lock before any work starts.",
-      "Test the machine before handing it back."
+      "Run the guidance checks each shift: technicians confirm the work order with the right fields.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one machine.",
-      "Write the trigger for planned and for breakdown maintenance.",
-      "List the safety steps before any work starts.",
-      "Write the repair or service steps.",
-      "Add the restart checks and who signs off.",
-      "Close the work order with time and parts used."
+      "Pick one work-order step.",
+      "Plan the guidance and the owner.",
+      "Provision planner, technician and storekeeper roles.",
+      "Author and deliver the steps.",
+      "Review the stop points after each release."
      ],
      "sim": [
       [
-       "Work order list",
-       "Select the breakdown order",
-       "It is assigned with a priority"
+       "Plan: The work-order process sheet",
+       "Pick the step with most errors",
+       "One step is chosen"
       ],
       [
-       "Permit screen",
-       "Lock out and tag the machine",
-       "The permit shows as active"
+       "Provision: The role list",
+       "Add planner and technician roles",
+       "Roles see matching help"
       ],
       [
-       "Restart screen",
-       "Run the test cycle",
-       "Output is in tolerance"
+       "Author: The authoring tool",
+       "Record the confirmation steps",
+       "Each step has a result"
+      ],
+      [
+       "Deliver: The work-order screen",
+       "Open the guide as a technician",
+       "The guide starts on the right field"
+      ],
+      [
+       "Operate: The error report",
+       "Compare errors before and after",
+       "A number is recorded"
       ]
      ],
-     "practice_ex": "A press stops mid-shift. Write the order of steps before anyone touches it.",
+     "practice_ex": "Technicians close orders without hours. Write the check that guidance should add.",
      "training": [
       [
-       "Operator",
-       "Reports and secures",
+       "Technician",
+       "Runs the guide",
+       "15 min"
+      ],
+      [
+       "Planner",
+       "Reviews errors",
        "10 min"
       ],
       [
-       "Technician",
-       "Lockout and repair drill",
-       "20 min"
-      ],
-      [
-       "Supervisor",
-       "Permit and sign-off",
+       "Owner",
+       "Updates guidance",
        "10 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers trigger, permit, repair, test and close."
+      "One maintenance step has guidance and a before and after count."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Stop and secure the area.",
-       "Open a work order and request the permit.",
-       "Lock out and tag, then begin.",
-       "Test, sign off and close."
+       "Add a step that says to enter the hours before saving.",
+       "Show where the field sits on the screen.",
+       "Compare the number of orders without hours after two weeks."
       ]
      }
     },
@@ -1750,71 +1981,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook prepares for a sales peak.",
+     "goal": "see how a runbook keeps in-app guidance for store and web peak days in step, from planning to day-to-day running.",
      "admin": [
-      "Set capacity checks for the web shop and payments.",
-      "Set stock levels and the reorder rule.",
-      "Set who may pause a promotion or the site."
+      "Plan the guidance for the order and returns screens, and record who owns it.",
+      "Provision the right users by role, such as seasonal staff, store lead and support agent.",
+      "Prepare a short 'What's new' note for the peak period, and temporary access for seasonal staff."
      ],
      "ops": [
-      "Watch orders, errors and queue time each 15 minutes during the peak.",
-      "Check stock against orders.",
-      "Keep a direct line to payment support."
+      "Run the guidance checks each shift: seasonal staff start without waiting for a trainer.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one sales event, such as a seasonal sale.",
-      "List what could fail: web, payment, stock or delivery.",
-      "Write the checks the day before and the first hour.",
-      "Add who can approve a pause or a rollback.",
-      "Write the message to customers if a pause happens.",
-      "Review the day the next morning."
+      "Pick the peak-day screen.",
+      "Plan the guidance two weeks ahead.",
+      "Provision seasonal users with an end date.",
+      "Author a short tour and a what's-new note.",
+      "Watch the first day and fix the top stop."
      ],
      "sim": [
       [
-       "Monitor shows slow checkout",
-       "Read the first action",
-       "The cause is narrowed"
+       "Plan: The peak calendar",
+       "Set the guidance go-live date",
+       "A date before the peak is written"
       ],
       [
-       "Stock page shows zero",
-       "Pause the offer for that item",
-       "The page shows sold out"
+       "Provision: The seasonal staff list",
+       "Set the access and an end date",
+       "Access ends on the date"
       ],
       [
-       "Payment errors rise",
-       "Escalate to payment support",
-       "A ticket and a call are logged"
+       "Author: The authoring tool",
+       "Record the returns tour",
+       "The tour has five steps or fewer"
+      ],
+      [
+       "Deliver: The returns screen",
+       "Open the tour as new staff",
+       "The tour starts in context"
+      ],
+      [
+       "Operate: The first-day report",
+       "Read the top stop",
+       "One fix is logged"
       ]
      ],
-     "practice_ex": "Checkout slows to 12 seconds at the peak. List your first three actions.",
+     "practice_ex": "Twenty seasonal staff start on Friday. List the five things to be ready by Thursday.",
      "training": [
       [
-       "Web operator",
-       "Peak drill",
-       "20 min"
+       "Seasonal staff",
+       "Runs the tour",
+       "10 min"
       ],
       [
        "Store lead",
-       "Stock and queue drill",
+       "Checks the first day",
        "15 min"
       ],
       [
-       "Manager",
-       "Pause decision",
+       "Owner",
+       "Fixes the top stop",
        "10 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers checks, thresholds, pause approval and customer message."
+      "A peak-day tour is ready, access has an end date, and the top stop is fixed."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Check payment and web health.",
-       "Scale or throttle as allowed.",
-       "Inform the pause approver."
+       "Access set with an end date.",
+       "Tour recorded and tested with new staff.",
+       "Name an owner for day-one fixes."
       ]
      }
     },
@@ -1823,71 +2063,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook keeps stock moving and safe.",
+     "goal": "see how a runbook keeps in-app guidance for warehouse operations in step, from planning to day-to-day running.",
      "admin": [
-      "Set storage zones and temperature limits.",
-      "Set expiry rules and first-expiry-first-out.",
-      "Set access to dispatch and receiving."
+      "Plan the guidance for the goods receipt and picking screens, and record who owns it.",
+      "Provision the right users by role, such as receiver, picker and supervisor.",
+      "Author guidance in the languages of the floor team."
      ],
      "ops": [
-      "Check temperature logs each shift.",
-      "Check expiry on every pick.",
-      "Count a sample of stock each day."
+      "Run the guidance checks each shift: a new picker completes a pick with the guide alone.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one warehouse.",
-      "Write the daily steps for receiving, storing and dispatch.",
-      "Add the check for expiry dates and temperature.",
-      "Write what to do if a delivery is short or damaged.",
-      "Record the exception and tell the supplier.",
-      "Reconcile the day's counts."
+      "Pick one warehouse screen.",
+      "Plan the languages and the devices.",
+      "Provision floor roles.",
+      "Author and deliver the steps.",
+      "Review stop points weekly."
      ],
      "sim": [
       [
-       "Receiving screen",
-       "Scan the delivery",
-       "Quantity matches or a short is flagged"
+       "Plan: The floor and device list",
+       "Note the languages and devices",
+       "Both are written"
       ],
       [
-       "Temperature log",
-       "Check against the limit",
-       "Value is in range"
+       "Provision: The role list",
+       "Add receiver and picker roles",
+       "Roles are matched"
       ],
       [
-       "Dispatch screen",
-       "Pick by earliest expiry",
-       "Correct batch is picked"
+       "Author: The authoring tool",
+       "Record the pick steps",
+       "Each step has a result"
+      ],
+      [
+       "Deliver: The picking screen",
+       "Open the guide on the device",
+       "The guide fits the screen"
+      ],
+      [
+       "Operate: The stop report",
+       "Find the step where pickers stop",
+       "One step is flagged"
       ]
      ],
-     "practice_ex": "A pallet arrives with 8 of 10 cases. What do you record and who do you tell?",
+     "practice_ex": "Pickers confirm the wrong location. What does the guide change?",
      "training": [
       [
-       "Receiver",
-       "Receive and flag drill",
-       "15 min"
-      ],
-      [
        "Picker",
-       "Expiry rule drill",
-       "15 min"
+       "Runs the guide",
+       "10 min"
       ],
       [
        "Supervisor",
-       "Exception handling",
+       "Checks the stop report",
        "10 min"
+      ],
+      [
+       "Owner",
+       "Updates the step",
+       "15 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers receive, store, dispatch and exceptions."
+      "One floor task has guidance on the floor device, and one stop point is fixed."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Record the short quantity on the receipt.",
-       "Tell the supplier and the buyer.",
-       "Hold the pallet separate until confirmed."
+       "Add a step that compares the location label with the screen.",
+       "Show the label on the guide.",
+       "Compare wrong-location counts after two weeks."
       ]
      }
     },
@@ -1896,71 +2145,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook keeps care safe when a system is down.",
+     "goal": "see how a runbook keeps in-app guidance for system downtime procedures in step, from planning to day-to-day running.",
      "admin": [
-      "Set the downtime kit: paper forms and contact list.",
-      "Set who declares downtime and who is told.",
-      "Set access to read-only backups of patient data."
+      "Plan the guidance for the downtime and recovery screens, and record who owns it.",
+      "Provision the right users by role, such as ward clerk, nurse lead and IT on-call.",
+      "Keep downtime guidance outside the system, for example on paper, and never record real patient data."
      ],
      "ops": [
-      "Test the downtime kit on a schedule.",
-      "Keep paper forms where staff can reach them.",
-      "Record everything done on paper for later entry."
+      "Run the guidance checks each shift: the downtime topic is readable when the main system is down.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one clinical system, such as the patient record.",
-      "Write how staff are told it is down.",
-      "Write the paper steps for care and for recording.",
-      "Add the steps to bring the records back in order.",
-      "Check records match for each patient.",
-      "Hold a review after the downtime."
+      "Pick the downtime procedure.",
+      "Plan paper and screen versions.",
+      "Provision roles with least access, using test data only.",
+      "Author the steps with sample records, not real ones.",
+      "Review after each downtime drill."
      ],
      "sim": [
       [
-       "Alert says the system is down",
-       "Declare downtime",
-       "Staff are told and paper starts"
+       "Plan: The downtime procedure sheet",
+       "Name the paper copy and its place",
+       "A printed copy exists"
       ],
       [
-       "Paper form",
-       "Record a medication given",
-       "Time, dose and initials are on the form"
+       "Provision: The role list",
+       "Add ward clerk and IT on-call roles",
+       "Roles see matching help"
       ],
       [
-       "System restored",
-       "Enter paper records",
-       "Entries are checked by a second person"
+       "Author: The authoring tool",
+       "Record on a test system with sample data",
+       "No real patient data appears"
+      ],
+      [
+       "Deliver: The recovery screen",
+       "Open the guide after the drill",
+       "The recovery steps are visible"
+      ],
+      [
+       "Operate: The drill log",
+       "Note delays and wrong steps",
+       "Two fixes are listed"
       ]
      ],
-     "practice_ex": "The record system is down for 3 hours. List what each nurse does at hour 1 and on restore.",
+     "practice_ex": "The main system is down for 40 minutes. Which guidance must be readable, and where?",
      "training": [
       [
-       "Nurse",
-       "Paper drill",
-       "20 min"
-      ],
-      [
-       "Charge nurse",
-       "Declare and restore drill",
+       "Ward clerk",
+       "Reads the paper copy",
        "10 min"
       ],
       [
-       "IT lead",
-       "Backup and restore check",
+       "IT on-call",
+       "Runs recovery steps",
+       "15 min"
+      ],
+      [
+       "Nurse lead",
+       "Signs the drill",
        "10 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers declare, paper care, restore and check."
+      "A downtime guide exists on paper and on screen, built with sample data only."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Hour 1: switch to paper, check the contact list.",
-       "During: record every action on paper.",
-       "On restore: enter records and double-check."
+       "The paper copy of the downtime steps, at the ward.",
+       "The recovery steps for IT on-call.",
+       "A rule that no real patient data is used in recordings."
       ]
      }
     },
@@ -1969,71 +2227,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook closes the day for accounts.",
+     "goal": "see how a runbook keeps in-app guidance for end-of-day batch in step, from planning to day-to-day running.",
      "admin": [
-      "Set the job chain with dependencies and cut-off times.",
-      "Set who may restart or skip a job.",
-      "Set the reconciliation checks after the run."
+      "Plan the guidance for the batch monitor and approval screens, and record who owns it.",
+      "Provision the right users by role, such as operator, controller and approver.",
+      "Keep controls and approvals visible in the guidance, and record only in a test client with fictional data."
      ],
      "ops": [
-      "Watch each job finish before the next starts.",
-      "Check control totals at each stage.",
-      "Hold a restart rule for a failed job."
+      "Run the guidance checks each shift: the operator sees which approval is needed before the next step.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one end-of-day batch, such as interest or settlement.",
-      "List the jobs in order and their dependencies.",
-      "Write the check after each job.",
-      "Add the steps if a job fails before the cut-off time.",
-      "Record control totals for the day.",
-      "Hand over open items to the morning team."
+      "Pick one batch checkpoint.",
+      "Plan the owner and the control wording.",
+      "Provision operator and approver roles.",
+      "Author the steps and the approval point.",
+      "Review evidence and stop points each month."
      ],
      "sim": [
       [
-       "Job monitor shows job 3 failed",
-       "Read the error",
-       "Cause is identified"
+       "Plan: The batch run sheet",
+       "Mark the control checkpoint",
+       "One checkpoint is named"
       ],
       [
-       "Restart screen",
-       "Restart once under the rule",
-       "Job finishes"
+       "Provision: The approver list",
+       "Add approvers and backups",
+       "Every approver has a backup"
       ],
       [
-       "Totals screen",
-       "Compare control totals",
-       "They match or an exception is raised"
+       "Author: The authoring tool",
+       "Record in a test client with fictional data",
+       "No real account data appears"
+      ],
+      [
+       "Deliver: The batch screen",
+       "Open the guide at the checkpoint",
+       "The approval step is shown"
+      ],
+      [
+       "Operate: The monthly report",
+       "Read the stop points",
+       "One change is raised"
       ]
      ],
-     "practice_ex": "Job 3 fails at 23:40 and the cut-off is 01:00. What is the order of actions?",
+     "practice_ex": "The batch stops at 02:10 awaiting approval. What does the guide tell the operator?",
      "training": [
       [
-       "Batch operator",
-       "Restart drill",
-       "20 min"
-      ],
-      [
-       "Control analyst",
-       "Totals check",
+       "Operator",
+       "Follows the guide",
        "15 min"
       ],
       [
-       "Manager",
-       "Cut-off decision",
+       "Approver",
+       "Practises the approval",
+       "10 min"
+      ],
+      [
+       "Controller",
+       "Reviews the evidence",
        "10 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers chain, checks, restart and handover."
+      "One checkpoint has guidance, an approver with a backup, and a test-only recording."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Read the error and check inputs.",
-       "Restart once, as allowed.",
-       "If it fails again, escalate by 00:15."
+       "Show the approval needed and who gives it.",
+       "Call the backup if there is no answer in the set time.",
+       "Log the action for the controller."
       ]
      }
     },
@@ -2042,73 +2309,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook supports the person on call.",
+     "goal": "see how a runbook keeps in-app guidance for on-call operations of the adoption platform itself in step, from planning to day-to-day running.",
      "admin": [
-      "Set the on-call rota and the escalation paths.",
-      "Set access for the on-call person, tested in advance.",
-      "Set the alert-to-runbook links."
+      "Plan the guidance for the platform's own administration screens, and record who owns it.",
+      "Provision the right users by role, such as on-call engineer, platform admin and author.",
+      "Write the platform's own on-call runbook, including the supplier contact route."
      ],
      "ops": [
-      "Acknowledge within the agreed minutes.",
-      "Follow the linked runbook, and note deviations.",
-      "Hand over open issues at the end of the rota."
+      "Run the guidance checks each shift: an on-call engineer can recover a failed user sync at night.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one service and its main alert.",
-      "Write the first five minutes of the response.",
-      "Add the commands or screens, in quotes.",
-      "Write when to escalate and how to hand over.",
-      "Record the incident and the fix.",
-      "Add one improvement to the runbook."
+      "Pick the platform incident, such as a failed user sync.",
+      "Plan the on-call owner.",
+      "Provision on-call roles.",
+      "Author the recovery steps.",
+      "Review the incident log weekly."
      ],
      "sim": [
       [
-       "Pager rings",
-       "Acknowledge",
-       "The alert shows as owned"
+       "Plan: The on-call roster",
+       "Name the engineer and backup",
+       "Both are named"
       ],
       [
-       "Runbook link",
-       "Open and follow step 1",
-       "The first check is done"
+       "Provision: The identity sync page",
+       "Read the failed record",
+       "The failed user is found"
       ],
       [
-       "Escalation point",
-       "Call the second level",
-       "They join and take over"
+       "Author: The recovery steps",
+       "Follow the steps in a test tenant",
+       "The user is created once"
+      ],
+      [
+       "Deliver: The help layer",
+       "Check the user sees guidance",
+       "Guidance shows for the user"
+      ],
+      [
+       "Operate: The incident log",
+       "Record the action and time",
+       "A line is closed"
       ]
      ],
-     "practice_ex": "At 03:00 the main service alert fires. What are your first five minutes?",
+     "practice_ex": "At 02:00 twenty new users are not synced. What are the first three steps?",
      "training": [
       [
        "On-call engineer",
-       "Night drill",
+       "Runs the recovery",
        "20 min"
       ],
       [
-       "Second level",
-       "Takeover drill",
+       "Platform admin",
+       "Reviews the steps",
        "10 min"
       ],
       [
-       "Manager",
-       "Review",
-       "10 min"
+       "Owner",
+       "Approves",
+       "5 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers alert, first minutes, escalation and handover."
+      "One on-call recovery is written, tested in a test tenant, and logged."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Acknowledge and open the runbook.",
-       "Check the service status.",
-       "Try the first documented fix.",
-       "Note the time and result.",
-       "Escalate if there is no recovery."
+       "Check the sync log for the failed records and the cause.",
+       "Fix the cause and re-run for those users.",
+       "Log the incident and tell the owner."
       ]
      }
     },
@@ -2117,72 +2391,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook keeps a network and its customers informed.",
+     "goal": "see how a runbook keeps in-app guidance for network operations support in step, from planning to day-to-day running.",
      "admin": [
-      "Set the topology map and the ownership of each link.",
-      "Set rerouting rules and who may apply them.",
-      "Set the customer message templates."
+      "Plan the guidance for the order and trouble-ticket screens, and record who owns it.",
+      "Provision the right users by role, such as service agent, network engineer and team lead.",
+      "Author guidance for the order-to-activate and trouble-ticket steps."
      ],
      "ops": [
-      "Watch link health and traffic.",
-      "Tell customers on the schedule in the runbook.",
-      "Log each fault with start and end times."
+      "Run the guidance checks each shift: a new agent raises a clean trouble ticket with the guide.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one network event, such as a link failure.",
-      "Write how it is detected and who owns it.",
-      "Write the steps to reroute and to tell customers.",
-      "Add the steps to restore and to review.",
-      "Check traffic is normal after the fix.",
-      "Update the customer when it is restored."
+      "Pick the ticket screen.",
+      "Plan guidance and the owner.",
+      "Provision agent roles.",
+      "Author and deliver the steps.",
+      "Review ticket quality each week."
      ],
      "sim": [
       [
-       "Link alarm",
-       "Confirm the failure",
-       "The failed link is identified"
+       "Plan: The ticket quality sheet",
+       "Pick the field most often wrong",
+       "One field is chosen"
       ],
       [
-       "Reroute screen",
-       "Apply the reroute",
-       "Traffic flows by the new path"
+       "Provision: The agent list",
+       "Add roles and languages",
+       "Roles are matched"
       ],
       [
-       "Customer notice",
-       "Send the template",
-       "Message is sent with an estimate"
+       "Author: The authoring tool",
+       "Record the ticket steps",
+       "Each step has a result"
+      ],
+      [
+       "Deliver: The ticket screen",
+       "Open the guide as an agent",
+       "The guide starts in context"
+      ],
+      [
+       "Operate: The weekly quality report",
+       "Compare wrong fields",
+       "A before and after count"
       ]
      ],
-     "practice_ex": "A main link fails during peak. List the first four actions.",
+     "practice_ex": "Agents leave the fault location empty. Write the guide step that fixes it.",
      "training": [
       [
-       "Network operator",
-       "Reroute drill",
-       "20 min"
-      ],
-      [
-       "Customer care",
-       "Message drill",
+       "Service agent",
+       "Runs the guide",
        "10 min"
       ],
       [
-       "Lead",
-       "Restore decision",
+       "Network engineer",
+       "Checks ticket quality",
        "10 min"
+      ],
+      [
+       "Owner",
+       "Updates the guide",
+       "15 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers detect, reroute, notify, restore and review."
+      "One ticket field has guidance and a before and after count."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Confirm the fault.",
-       "Reroute traffic.",
-       "Inform customers.",
-       "Dispatch repair and review traffic."
+       "Make the fault-location field required in the guide.",
+       "Show an example value.",
+       "Compare empty fields after two weeks."
       ]
      }
     },
@@ -2191,71 +2473,80 @@
      "time": "33 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook gives each control-room shift the same clear start.",
+     "goal": "see how a runbook keeps in-app guidance for control-room shifts in step, from planning to day-to-day running.",
      "admin": [
-      "Set the shift schedule and the handover form.",
-      "Set alarm priorities and call order.",
-      "Set safe operating limits."
+      "Plan the guidance for the log and handover screens, and record who owns it.",
+      "Provision the right users by role, such as operator, shift lead and engineer.",
+      "Author the shift log and handover guidance in a fixed order."
      ],
      "ops": [
-      "Take a full handover at the start of every shift.",
-      "Check alarms and open work.",
-      "Log every switching action."
+      "Run the guidance checks each shift: every shift ends with a signed handover.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one control room.",
-      "Write the shift start checks.",
-      "Write the steps for an outage and the call order.",
-      "Add the handover note for the next shift.",
-      "Check that open work is listed.",
-      "Sign the handover together."
+      "Pick the shift handover screen.",
+      "Plan the owner.",
+      "Provision control-room roles.",
+      "Author the handover steps.",
+      "Review each week."
      ],
      "sim": [
       [
-       "Handover form",
-       "Read open items",
-       "All are acknowledged"
+       "Plan: The shift calendar",
+       "Set the handover time",
+       "Time and place are written"
       ],
       [
-       "Outage alarm",
-       "Follow the call order",
-       "The right people are called in order"
+       "Provision: The roster",
+       "Match roles to the guide",
+       "Each role is provisioned"
       ],
       [
-       "Switching log",
-       "Record each action",
-       "Times and names are complete"
+       "Author: The authoring tool",
+       "Record the log steps",
+       "The order is fixed"
+      ],
+      [
+       "Deliver: The handover screen",
+       "Open the guide as a lead",
+       "The next field is shown"
+      ],
+      [
+       "Operate: The weekly report",
+       "Count unsigned handovers",
+       "A number is recorded"
       ]
      ],
-     "practice_ex": "An outage begins 20 minutes before shift change. Who does what?",
+     "practice_ex": "Two handovers a week are unsigned. What does the guide change?",
      "training": [
       [
-       "Control operator",
-       "Outage drill",
-       "20 min"
+       "Operator",
+       "Runs the guide",
+       "10 min"
       ],
       [
        "Shift lead",
-       "Handover drill",
+       "Signs the handover",
        "10 min"
       ],
       [
-       "Manager",
-       "Call order check",
-       "10 min"
+       "Engineer",
+       "Reviews open items",
+       "15 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers start checks, outage steps and handover."
+      "The handover guide is live and unsigned handovers are counted."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "The outgoing lead stays until stable.",
-       "The incoming lead observes and takes over.",
-       "Both sign the handover with the outage noted."
+       "Place the signature step last and mark it required.",
+       "Show who signs.",
+       "Compare unsigned handovers after two weeks."
       ]
      }
     },
@@ -2264,71 +2555,80 @@
      "time": "30 min",
      "level": "Applied",
      "team": "Individual",
-     "goal": "see how a runbook keeps buildings safe and comfortable.",
+     "goal": "see how a runbook keeps in-app guidance for building operations in step, from planning to day-to-day running.",
      "admin": [
-      "Set the building asset list and service contracts.",
-      "Set access for contractors and the keys rule.",
-      "Set the tenant request process."
+      "Plan the guidance for the service request and lease screens, and record who owns it.",
+      "Provision the right users by role, such as facility technician, property manager and tenant desk.",
+      "Author guidance for request intake and closure."
      ],
      "ops": [
-      "Walk the building on the schedule.",
-      "Log every request and its time to fix.",
-      "Check contractor sign-in and sign-out."
+      "Run the guidance checks each shift: a tenant desk agent logs a request with the right location.",
+      "Watch where users stop, and log each stop.",
+      "Review the content after every application release."
      ],
      "steps": [
-      "Pick one building.",
-      "List the daily checks: lifts, power, water and access.",
-      "Write the steps for a tenant complaint or a failure.",
-      "Add the vendors to call and the time limit for each.",
-      "Record the repair and tell the tenant.",
-      "Review open requests weekly."
+      "Pick the service request screen.",
+      "Plan the owner.",
+      "Provision desk and technician roles.",
+      "Author and deliver the steps.",
+      "Review each month."
      ],
      "sim": [
       [
-       "Request screen",
-       "Log a lift fault",
-       "A ticket and a priority exist"
+       "Plan: The request types",
+       "List the three most common",
+       "Three types are named"
       ],
       [
-       "Vendor call",
-       "Call the lift contractor",
-       "An arrival time is agreed"
+       "Provision: The role list",
+       "Add desk and technician roles",
+       "Roles see their help"
       ],
       [
-       "Tenant notice",
-       "Send an update",
-       "Tenant receives the status"
+       "Author: The authoring tool",
+       "Record the intake steps",
+       "Each step has a result"
+      ],
+      [
+       "Deliver: The request screen",
+       "Open the guide as a desk agent",
+       "The guide starts in context"
+      ],
+      [
+       "Operate: The monthly report",
+       "Count requests with no location",
+       "A number is recorded"
       ]
      ],
-     "practice_ex": "A lift is out in an occupied building. What do you do in the first hour?",
+     "practice_ex": "Requests arrive with no unit number. What does the guide add?",
      "training": [
       [
-       "Building supervisor",
-       "Fault drill",
-       "15 min"
-      ],
-      [
-       "Receptionist",
-       "Tenant notice drill",
+       "Desk agent",
+       "Runs the guide",
        "10 min"
       ],
       [
-       "Manager",
-       "Vendor escalation",
+       "Technician",
+       "Reviews requests",
+       "10 min"
+      ],
+      [
+       "Property manager",
+       "Reads the report",
        "10 min"
       ]
      ],
      "checkpoint": [
-      "A runbook entry covers checks, failure steps, vendors and tenant updates."
+      "One request type has guidance and a before and after count."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Log and signpost the fault.",
-       "Call the contractor.",
-       "Update tenants and track the fix."
+       "Make the unit number a required step.",
+       "Show a sample value.",
+       "Compare empty locations after a month."
       ]
      }
     }
@@ -2348,7 +2648,7 @@
      "time": "30 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "learn how leading companies describe their operations practice, and take one habit.",
+     "goal": "learn how leading companies describe operations and digital adoption, and take one habit.",
      "admin": [
       "Choose a source you can read and keep.",
       "Note its date, so you know it is current.",
@@ -2356,35 +2656,44 @@
      ],
      "ops": [
       "Read with a runbook in mind: what is the trigger, the check, the escalation?",
-      "Note how it treats failure and review.",
+      "Note how the source treats failure and review.",
       "Compare with your own routine."
      ],
      "steps": [
-      "Pick one: Google (Site Reliability Engineering), Amazon, Toyota or Maersk.",
-      "Read one public guide, book chapter or article from it.",
+      "Pick one operations source: Google (Site Reliability Engineering), Amazon, Toyota or Maersk.",
+      "Pick one adoption source: SAP (Enable Now and WalkMe), WalkMe, Whatfix or another vendor in Table 5.",
+      "Read one public page from each.",
       "Separate the claim from the evidence.",
-      "Write one practice you could reuse.",
-      "Verify current details before you rely on them.",
-      "Add it to your improvement list."
+      "Write one practice you could reuse, and add it to your improvement list."
      ],
      "sim": [
       [
-       "The source page",
+       "Plan: The operations source",
        "Find a stated practice",
-       "The practice is quoted or paraphrased"
+       "The practice is paraphrased"
       ],
       [
-       "Your notes",
+       "Provision: The adoption vendor page",
+       "Find who it says it serves",
+       "The user group is written"
+      ],
+      [
+       "Author: The vendor's authoring claims",
        "Mark claim and evidence",
        "Each claim has a source or a flag"
       ],
       [
-       "Your list",
-       "Add one habit",
+       "Deliver: The delivery claims",
+       "Compare with your stage 4",
+       "A gap or a match is noted"
+      ],
+      [
+       "Operate: The operating claims",
+       "Add one habit to your list",
        "It has an owner"
       ]
      ],
-     "practice_ex": "Name a practice from one source and the evidence behind it.",
+     "practice_ex": "Name one operations practice and one adoption practice, and the evidence behind each.",
      "training": [
       [
        "Learner",
@@ -2405,87 +2714,131 @@
      "checkpoint": [
       "One lesson is written and the claim and evidence are separated."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "State the practice in one sentence.",
-       "State what shows it works.",
+       "State each practice in one sentence.",
+       "State what shows it works, and flag what is only a vendor claim.",
        "Say how you would test it locally."
       ]
-     }
+     },
+     "tables": [
+      {
+       "caption": "Table 5: Products listed on the Gartner Peer Insights page for digital adoption platforms (selected, page checked December 2026; SAP Enable Now was not listed).",
+       "head": [
+        "Product",
+        "Vendor on the page"
+       ],
+       "rows": [
+        [
+         "WalkMe Digital Adoption Platform",
+         "SAP (WalkMe)"
+        ],
+        [
+         "Whatfix Digital Adoption Platform",
+         "Whatfix"
+        ],
+        [
+         "Pendo",
+         "Pendo"
+        ],
+        [
+         "Oracle Guided Learning",
+         "Oracle"
+        ],
+        [
+         "Userlane",
+         "Userlane"
+        ],
+        [
+         "Apty",
+         "Apty"
+        ]
+       ]
+      }
+     ]
     },
     {
      "title": "Industries to benchmark",
      "time": "30 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "compare one operations question across two industries.",
+     "goal": "compare how Utilities, Industrials and Information Technology run guidance for their users.",
      "admin": [
-      "Choose a common routine, such as shift handover.",
-      "Choose two industries to compare.",
-      "Set a simple table for the comparison."
+      "Choose three public sources, one per industry.",
+      "Note the date of each.",
+      "Set a sheet to compare them."
      ],
      "ops": [
-      "Ask what limits each industry.",
-      "Note which rule is legal and which is habit.",
-      "Look for a carry-over."
+      "Look for how each industry treats shift work, safety and change.",
+      "Note where in-app help would help most.",
+      "Compare with your own sector."
      ],
      "steps": [
-      "Pick two: Utilities, Industrials or Information Technology.",
-      "Compare how each handles one routine, such as shift handover or incident response.",
-      "Note one rule that limits each.",
-      "Write one lesson that carries over.",
-      "Write one thing that does not carry over.",
-      "Add the lesson to the runbook."
+      "Pick Utilities, Industrials and Information Technology.",
+      "Find one public example of operations practice in each.",
+      "Write what each does at the five stages.",
+      "Mark the stage where the three differ most.",
+      "Write one lesson for your sector."
      ],
      "sim": [
       [
-       "The comparison table",
-       "Fill two columns",
-       "Differences are clear"
+       "Plan: The Utilities source",
+       "Note the planning habit",
+       "One habit is written"
       ],
       [
-       "The limits row",
-       "Note rules and habits",
-       "Rules and habits are separated"
+       "Provision: The Industrials source",
+       "Note how users are set up",
+       "One habit is written"
       ],
       [
-       "Your runbook",
-       "Add the lesson",
-       "A new line appears"
+       "Author: The Information Technology source",
+       "Note how content is authored and reviewed",
+       "One habit is written"
+      ],
+      [
+       "Deliver: The comparison sheet",
+       "Note how help reaches users",
+       "Three rows are filled"
+      ],
+      [
+       "Operate: The lesson line",
+       "Write one lesson for your sector",
+       "The lesson has an owner"
       ]
      ],
-     "practice_ex": "Compare shift handover in a control room and an IT service desk.",
+     "practice_ex": "Which stage differs most across the three industries, and why?",
      "training": [
       [
        "Learner",
-       "Compares",
-       "20 min"
+       "Fills the sheet",
+       "15 min"
       ],
       [
        "Partner",
-       "Reviews",
+       "Challenges one claim",
        "5 min"
       ],
       [
        "Lead",
-       "Decides",
-       "5 min"
+       "Picks the lesson",
+       "10 min"
       ]
      ],
      "checkpoint": [
-      "One carry-over lesson is written and added to a runbook."
+      "A three-industry sheet exists with one lesson for your sector."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Both use a written, signed handover.",
-       "The control room adds safety limits.",
-       "Carry over the signed handover."
+       "Compare the five stages across the three sources.",
+       "Pick the stage with the biggest gap.",
+       "Write a lesson and name an owner."
       ]
      }
     },
@@ -2494,71 +2847,80 @@
      "time": "30 min",
      "level": "Foundation",
      "team": "Individual",
-     "goal": "find trusted references for operations work.",
+     "goal": "find institutions whose public work helps you run services and adoption well.",
      "admin": [
-      "Choose institutions that publish openly.",
-      "Note how often they update.",
-      "Save the links in your notes."
+      "Choose institutions from: Georgia Tech (Industrial and Systems Engineering), MIT Center for Transportation and Logistics, INSEAD, ITIL (PeopleCert) and Gartner research.",
+      "Note the date of each page.",
+      "Set a reading list."
      ],
      "ops": [
-      "Read the summary before the detail.",
-      "Note the method, not just the result.",
-      "Keep a short note per source."
+      "Read open pages only; do not rely on paid content you have not seen.",
+      "Verify details before use.",
+      "Note which ideas fit your five stages."
      ],
      "steps": [
-      "Pick one: Georgia Tech (Industrial and Systems Engineering), MIT Center for Transportation and Logistics, INSEAD or ITIL (PeopleCert/Axelos).",
-      "Find one public paper, course page or guide.",
-      "Write what it says in two sentences, in your own words.",
-      "Note how you would use it in your next runbook.",
-      "Check the date and authors.",
-      "Share it with the team."
+      "Pick one institution and one public page.",
+      "Write the claim in your own words.",
+      "Find the stage it supports best.",
+      "Note the date and check it is current, including the date of the Gartner Market Guide for digital adoption platforms (the latest seen is August 2026; check for a newer one).",
+      "Add it to your reading list."
      ],
      "sim": [
       [
-       "The institution page",
-       "Find one publication",
-       "A link is saved"
+       "Plan: The institution page",
+       "Read the opening lines",
+       "The topic is clear"
       ],
       [
-       "Your note",
-       "Write two sentences",
-       "It is in your own words"
+       "Provision: The programme or guide page",
+       "Find who it is for",
+       "The audience is written"
       ],
       [
-       "The team channel",
-       "Share the note",
-       "Someone reads it"
+       "Author: The method section",
+       "Find one method for authoring or reviewing",
+       "The method is paraphrased"
+      ],
+      [
+       "Deliver: The delivery or training section",
+       "Compare with your own delivery",
+       "A match or a gap is noted"
+      ],
+      [
+       "Operate: The reading list",
+       "Add the page with its date",
+       "The page and date are saved"
       ]
      ],
-     "practice_ex": "Summarise one reference in two sentences, and name one use.",
+     "practice_ex": "Name one idea from an institution and the stage it supports.",
      "training": [
       [
        "Learner",
-       "Reads and summarises",
+       "Reads and notes",
        "20 min"
       ],
       [
        "Partner",
-       "Checks the summary",
+       "Checks the claim",
        "5 min"
       ],
       [
        "Lead",
-       "Chooses a use",
+       "Adds to the reading list",
        "5 min"
       ]
      ],
      "checkpoint": [
-      "A reference is chosen, summarised and shared."
+      "One institution page is read, dated and linked to one stage."
      ],
-     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "hint": "Product-agnostic: the same five stages and steps work for WalkMe, Whatfix or any other adoption tool, and with Microsoft, Google or Amazon products. SAP Enable Now is only the worked example.",
      "reflection": false,
      "solution": {
       "intro": "A model answer to the practice exercise. Your wording will differ; check the shape.",
       "steps": [
-       "Sentence one: what it says.",
-       "Sentence two: why it matters.",
-       "Use: a check or term to add to a runbook."
+       "State the idea in one sentence.",
+       "Name the stage it supports.",
+       "Say how you would apply it locally."
       ]
      }
     }
@@ -2579,7 +2941,7 @@
     "Dear Learner,",
     "Long before there were control rooms, there were keepers of lighthouses. Each night a person climbed the same stair, trimmed the same lamp and wrote the same line in the logbook. No ship ever thanked them by name. Yet whole coastlines grew safe, and trade, towns and families followed the light. That quiet, repeated care is the oldest form of operations, and it is the foundation on which every civilisation that lasted was built.",
     "An enterprise is a coast with many ships. Orders, payments, patients and power pass through it every hour. What keeps it safe is rarely brilliance. It is a lamp trimmed on time, a step done the same way, a note left for the next keeper. The Operations Optimization Lab calls this discipline Run: prepare in calm, operate with clarity and improve after every shift.",
-    "This Runbook is a companion for that practice. We are not building a product here. We study the products and services that already exist, and learn to write down their tasks, triggers and fixes so that anyone on the team can act well, even at three in the morning. SAP is our worked example because it is a leading product and a rich one to operate. The method is product-agnostic, principle-oriented and evergreen, so it serves Microsoft, Google, Amazon or whatever you meet next. We revise it every six months.",
+    "This Runbook is a companion for that practice. We are not building a product here. We study the products and services that already exist, and learn to write down their tasks, triggers and fixes so that anyone on the team can act well, even at three in the morning. In this edition our worked example is the quiet layer that helps people use their software: a digital adoption platform, with SAP Enable Now as the focus, and WalkMe and Whatfix beside it. The method is product-agnostic, principle-oriented and evergreen, so it serves Microsoft, Google, Amazon or whatever you meet next. We revise it every six months.",
     "This is what we mean by Architecting Experiences for a Better World: a well-kept runbook means a clinic stays open, a payment arrives and a village keeps its light. Care, written down, becomes a gift that outlasts the person who wrote it.",
     "Begin each shift in stillness. Follow the page. Test it on a newcomer. And when you learn something new, write it down, so that the next keeper may climb the stair with less fear.",
     "With gratitude, and faith in you,"
