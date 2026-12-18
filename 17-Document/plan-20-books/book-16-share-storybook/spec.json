@@ -1,0 +1,992 @@
+{
+ "program": "Workshop",
+ "title": "Share Storybook",
+ "subtitle": "Turn what you know into stories people remember and share.",
+ "code": "SLA-20B-16",
+ "version": "1H.2027",
+ "duration": "About 4 hours, self-paced",
+ "summary": "The Share Storybook is the signature book of the Media and Content Lab. It is about turning what you know into stories: finding the story in your work, writing the hook, scripting and shooting, editing and packaging, publishing on a rhythm and reviewing what worked. It is not about building a media platform. Content about SAP and enterprise topics is used as the worked example, but the book is product-agnostic, principle-oriented and evergreen: the same method works on LinkedIn, YouTube, Instagram, a newsletter or any channel Microsoft, Google, Amazon or others provide. Each lab is short and practical, with a goal, four steps and a checkpoint. This edition (1H.2027) is revised every six months. Tour, Day and Week events for this lab (Content Tour, Story Day and Share Week) are coming soon, and will be built one by one in the coming days.",
+ "outcomes": [
+  "Say why stories beat information and write a first story in 20 minutes.",
+  "Define your audience and promise.",
+  "Use story structures: hook, conflict and resolution.",
+  "Choose formats: post, reel, carousel, article or video.",
+  "Build a voice and repurpose one story across formats.",
+  "Plan, publish and measure with a weekly calendar.",
+  "See how the same method appears across the 11 GICS sectors."
+ ],
+ "agenda": [
+  [
+   "1",
+   "Start here",
+   "45 min"
+  ],
+  [
+   "2",
+   "Core concepts",
+   "1 hour 30 min"
+  ],
+  [
+   "3",
+   "The Story method",
+   "2 hours"
+  ],
+  [
+   "4",
+   "Tools, templates and practice",
+   "1 hour"
+  ],
+  [
+   "5",
+   "Industry lens",
+   "3 hours"
+  ],
+  [
+   "6",
+   "Global benchmarks",
+   "1 hour"
+  ]
+ ],
+ "prerequisites": [
+  "No special tools. A notebook, a phone and one thing you know well are enough.",
+  "SAP and enterprise topics are the worked example. You can substitute any subject you teach or sell."
+ ],
+ "bring": [
+  "Printed or digital Storybook, a pen, plain paper, a phone for recording, a timer, and one experience from your work worth sharing."
+ ],
+ "next7": [
+  "Complete Start here and write one 20-minute story from your own work."
+ ],
+ "next30": [
+  "Run the Story method on one real story: find, hook, script, edit, publish and review.",
+  "File one story canvas, one weekly calendar and one hook bank for a colleague to review.",
+  "Watch for the Content Tour, Story Day and Share Week, coming soon."
+ ],
+ "blocked": [],
+ "units": [
+  {
+   "title": "Start here",
+   "practice": {
+    "aff": "I begin with the listener in mind.",
+    "vis": "See a reader leaning in at your first line.",
+    "gra": "I am thankful for the storytellers who taught me to listen.",
+    "int": "Today I will note one moment from my week worth telling."
+   },
+   "labs": [
+    {
+     "title": "Why stories beat information",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "see why stories are remembered.",
+     "steps": [
+      "Write a fact you often share.",
+      "Write the story behind it.",
+      "Read both aloud to a colleague.",
+      "Note which they remember tomorrow."
+     ],
+     "checkpoint": [
+      "A fact and its story are compared."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "How to use the Storybook",
+     "time": "15 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "use the book as a working notebook.",
+     "steps": [
+      "Read the contents page.",
+      "Pick the three templates you will use first.",
+      "Choose one story to carry through the book.",
+      "Write today's date on the first page."
+     ],
+     "checkpoint": [
+      "One story is chosen and dated."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Write your first story in 20 minutes",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "get a first story on paper.",
+     "steps": [
+      "Set a 20-minute timer.",
+      "Write the person, the problem and the turn.",
+      "End with what changed.",
+      "Read it aloud and cut one line."
+     ],
+     "checkpoint": [
+      "A short story has a person, a problem, a turn and a change."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Core concepts",
+   "practice": {
+    "aff": "I know who I serve and what I promise.",
+    "vis": "See your audience nodding at the first line.",
+    "gra": "I am thankful for the audience that gives me its attention.",
+    "int": "Today I will write my audience and promise in one sentence."
+   },
+   "labs": [
+    {
+     "title": "Audience and promise",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "name who you serve and what they get.",
+     "steps": [
+      "Describe one person you want to reach.",
+      "Write their biggest question.",
+      "Write your promise in one sentence.",
+      "Check that every idea serves it."
+     ],
+     "checkpoint": [
+      "An audience and a one-sentence promise are written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Story structures: hook, conflict, resolution",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "use a simple structure.",
+     "steps": [
+      "Write the hook.",
+      "Write the conflict or problem.",
+      "Write the resolution.",
+      "Write the action you want."
+     ],
+     "checkpoint": [
+      "A story has hook, conflict, resolution and action."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false,
+     "tables": [
+      {
+       "caption": "Table 1: A simple story structure.",
+       "head": [
+        "Part",
+        "Job",
+        "Question"
+       ],
+       "rows": [
+        [
+         "Hook",
+         "Stop the scroll",
+         "Why should I care?"
+        ],
+        [
+         "Conflict",
+         "Create tension",
+         "What is at stake?"
+        ],
+        [
+         "Resolution",
+         "Deliver the point",
+         "What changed?"
+        ],
+        [
+         "Action",
+         "Invite a step",
+         "What now?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Formats: post, reel, carousel, article, video",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "match a story to a format.",
+     "steps": [
+      "Pick one story.",
+      "List which format fits its length and tone.",
+      "Choose one and say why.",
+      "Note what you would cut for a shorter form."
+     ],
+     "checkpoint": [
+      "A format is chosen with reasons."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Voice and brand",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "describe your voice in plain words.",
+     "steps": [
+      "Write three words for your voice.",
+      "Write three words it is not.",
+      "Rewrite one sentence in your voice.",
+      "Ask a colleague if it sounds like you."
+     ],
+     "checkpoint": [
+      "Three voice words are tested on a colleague."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Distribution and repurposing",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "spread one story across places.",
+     "steps": [
+      "Pick one story.",
+      "Turn it into three formats.",
+      "List where each will go.",
+      "Plan the order and timing."
+     ],
+     "checkpoint": [
+      "One story has three formats and a plan."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Measurement",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "decide what to measure.",
+     "steps": [
+      "Write one goal for the story.",
+      "Choose two measures that show it.",
+      "Note where you will read them.",
+      "Set a day to review."
+     ],
+     "checkpoint": [
+      "Two measures and a review day are set."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "The Story method",
+   "practice": {
+    "aff": "I find, shape, share and learn.",
+    "vis": "See your calendar full of stories you are proud of.",
+    "gra": "I am thankful for the readers who write back.",
+    "int": "Today I will publish one small piece."
+   },
+   "labs": [
+    {
+     "title": "Find the story in your work",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "find stories in what you already do.",
+     "steps": [
+      "List five things you did this month.",
+      "Mark moments of surprise or difficulty.",
+      "Choose one and note who it helps.",
+      "Write it as one sentence."
+     ],
+     "checkpoint": [
+      "One story is chosen from your own work."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Write the hook",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "write openings that earn attention.",
+     "steps": [
+      "Write five hooks for one story.",
+      "Mark the most specific.",
+      "Test it on a colleague.",
+      "Keep the best two."
+     ],
+     "checkpoint": [
+      "Five hooks are written and the best two are kept."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Script and shoot",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "prepare and record a short piece.",
+     "steps": [
+      "Write a short script in your voice.",
+      "Mark the pauses.",
+      "Record one take.",
+      "Watch and note one fix."
+     ],
+     "checkpoint": [
+      "One take is recorded and one fix is noted."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Edit and package",
+     "time": "30 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "tidy and present the piece.",
+     "steps": [
+      "Cut anything slow.",
+      "Add a clear title and caption.",
+      "Check sound and text.",
+      "Save it in the format you need."
+     ],
+     "checkpoint": [
+      "The piece is cut, titled and saved."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Publish and schedule",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "put it out on a rhythm.",
+     "steps": [
+      "Choose where and when.",
+      "Schedule it.",
+      "Prepare one reply for likely comments.",
+      "Note the day you will review."
+     ],
+     "checkpoint": [
+      "A piece is scheduled with a review day."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Review what worked",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "learn from results.",
+     "steps": [
+      "Read your two measures.",
+      "Note what people said.",
+      "Pick one thing to repeat and one to drop.",
+      "Write the next story idea."
+     ],
+     "checkpoint": [
+      "One thing to repeat and one to drop are chosen."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Tools, templates and practice",
+   "practice": {
+    "aff": "Simple templates make steady habits.",
+    "vis": "See a canvas, a calendar and a bank of hooks, all full.",
+    "gra": "I am thankful for plain pages that keep me publishing.",
+    "int": "Today I will complete one template in full."
+   },
+   "labs": [
+    {
+     "title": "Story canvas",
+     "time": "25 min",
+     "level": "Applied",
+     "team": "Pairs",
+     "goal": "practise planning a story on one page.",
+     "steps": [
+      "Open the template.",
+      "Fill in audience, promise, hook, conflict and resolution.",
+      "Add the format and the action.",
+      "Read it to a colleague."
+     ],
+     "checkpoint": [
+      "A canvas is complete and a colleague understands it."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Weekly content calendar",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "practise planning a week of content.",
+     "steps": [
+      "Open the template.",
+      "Place three pieces across the week.",
+      "Mark when each is made and published.",
+      "Check the week is realistic."
+     ],
+     "checkpoint": [
+      "A weekly calendar has three pieces and a realistic rhythm."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Hook and caption bank",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "practise building a bank of openings.",
+     "steps": [
+      "Open the template.",
+      "Add ten hooks from past ideas.",
+      "Add five captions.",
+      "Mark the five you would use first."
+     ],
+     "checkpoint": [
+      "Ten hooks and five captions are banked."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Industry lens: all 11 sectors",
+   "practice": {
+    "aff": "The same honest story craft can serve any sector.",
+    "vis": "See one method used by an engineer, a nurse and a banker.",
+    "gra": "I am thankful for the people in every sector whose stories deserve telling.",
+    "int": "Today I will carry one story idea from one sector into another."
+   },
+   "labs": [
+    {
+     "title": "Energy: explaining complex work simply",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share energy topics in plain words.",
+     "steps": [
+      "Pick one energy topic people misunderstand.",
+      "Write the person at the centre.",
+      "Write the hook.",
+      "Write the one fact they must remember."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Materials: the story behind the product",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share the story behind everyday materials.",
+     "steps": [
+      "Pick one material in daily use.",
+      "Write where it comes from.",
+      "Write the hook.",
+      "Write what the reader will now notice."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industrials: showing how things are made",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share how things are made and kept running.",
+     "steps": [
+      "Pick one process.",
+      "Write the person who does it.",
+      "Write the hook.",
+      "Write what the viewer will now appreciate."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Discretionary: brand stories",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share a brand story.",
+     "steps": [
+      "Pick one brand or product.",
+      "Write the customer at the centre.",
+      "Write the hook.",
+      "Write the feeling you want to leave."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Consumer Staples: product launches",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share a product launch.",
+     "steps": [
+      "Pick one launch.",
+      "Write the shopper's problem.",
+      "Write the hook.",
+      "Write the clear next step."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Health Care: patient education",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share health information with care.",
+     "steps": [
+      "Pick one general topic of public information.",
+      "Write plain wording a patient understands.",
+      "Write the hook.",
+      "Write a note to check with a professional."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Financials: trust and clarity",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share money topics clearly.",
+     "steps": [
+      "Pick one money topic.",
+      "Write it in plain words.",
+      "Write the hook.",
+      "Write what is information and not advice."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Information Technology: technical storytelling",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share technical ideas for non-experts.",
+     "steps": [
+      "Pick one technical idea.",
+      "Write a human example.",
+      "Write the hook.",
+      "Write the one takeaway."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Communication Services: media and creators",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share like a creator or media team.",
+     "steps": [
+      "Pick one audience.",
+      "Write the series idea.",
+      "Write the hook for episode one.",
+      "Write the rhythm you will keep."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Utilities: everyday service stories",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share the story of services people rely on.",
+     "steps": [
+      "Pick one service.",
+      "Write the person behind it.",
+      "Write the hook.",
+      "Write the safety or saving tip."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Real Estate: places and people",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "share stories of places and the people in them.",
+     "steps": [
+      "Pick one place.",
+      "Write the person who lives or works there.",
+      "Write the hook.",
+      "Write the feeling of the place."
+     ],
+     "checkpoint": [
+      "One story has a hook, a person and a takeaway, with its evidence level."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Global benchmarks",
+   "practice": {
+    "aff": "I learn from the great storytellers and find my own voice.",
+    "vis": "See yourself reading a public craft guide and noting one idea to try.",
+    "gra": "I am thankful for those who share how stories are made.",
+    "int": "Today I will separate a claim from its evidence."
+   },
+   "labs": [
+    {
+     "title": "Companies to study",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "learn how leading companies describe their storytelling.",
+     "steps": [
+      "Pick one: Netflix, Pixar, HubSpot, TED or BBC.",
+      "Read one public guide or talk on storytelling.",
+      "Separate the claim from the evidence.",
+      "Write one practice you could reuse. Verify current details before you rely on them."
+     ],
+     "checkpoint": [
+      "One lesson is written and the claim and evidence are separated."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Industries to benchmark",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "compare how two industries tell stories.",
+     "steps": [
+      "Pick two: Communication Services, Consumer Discretionary or Consumer Staples.",
+      "Compare format and rhythm.",
+      "Note one rule that limits each.",
+      "Write one lesson that carries over."
+     ],
+     "checkpoint": [
+      "One carry-over lesson is written."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    },
+    {
+     "title": "Universities and institutions to follow",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "goal": "find trusted research on media and storytelling.",
+     "steps": [
+      "Pick one: USC Annenberg, Northwestern Medill, Reuters Institute (University of Oxford) or Columbia Journalism School.",
+      "Find one public report or guide.",
+      "Write what it says in two sentences, in your own words.",
+      "Note how you would test it in your own content."
+     ],
+     "checkpoint": [
+      "A source is chosen and summarised in two sentences."
+     ],
+     "hint": "Product-agnostic: the same steps work with Microsoft, Google, Amazon or any other product. SAP is only the worked example.",
+     "reflection": false
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "aff": "I share what I know with honesty, warmth and care for the listener.",
+  "vis": "See someone reading your story and thinking, this is exactly what I needed.",
+  "gra": "I am thankful for every teacher and listener who shaped my voice.",
+  "int": "Today I will write down one true story from my work."
+ },
+ "tagline": "Story. Shape. Share.",
+ "front": {
+  "letter": {
+   "title": "A note from the Founder",
+   "paras": [
+    "Dear Learner,",
+    "Long before there were books, a village's memory lived in its storytellers. The old woman who knew when the rains would come, the boatman who knew where the river turned, the elder who knew what happened to those who broke their word: all of it was carried in tales told by firelight. Children did not forget those tales, because a tale is knowledge that has learned to walk.",
+    "You carry such knowledge too. It is in the hard week you survived, the mistake that taught you, the small way of working you discovered by accident. Left in your head, it dies with your memory. Told as a story, it travels to people you will never meet and helps them on a day you will never know about.",
+    "The Media and Content Lab calls this craft Share. This Share Storybook is a companion for it. We are not building a media platform here. We study how stories are found, shaped and published, and SAP and enterprise topics are our worked example. The method is product-agnostic, principle-oriented and evergreen, so it serves any channel Microsoft, Google, Amazon or the next platform provides. We revise it every six months.",
+    "This is what we mean by Architecting Experiences for a Better World: a reader who feels, for a moment, that someone understood them, and a creator who discovers that their own experience was worth sharing all along.",
+    "Begin with the person. Find the turn. Write the hook. Be specific and be true. And share what you know, for it is only half yours.",
+    "With gratitude, and faith in you,"
+   ],
+   "name": "Dr. Niladri Bihari Nayak",
+   "role": "Founder and Enterprise Architect, SuccessLabs Academy",
+   "photo": "founder.png"
+  },
+  "maximize": {
+   "title": "How to get the most from this book",
+   "intro": "This is a working book, not a reading book. These eight habits will return the most for the time you give it.",
+   "items": [
+    [
+     "Set your intent first",
+     "Complete the \"This Book Belongs To\" page before anything else. A goal written in your own hand pulls you forward."
+    ],
+    [
+     "Open with the daily practice",
+     "Say your affirmation, visualization, gratitude and intent aloud. It takes one minute and sets the tone for the work."
+    ],
+    [
+     "Follow the rhythm: Story, Shape, Share",
+     "Find the story. Shape it. Share it on a steady rhythm."
+    ],
+    [
+     "Take one lab at a time",
+     "Finish the checkpoint before you move on. Small, complete steps beat long, rushed ones."
+    ],
+    [
+     "Work on one real story",
+     "Use the same story through the Story method, so each lab builds on the last."
+    ],
+    [
+     "Write on paper first",
+     "A pen and a blank page show the gaps faster than any tool. Move to software once the idea is clear."
+    ],
+    [
+     "Read it aloud",
+     "A story that sounds wrong aloud will read wrong on the page."
+    ],
+    [
+     "Share your drafts",
+     "Show your canvas and calendar to a colleague. Teaching it once makes it yours."
+    ]
+   ]
+  },
+  "personal": {
+   "title": "This book belongs to",
+   "intro": "Take three slow breaths and settle. What you write on this page is a promise to yourself. Write it with a calm mind and an open heart.",
+   "fields": [
+    [
+     "Name",
+     "",
+     1
+    ],
+    [
+     "Address",
+     "",
+     2
+    ],
+    [
+     "My goal",
+     "What do I wish to become or achieve by the end of this book?",
+     2
+    ],
+    [
+     "My affirmation",
+     "Write it in the present tense: \"I am...\"",
+     1
+    ],
+    [
+     "My visualization",
+     "See it as already done. Where are you, what do you see, how do you feel?",
+     2
+    ],
+    [
+     "My gratitude",
+     "I am thankful for...",
+     1
+    ],
+    [
+     "My intention",
+     "With a calm mind, I intend to...",
+     2
+    ],
+    [
+     "Date and signature",
+     "",
+     1
+    ]
+   ],
+   "close": "May your effort be steady and your heart at peace."
+  }
+ },
+ "back": {
+  "tag": "ARCHITECTING EXPERIENCES FOR A BETTER WORLD",
+  "mission": [
+   "Genuine",
+   "Generous",
+   "Memorable"
+  ],
+  "quote": "A story is knowledge that has learned to walk.",
+  "quote_by": "Media and Content Lab",
+  "fields": [
+   "Name",
+   "Phone",
+   "Address",
+   ""
+  ],
+  "site": "successlabsacademy.com"
+ },
+ "quotes": [
+  "A story is knowledge wearing a face.",
+  "People forget facts and remember how you made them feel.",
+  "Information informs; a story invites.",
+  "Begin with the person, not the point.",
+  "A hook is a promise made in one breath.",
+  "Say the surprising thing first.",
+  "Every good story has something at stake.",
+  "Conflict is the reason anyone keeps reading.",
+  "Resolve what you opened, or the reader leaves unsettled.",
+  "Know who you are speaking to before you speak.",
+  "One audience, one promise, one story.",
+  "Write as you would talk to a friend who is short on time.",
+  "Your voice is the one thing no one else can copy.",
+  "Consistency is how a voice becomes a brand.",
+  "A post is a small story with a big job.",
+  "A carousel is a story you can swipe.",
+  "A reel is a hook, a turn and a payoff in thirty seconds.",
+  "Long articles earn trust; short posts earn attention.",
+  "The same story can wear five formats.",
+  "Repurpose before you create more.",
+  "Distribution is half of the work.",
+  "A story told once is a seed; told in five places it is a garden.",
+  "Publish on a rhythm your life can keep.",
+  "A calendar turns good intentions into published work.",
+  "Batch your creating and spread your sharing.",
+  "Measure what people did, not just what they liked.",
+  "Saves and replies tell you more than views.",
+  "Review what worked and make more of it.",
+  "The best content answers a question someone is already asking.",
+  "Teach what you learned yesterday.",
+  "Share the failure along with the lesson.",
+  "Specifics are the soul of a story.",
+  "A name, a place and a number make a sentence true.",
+  "Cut every line that does not serve the hook or the payoff.",
+  "Edit twice: once for sense, once for rhythm.",
+  "A caption is a doorway; keep it open.",
+  "The first line decides who reads the second.",
+  "Show the process and people will trust the result.",
+  "Generosity is the best marketing.",
+  "Never trade truth for reach.",
+  "Trust is built in the posts nobody went viral on.",
+  "Patient creators outlast loud ones.",
+  "Behind every good story is a listener the writer remembers.",
+  "Let the audience see themselves in the story.",
+  "A founder's story is not about the founder.",
+  "A patient's story is not a script.",
+  "Clarity is the kindest tone for money.",
+  "Make the technical feel human and the human feel clear.",
+  "A launch is a story with a date.",
+  "Brands are the stories others tell about you.",
+  "Study the great storytellers; then tell your own.",
+  "A hook bank is a creator's pantry.",
+  "Write more than you post, and post more than you fear.",
+  "Draft with abandon; edit with care.",
+  "Share what you know before you think it is perfect.",
+  "A good story ends with an action.",
+  "Ask for one thing at the end.",
+  "People share what makes them look wise or feel seen.",
+  "A story well told keeps working after you stop talking.",
+  "Tell the truth so well that people want to repeat it."
+ ],
+ "shlokas": [
+  [
+   "अपूर्वः कोऽपि कोशोऽयं विद्यते तव भारति",
+   "apūrvaḥ ko'pi kośo'yaṃ vidyate tava bhārati",
+   "O Goddess of speech, yours is a wondrous treasury.",
+   "Subhashita"
+  ],
+  [
+   "व्ययतो वृद्धिमायाति क्षयमायाति सञ्चयात्",
+   "vyayato vṛddhim āyāti kṣayam āyāti sañcayāt",
+   "It grows by spending and wastes by hoarding.",
+   "Subhashita"
+  ],
+  [
+   "दानानामपि सर्वेषां विद्यादानं विशिष्यते",
+   "dānānām api sarveṣāṃ vidyā-dānaṃ viśiṣyate",
+   "Of all gifts, the gift of knowledge is the finest.",
+   "Subhashita"
+  ],
+  [
+   "दातव्यमिति यद्दानं दीयतेऽनुपकारिणे",
+   "dātavyam iti yad dānaṃ dīyate 'nupakāriṇe",
+   "A gift given as a duty, without expecting return.",
+   "Bhagavad Gita 17.20"
+  ],
+  [
+   "सत्यं शिवं सुन्दरम्",
+   "satyaṃ śivaṃ sundaram",
+   "Truth, goodness, beauty.",
+   "Traditional"
+  ],
+  [
+   "वचः सत्यं मनः शुद्धम्",
+   "vacaḥ satyaṃ manaḥ śuddham",
+   "Truthful speech, a pure mind.",
+   "Subhashita, to be verified"
+  ],
+  [
+   "कथायां हि मनःप्रीतिः",
+   "kathāyāṃ hi manaḥ-prītiḥ",
+   "The mind delights in a story.",
+   "Subhashita, to be verified"
+  ],
+  [
+   "ज्ञानदानं महादानम्",
+   "jñāna-dānaṃ mahā-dānam",
+   "The gift of knowledge is the great gift.",
+   "Subhashita, to be verified"
+  ],
+  [
+   "शब्दो हि ब्रह्म",
+   "śabdo hi brahma",
+   "The word itself is sacred.",
+   "Traditional, to be verified"
+  ],
+  [
+   "वाक्पुष्पैर्नार्चयेद्देवं",
+   "vāk-puṣpair nārcayed devaṃ",
+   "Honour with the flowers of speech.",
+   "Subhashita, to be verified"
+  ]
+ ]
+}
