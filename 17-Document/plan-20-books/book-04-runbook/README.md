@@ -14,3 +14,10 @@ Operations Optimization Lab (OOL). Edition 1H.2027, revised every 6 months. Abou
 - Gartner: *Market Guide for Digital Adoption Platforms*, latest seen 31 Aug 2026 (earlier: 3 Sep 2025, 17 Sep 2024). Check for a newer edition. The Gartner Peer Insights DAP page (checked Dec 2026) lists WalkMe and Whatfix and does not list SAP Enable Now.
 - SAP: SAP's product page says SAP Enable Now transitions to WalkMe. The final release (2503) and end of mainstream maintenance (30 Nov 2030, SAP Notes 3588576 and 52505) come from supplied notes and a partner article; confirm against SAP Notes.
 - Sanskrit shlokas, quotes and benchmark names.
+
+## Verify before print
+- SAP Enable Now 2503 as final release and mainstream maintenance to 30 Nov 2030 come from the author's notes and a partner article; confirm in SAP Notes 3588576 and 52505.
+- The two-Producer-installs-per-500-users rule and the default Imported/Learner behaviour come from older (1902/1908) documentation; confirm for your version.
+- Gartner Market Guide for Digital Adoption Platforms: latest seen dated 31 Aug 2026; check for a newer edition.
+- Quotes and shlokas carried over from the master; verify before print.
+- The .docx and .pptx in this folder are the older edition and are not updated.
