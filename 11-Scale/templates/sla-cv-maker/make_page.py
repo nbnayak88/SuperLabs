@@ -130,6 +130,16 @@ if os.environ.get('CV_TAGS') in ('rcm','sr'):   # Recruiting Management / Market
         TAGS[0] = ('rcm', r'smartrecruiters|\bATS\b|applicant-tracking|recruiting|requisition|candidate|offer|recruiter|pipeline|hiring')
         TAGS[1] = ('rmk', r'career[- ]site|talent communit|talent pool|campaign|employer-brand|nurtur|source-of-hire|landing')
         LABEL.update({'rcm':'SmartRecruiters & Recruiting','rmk':'Career sites & talent pools'})
+if os.environ.get('CV_TAGS') == 'lcnc':   # Low-code / no-code platforms (Appian, SAP Build)
+    TAGS = [
+     ('lc',   r'low-code|no-code|appian|sap build|citizen|platform-based|process automation|workflow|forms|approval'),
+     ('ext',  r'extension|\bBTP\b|clean.core|side-by-side|api|build-versus|fit-gap|reuse|pattern'),
+     ('int',  r'integration|web services|idoc|odata|rest|middleware|interface|connectivity'),
+     ('ec',   r'\bEC\b|employee central|successfactors|onboarding|recruiting|payroll|\bECP\b|learning|succession'),
+     ('gov',  r'governance|standards|design authority|assurance|decommission|review board|intake'),
+     ('arch', r'architect|roadmap|leanix|aris|signavio|alfabet|s/4|togaf|enterprise|target-state'),
+    ]
+    LABEL = {'lc':'Low-Code / No-Code','ext':'Extension & Clean Core','int':'Integration','ec':'SuccessFactors & Payroll','gov':'Governance & Standards','arch':'Enterprise Architecture'}
 def tags(t):
     tl = t
     out = [k for k,rx in TAGS if re.search(rx, tl, flags=re.I)]
@@ -276,6 +286,19 @@ def pcard(sec,where,title,pts):
 
 # ---- topic-themed engagement cards (dwp / ex / wfm): reframe SF-module engagements around the target topic
 _TH = {
+ 'lcnc': dict(
+   title='Low-code/no-code and extension design for {ind}',
+   keep=(0,1,11),
+   bullets=['Assessed low-code/no-code options (Appian, SAP Build) to extend {sys} for {ind}, with a build-versus-configure rationale',
+     'Mapped approval, form and case-handling processes of {ind} as candidates for workflow automation',
+     'Defined extension patterns across Employee Central, SAP BTP and platform-based apps to keep the core clean',
+     'Designed API-first integration between {sys}, Employee Central and the low-code platform, with error handling and monitoring',
+     'Specified role-based access, data privacy and audit controls for automated workflows',
+     'Set governance for citizen development: intake, review, reuse and ownership between HR and IT',
+     'Scored platform options on fit, security, integration, licensing and total cost of ownership',
+     'Ran fit-gap workshops and recorded decisions for the design authority',
+     'Planned adoption with role-based training, communications and usage tracking for {ind}',
+     'Documented the design and handed over support guidance to delivery teams']),
  'dwp': dict(
    title='SAP Build Work Zone digital workplace design for {ind}',
    keep=(0,1,11),
@@ -361,7 +384,9 @@ FIRMS = [
 ]
 
 # ---- topic-themed firm cards: keep every real bullet, lead with the ones closest to the topic
-_FT = {'dwp': (r'portal|ESS|MSS|launchpad|WebMo|self.service|TREX|search|SAP Build|low-code|integration|identity|BTP|ServiceNow|document',
+_FT = {'lcnc': (r'low-code|Appian|SAP Build|RPA|ServiceNow|integration|BTP|document|workflow|self.service|portal|ESS|MSS|roadmap|architecture',
+               'Process, self-service and platform foundations'),
+       'dwp': (r'portal|ESS|MSS|launchpad|WebMo|self.service|TREX|search|SAP Build|low-code|integration|identity|BTP|ServiceNow|document',
                'Self-service portal and workplace foundations'),
        'ex':  (r'survey|engagement|feedback|learning|training|trained|analytics|People Analytics|onboarding|process improvement',
                'Employee listening and experience foundations'),
