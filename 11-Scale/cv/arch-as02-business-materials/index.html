@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Niladri Bihari Nayak — Lead Enterprise Architect, Business Architecture: Materials</title>
+<meta name="description" content="Interactive CV: Lead Enterprise Architect, Business Architecture: Materials. Filter the experience by focus area.">
+<meta property="og:title" content="Dr. Niladri Bihari Nayak — Lead Enterprise Architect, Business Architecture: Materials">
+<meta property="og:description" content="Interactive CV — filter by focus area, search, print to PDF.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0c1238; --navy-2:#161d52; --mint:#a3e635; --mint-d:#15803d; --grad:linear-gradient(90deg,#a3e635,#4ade80 45%,#16a34a); --grad-d:linear-gradient(90deg,#65a30d,#16a34a 55%,#047857);
+  --bg:#f5f7fb; --surface:#ffffff; --ink:#131936; --muted:#4b5373; --line:#dfe3ee;
+  --chip:#eef1f8; --chip-on:#14532d; --chip-on-ink:#ffffff; --mark:#e8f8d4;
+  --shadow:0 1px 2px rgba(12,18,56,.06),0 8px 24px rgba(12,18,56,.06);
+  --radius:14px; --maxw:1040px;
+}
+:root[data-theme="dark"]{
+  --bg:#080c26; --surface:#10173f; --ink:#e8ecff; --muted:#aab2d6; --line:#252d63;
+  --chip:#1a2255; --chip-on:#a3e635; --chip-on-ink:#08122b; --mark:#1f3a14;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#080c26; --surface:#10173f; --ink:#e8ecff; --muted:#aab2d6; --line:#252d63;
+    --chip:#1a2255; --chip-on:#a3e635; --chip-on-ink:#08122b; --mark:#1f3a14;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Comfortaa,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:14px;height:56px}
+.brand{font-weight:700;letter-spacing:.2px;white-space:nowrap}
+.brand{display:flex;flex-direction:column;line-height:1.15}
+.brand b{font-size:16px;background:var(--grad-d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{font-size:11.5px;font-weight:500;color:var(--muted);letter-spacing:.1px}
+:root[data-theme="dark"] .brand b{background-image:var(--grad)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .brand b{background-image:var(--grad)}}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{text-decoration:none;font-size:14px;color:var(--muted);padding:6px 10px;border-radius:8px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--chip);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 12px;cursor:pointer}
+.btn:hover{border-color:var(--mint-d)}
+.btn.dl{text-decoration:none;display:inline-block}
+.dlrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 0}.dlrow span{font-size:14px;opacity:.85}
+.dlbtn{background:linear-gradient(90deg,#9be52a,#1f9d55);color:#06210f;font-weight:700;text-decoration:none;border-radius:10px;padding:9px 16px;font-size:14px}
+.dlbtn:hover{filter:brightness(1.08)}
+.btn:focus-visible,.chip:focus-visible,summary:focus-visible,.path a:focus-visible,input:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+/* hero */
+.hero{background:radial-gradient(1200px 400px at 85% -10%,rgba(132,204,22,.38),transparent 60%),linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;padding:56px 0 40px}
+.hero h1{margin:0;font-size:clamp(32px,5vw,52px);line-height:1.1;letter-spacing:-.5px}
+.hero .hero-role{margin:12px 0 4px;font-size:clamp(14px,2.1vw,21px);font-weight:700;white-space:nowrap;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{margin:2px 0 0;font-size:15px;font-style:italic;color:#d9f99d}
+.hero .sub{margin:0;color:#cdd3f5;font-size:15px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badges span{border:1px solid rgba(255,255,255,.28);padding:3px 12px;border-radius:99px;font-size:13px;color:#e9ecff}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:30px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px 14px 12px}
+.stat b{display:block;font-size:26px;line-height:1.1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{display:block;margin-top:4px;font-size:12.5px;color:#cdd3f5;line-height:1.35}
+/* controls */
+.controls{margin:-22px auto 0;position:relative;z-index:5}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+.panel h2{margin:0 0 4px;font-size:15px}
+.panel p.hint{margin:0 0 12px;font-size:13.5px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--chip);color:var(--ink);padding:6px 12px;border-radius:99px;cursor:pointer}
+.chip i{font-style:normal;opacity:.7;margin-left:4px;font-size:12px}
+.chip[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-ink);border-color:var(--chip-on)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.search{flex:1;min-width:220px;position:relative}
+.search input{width:100%;font:inherit;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.count{font-size:13.5px;color:var(--muted)}
+/* sections */
+section{padding:34px 0 6px}
+section>.wrap>h2{font-size:22px;margin:0 0 14px;letter-spacing:-.2px;display:flex;align-items:center;gap:10px}
+section>.wrap>h2:before{content:"";width:8px;height:22px;border-radius:3px;background:linear-gradient(180deg,#a3e635,#15803d)}
+.list{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.list li{position:relative;padding:10px 14px 10px 34px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.list li:before{content:"";position:absolute;left:14px;top:18px;width:7px;height:7px;border-radius:50%;background:var(--mint-d)}
+.list strong{background:linear-gradient(transparent 62%,var(--mark) 0)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 6px;font-size:16px;color:var(--mint-d)}
+:root[data-theme="dark"] .card h3{color:var(--mint)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .card h3{color:var(--mint)}}
+.card p{margin:0;font-size:14.5px;color:var(--muted)}
+/* path */
+.path{list-style:none;margin:0 0 18px;padding:0;display:flex;gap:8px;overflow-x:auto}
+.path li{flex:1;min-width:140px;position:relative}
+.path a{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.path a b{display:block;font-size:14px}
+.path a span{font-size:12.5px;color:var(--muted)}
+.path a:hover,.path a.on{border-color:var(--mint-d);box-shadow:var(--shadow)}
+/* roles */
+.role{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;box-shadow:var(--shadow)}
+.role summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.role summary::-webkit-details-marker{display:none}
+.role summary:after{content:"▾";margin-left:auto;color:var(--muted);transition:transform .2s}
+.role:not([open]) summary:after{transform:rotate(-90deg)}
+.role-title{font-size:17px;font-weight:700}
+.role-meta{font-size:14px;color:var(--muted)}
+.role-meta .dot{margin:0 6px}
+.role .list{padding:0 14px 14px}
+.empty{margin:0;padding:0 16px 14px;color:var(--muted);font-size:14px}
+.is-hidden{display:none!important}
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.pcard{background:var(--surface);border:1px solid var(--line);border-top:4px solid transparent;border-image:var(--grad) 1;border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.pcard h3{margin:8px 0 6px;font-size:16.5px}
+.sector{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;padding:3px 10px;border-radius:99px;background:var(--grad);color:#08210f}
+.pcard .where{font-size:13px;color:var(--muted);margin:0 0 6px}
+.pcard ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.pcard li{margin:3px 0}
+/* credentials */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cols .card h3{color:var(--ink)}
+.chips-static{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chip-static{background:var(--chip);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13.5px}
+.plain{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
+footer{margin:44px 0 60px;color:var(--muted);font-size:14px}
+footer .wrap{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+@media (max-width:860px){
+  .stats{grid-template-columns:repeat(2,1fr)} .grid,.cols{grid-template-columns:1fr}
+  nav,.brand small{display:none} .hero .hero-role{white-space:normal} .proj{grid-template-columns:1fr} .hero{padding:40px 0 34px} .stat:last-child{grid-column:span 2}
+}
+@media (max-width:700px){ .tools .btn.dl{display:none} }
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} .role summary:after{transition:none}}
+@media print{
+  .proj{grid-template-columns:1fr 1fr} .pcard{break-inside:avoid}
+  .bar,.controls,.path,.tools{display:none!important}
+  body{background:#fff;color:#000;font-size:11px}
+  .hero{background:#0c1238!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:20px 0}
+  .is-hidden{display:revert!important} .role{box-shadow:none;break-inside:avoid-page}
+  .role>.list,.role .empty{display:grid} details:not([open])>*:not(summary){display:block}
+  section{padding:14px 0 0} .card{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <div class="brand"><b>Dr. Niladri Bihari Nayak</b><small>Architecting Experiences for a Better World</small></div>
+  <nav aria-label="Sections">
+    <a href="#summary">Summary</a><a href="#competencies">Focus areas</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#firms">Firms</a><a href="#credentials">Credentials</a>
+  </nav>
+  <div class="tools">
+    <button class="btn" id="theme" type="button" aria-label="Toggle dark mode">Theme</button>
+    <a class="btn dl" href="Niladri_Nayak_ARCH_AS02_Business_Materials_CV.docx" download>Word</a><a class="btn dl" href="Niladri_Nayak_ARCH_AS02_Business_Materials_CV.pdf" download>PDF</a><a class="btn dl" href="Niladri_Nayak_ARCH_AS02_Business_Materials_CV.pptx" download>PPT</a><button class="btn" id="print" type="button">Print</button>
+  </div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>Dr. Niladri Bihari Nayak</h1>
+  <p class="hero-role">Lead Enterprise Architect, Business Architecture: Materials</p>
+  <p class="tagline">Architecting Experiences for a Better World</p>
+  <p class="sub">South Gurugram, India · SuccessLabs Academy</p>
+  <div class="badges"><span>Business architect</span><span>Materials sector</span><span>Business Capability Maps · Value Streams · SAP Signavio</span><span>TOGAF certified</span><span>8× SAP SuccessFactors certified</span></div>
+  <div class="dlrow"><span>Download this CV</span><a class="dlbtn" href="Niladri_Nayak_ARCH_AS02_Business_Materials_CV.docx" download>Word (.docx)</a><a class="dlbtn" href="Niladri_Nayak_ARCH_AS02_Business_Materials_CV.pdf" download>PDF</a><a class="dlbtn" href="Niladri_Nayak_ARCH_AS02_Business_Materials_CV.pptx" download>PowerPoint (.pptx)</a></div>
+  <div class="stats"><div class="stat"><b>18+</b><span>years in enterprise solution delivery & architecture</span></div>
+<div class="stat"><b>8×</b><span>SAP SuccessFactors certifications</span></div>
+<div class="stat"><b>80+</b><span>integrated applications governed</span></div>
+<div class="stat"><b>20,000+</b><span>employees in payroll environments</span></div>
+<div class="stat"><b>2,000+</b><span>training hours delivered</span></div></div>
+</div></div>
+
+<div class="wrap controls"><div class="panel">
+  <h2>Explore by focus</h2>
+  <p class="hint">Pick a focus area to show only the highlights that match. Search narrows it further.</p>
+  <div class="chips" role="group" aria-label="Focus filter"><button class="chip" data-filter="all" aria-pressed="true">All <i>45</i></button><button class="chip" data-filter="foc" aria-pressed="false">Business Architecture <i>11</i></button><button class="chip" data-filter="sec" aria-pressed="false">Materials <i>13</i></button><button class="chip" data-filter="int" aria-pressed="false">Integration <i>17</i></button><button class="chip" data-filter="ec" aria-pressed="false">SuccessFactors & Payroll <i>24</i></button><button class="chip" data-filter="gov" aria-pressed="false">Governance & Standards <i>10</i></button><button class="chip" data-filter="arch" aria-pressed="false">Enterprise Architecture <i>21</i></button></div>
+  <div class="row">
+    <div class="search"><input id="q" type="search" placeholder="Search the CV, e.g. workflow, S/4, training" aria-label="Search the CV"></div>
+    <button class="btn" id="expand" type="button">Expand all</button>
+    <button class="btn" id="collapse" type="button">Collapse all</button>
+    <span class="count" id="count" role="status" aria-live="polite">Showing all 45 highlights</span>
+  </div>
+</div></div>
+
+<section id="summary"><div class="wrap"><h2>Professional summary</h2>
+<ul class="list"><li class="item " data-tags="ec arch"><strong>18+ years'</strong> experience (including pre-career project and internship work) as an SAP SuccessFactors and Enterprise Solution Architect, designing and delivering global HR and payroll solutions for Fortune 500 clients.</li><li class="item " data-tags="foc sec ec arch"><strong>Business architect for Materials:</strong> designs business capability and value-stream modelling; operating-model and organisation design; and process architecture and process ownership for Materials with <strong>Business Capability Maps</strong>, <strong>Value Streams</strong> and <strong>SAP Signavio</strong>, grounded in mining, metals and chemicals production and integrated with SuccessFactors, payroll and S/4 HANA.</li><li class="item " data-tags="sec ec arch"><strong>Materials experience:</strong> SAP SuccessFactors, payroll and architecture work for steel, advanced-materials and chemicals clients across India and the USA, so designs reflect the sector's workforce and compliance realities.</li><li class="item " data-tags="sec int gov arch"><strong>Enterprise architecture lens:</strong> design authority, target-state roadmaps, integration architecture, standards and governance using <strong>TOGAF</strong> and EA tooling (SAP LeanIX, ARIS, Signavio) applied to Materials platforms; mentors delivery and citizen-developer teams.</li><li class="item " data-tags="int ec arch">Deep SAP expertise in Employee Central Payroll (US, Canada, EMEA, APAC), Time, Recruiting, Onboarding, Learning and Talent modules (Succession Management, Career Development Planning), with S/4 HANA HCM migration and integration experience.</li><li class="item " data-tags="">Adept at translating complex business needs into scalable, compliant designs and guiding teams through implementation, testing, adoption and support in agile delivery.</li></ul></div></section>
+
+<section id="competencies"><div class="wrap"><h2>Focus areas &amp; core competencies</h2>
+<div class="grid"><article class="card item" data-tags="foc sec arch"><h3>Business Architecture</h3><p>Business Capability Maps, Value Streams, SAP Signavio; business capability and value-stream modelling for mining, metals and chemicals production; operating-model and organisation design aligned to environmental and process-safety compliance; process architecture and process ownership across plant, batch and process manufacturing; business-case and benefit mapping for plant, batch and materials data; demand management and initiative prioritisation covering supply to industrial and consumer customers; capability-to-application traceability with materials traceability and sustainability reporting controls</p></article><article class="card item" data-tags="sec"><h3>Materials context</h3><p>mining, metals and chemicals production; plant, batch and process manufacturing; supply to industrial and consumer customers; compliance with environmental and process-safety compliance and materials traceability and sustainability reporting</p></article><article class="card item" data-tags="foc sec int"><h3>Integration with HR and ERP</h3><p>business capabilities and value streams traced to the applications and data that support them, for plant-based and shift workforces with strict safety training, using Web Services, IDocs, REST/OData APIs and SAP Integration Suite</p></article><article class="card item" data-tags="int gov arch"><h3>Extension and Clean-Core Architecture</h3><p>SAP BTP extensions, side-by-side vs in-app decisions, reusable components, API-first design, governance of citizen development</p></article><article class="card item" data-tags="gov arch"><h3>Enterprise and Solution Architecture</h3><p>TOGAF, design authority, target-state roadmaps, EA tooling (SAP LeanIX, ARIS, Signavio), technology assurance, standards and decommissioning of legacy HR systems</p></article><article class="card item" data-tags="int ec arch"><h3>Integration Architecture</h3><p>Web Services, IDocs, REST/OData APIs, P2P integration, delustering, ERP integration, ADP and EC Payroll integration, 80+ integrated applications</p></article><article class="card item" data-tags="ec"><h3>SAP SuccessFactors</h3><p>Employee Central, EC Payroll (US, Canada, EMEA, APAC), Onboarding 2.0, Succession, Career Development Planning, Compensation, Recruiting, Learning; SAP HCM (PA, OM, Time, Payroll)</p></article><article class="card item" data-tags="int"><h3>Delivery and Change</h3><p>Agile, Lean, Design Thinking, unit/regression/integration testing, data migration, change management, stakeholder engagement and training</p></article></div>
+<ul class="list"></ul></div></section>
+
+<section id="experience"><div class="wrap"><h2>Professional experience</h2>
+<ol class="path" aria-label="Career path, oldest to newest"><li><a href="#role-4" data-role="role-4"><b>Wipro</b><span>2010 – 2012 (preceded by project and internship work)</span></a></li>
+<li><a href="#role-3" data-role="role-3"><b>PwC</b><span>2013 – 2014</span></a></li>
+<li><a href="#role-2" data-role="role-2"><b>Deloitte</b><span>2014 – 2021</span></a></li>
+<li><a href="#role-1" data-role="role-1"><b>KPMG</b><span>May 2021 – Sep 2023</span></a></li>
+<li><a href="#role-0" data-role="role-0"><b>Independent</b><span>Sep 2023 – Present</span></a></li></ol>
+<details class="role" id="role-0" open><summary><span class="role-title">Independent Solution Architect</span><span class="role-meta"><b>Independent</b><span class="dot">·</span>Sep 2023 – Present</span></summary><ul class="list"><li class="item " data-tags="sec int ec arch">Delivered SAP SuccessFactors and payroll solutions for steel, advanced-materials and chemicals clients across India and the USA, and architected the surrounding landscape and integrations.</li>
+<li class="item " data-tags="foc sec gov arch">Architected <strong>Business Architecture for Materials</strong>: business capability and value-stream modelling for mining, metals and chemicals production, operating-model and organisation design aligned to environmental and process-safety compliance and process architecture and process ownership across plant, batch and process manufacturing, with target-state roadmap, build-versus-buy decisions and governance.</li>
+<li class="item " data-tags="foc sec int ec arch">Defined reference architecture on <strong>Business Capability Maps</strong> and <strong>Value Streams</strong> covering business-case and benefit mapping for plant, batch and materials data and demand management and initiative prioritisation covering supply to industrial and consumer customers, with API-first integration to SuccessFactors, payroll and S/4 HANA.</li>
+<li class="item " data-tags="foc sec gov">Set <strong>design authority and standards</strong> for capability-to-application traceability with materials traceability and sustainability reporting controls: decision records, review checkpoints and mentoring of delivery teams.</li>
+<li class="item " data-tags="foc sec int">Advised on business capabilities and value streams traced to the applications and data that support them, including data ownership, interface contracts and reconciliation for plant-based and shift workforces with strict safety training.</li>
+<li class="item " data-tags="ec arch">Led SAP SuccessFactors Onboarding 2.0, Succession Planning, Career Development Planning, EC Payroll and SAP LeanIX implementations for multinational clients.</li>
+<li class="item " data-tags="int ec arch">Designed and delivered system architecture, configuration, and integrations (P2P, delustering) for complex payroll environments (20,000+ employees).</li>
+<li class="item " data-tags="int ec">Utilized integration technologies (Web Services, IDocs, APIs) to enable seamless connectivity across HR and payroll systems.</li>
+<li class="item " data-tags="int">Conducted unit, regression, and integration testing, resolving configuration and business issues hands-on.</li>
+<li class="item " data-tags="ec">Delivered 2000+ hours of training and developed 30+ award-winning SAP SuccessFactors courses in multiple modules for global teams.</li></ul><p class="empty" hidden>No highlights for this focus in this role.</p></details><details class="role" id="role-1" open><summary><span class="role-title">Enterprise Architect – HR Platforms</span><span class="role-meta"><b>KPMG Global Services</b><span class="dot">·</span>May 2021 – Sep 2023</span></summary><ul class="list"><li class="item " data-tags="foc int gov arch">Aligned the <strong>Business Architecture</strong> with the HR platform roadmap: capability map, application portfolio and integration standards in SAP LeanIX and ARIS, with Business Capability Maps as a reference element.</li>
+<li class="item " data-tags="foc sec int ec arch">Assessed business capability and value-stream modelling for mining, metals and chemicals production and operating-model and organisation design aligned to environmental and process-safety compliance options (build, buy or extend) against Employee Central and S/4 HANA integration, security and total cost.</li>
+<li class="item " data-tags="ec gov arch">Designed and reviewed HR tech roadmaps with SAP SuccessFactors Employee Central as the core HRIS, leading change management and data migration for 80+ integrated applications.</li>
+<li class="item " data-tags="ec gov arch">Managed enterprise architecture tools (Alphabet, SAP LeanIX, ARIS, Signavio) for process modeling and data governance, with Payroll and Talent modules focus.</li>
+<li class="item " data-tags="int ec arch">Oversaw ECC to S/4 HANA migration for Core HR and ADP / EC Payroll integration, ensuring robust integration and risk management.</li>
+<li class="item " data-tags="gov">Facilitated technology assurance, standards enforcement, and decommissioning of legacy HR systems.</li>
+<li class="item " data-tags="gov">Partnered with HR, IT security and business owners on <strong>platform governance</strong>: intake, fit-gap and build-versus-configure review, and decommissioning of redundant HR tools.</li></ul><p class="empty" hidden>No highlights for this focus in this role.</p></details><details class="role" id="role-2" open><summary><span class="role-title">Senior Consultant – SAP SuccessFactors</span><span class="role-meta"><b>Deloitte</b><span class="dot">·</span>2014 – 2021</span></summary><ul class="list"><li class="item " data-tags="foc sec ec arch">Mapped processes, data flows and requirements for operating-model and organisation design aligned to environmental and process-safety compliance and process architecture and process ownership across plant, batch and process manufacturing in design workshops, linking SuccessFactors, payroll and ERP touchpoints.</li>
+<li class="item " data-tags="foc int">Contributed to vendor and platform evaluation for Business Capability Maps and comparable products, scoring fit, integration effort and cost.</li>
+<li class="item " data-tags="ec">Delivered end-to-end SAP SuccessFactors solutions (EC, ECP, Learning, Onboarding, Recruiting) for global clients, including discovery/design workshops and agile delivery.</li>
+<li class="item " data-tags="">Led HR process design, vendor selection and operating model enhancements using design thinking and evidence-based HR, the process foundation for workflow automation.</li>
+<li class="item " data-tags="ec">Configured and tested payroll, time, and HR modules, ensuring compliance with US, Canada, and global legal requirements.</li>
+<li class="item " data-tags="">Provided subject matter expertise and training to business users, driving successful adoption of new HR technologies.</li>
+<li class="item " data-tags="int ec">Designed integrations and data flows between SuccessFactors, payroll and ERP landscapes, and documented solution designs, configuration guides and test evidence.</li></ul><p class="empty" hidden>No highlights for this focus in this role.</p></details><details class="role" id="role-3" open><summary><span class="role-title">Consultant – SAP HCM</span><span class="role-meta"><b>PwC</b><span class="dot">·</span>2013 – 2014</span></summary><ul class="list"><li class="item " data-tags="ec">Managed requirements, configuration, and rollout of SAP Payroll, ESS/MSS, and Time Management for Indian and global clients.</li>
+<li class="item " data-tags="ec">Conducted functional testing and supported payroll implementations, ensuring timely issue resolution.</li>
+<li class="item " data-tags="ec">Documented business requirements and process designs for payroll, ESS/MSS self-service and time workflows.</li></ul><p class="empty" hidden>No highlights for this focus in this role.</p></details><details class="role" id="role-4" open><summary><span class="role-title">Associate Consultant – SAP HCM</span><span class="role-meta"><b>Wipro</b><span class="dot">·</span>2010 – 2012 (preceded by project and internship work)</span></summary><ul class="list"><li class="item " data-tags="ec">Implemented and supported SAP Core HCM (OM, PA, Time, Payroll) for US/UK clients.</li>
+<li class="item " data-tags="">Prepared test cases, functional specs, and user manuals; maintained HR master data integrity.</li>
+<li class="item " data-tags="">Translated business process requirements into functional specifications and tested configurations end to end with offshore and onsite teams.</li>
+<li class="item " data-tags="arch">Supported production issue resolution and user training, building the delivery discipline later applied to architecture and platform work.</li></ul><p class="empty" hidden>No highlights for this focus in this role.</p></details>
+<p class="hint" style="color:var(--muted);font-size:13.5px">Client names are omitted on this public page.</p></div></section>
+
+<section id="projects"><div class="wrap"><h2>Selected engagements by sector</h2>
+<p class="hint" style="color:var(--muted);font-size:13.5px;margin:-4px 0 14px">Client names are withheld; engagements are labelled by sector and region.</p>
+<div class="proj"><article class="pcard"><span class="sector">Leading utility</span><h3>Enterprise architecture for a national-scale utility</h3><p class="where">Middle East · Remote / hybrid</p><ul><li>Architected target-state solutions aligned to the utility&#x27;s business and digital strategy</li><li>Decomposed and optimised end-to-end business processes across the utility value chain</li><li>Governed domain architecture and architecture standards across a large application landscape</li><li>Modelled the application portfolio in LeanIX and rationalised overlapping applications</li><li>Led the demand-management track to prioritise and route digital initiatives</li><li>Drove value realisation by tracking benefits against approved business cases</li><li>Orchestrated RFI, RFP and RFQ processes with full transparency and compliance</li><li>Evaluated vendor proposals and analysed solution suitability before selection</li><li>Chaired architecture review boards and documented design decisions</li><li>Mentored delivery teams on architecture principles, patterns and reuse</li></ul></article><article class="pcard"><span class="sector">Public sector · Digital government</span><h3>Digital transformation office</h3><p class="where">Middle East · Remote</p><ul><li>Evaluated digital use cases in emerging technologies with business and IT leaders</li><li>Designed solution architectures aligned to organisational objectives</li><li>Built and ran a Change Management Academy to raise architecture and change capability</li><li>Led the value-realisation and demand-management tracks for the transformation office</li><li>Integrated technology solutions with the national digital government authority to improve citizen services</li><li>Developed enterprise architecture frameworks and views in Alfabet and ARIS</li><li>Managed vendor relationships and assessed project suitability</li><li>Coordinated RFI, RFP and RFQ cycles to ensure compliant sourcing</li><li>Facilitated workshops to align stakeholders on target architecture and roadmaps</li><li>Presented architecture recommendations and trade-offs to senior leadership</li></ul></article><article class="pcard"><span class="sector">Engineering &amp; consulting · Europe</span><h3>SAP SuccessFactors Recruiting for a European engineering and consulting group</h3><p class="where">Europe · Remote</p><ul><li>Designed the SuccessFactors Recruiting solution around the group&#x27;s hiring model</li><li>Configured requisition templates, approval routes and candidate pipelines</li><li>Set up job-posting and career-site flows for multiple countries</li><li>Mapped recruiting data to Employee Central to remove duplicate entry</li><li>Aligned role-based permissions with recruiters, hiring managers and HR</li><li>Ran fit-gap workshops and recorded decisions for the design authority</li><li>Coordinated SIT and UAT, and triaged defects through to closure</li><li>Directed cutover and go-live readiness checks</li><li>Trained recruiters and hiring managers on the new process</li><li>Documented configuration and supported the team through hypercare</li></ul></article><article class="pcard"><span class="sector">Energy · Pipelines</span><h3>SAP SuccessFactors Recruiting for a Canadian pipeline operator</h3><p class="where">Canada · Remote</p><ul><li>Implemented SuccessFactors Recruiting for a major pipeline operator</li><li>Configured requisitions, application flows and offer steps for field and office roles</li><li>Designed approval workflows that matched regulated-industry hiring controls</li><li>Integrated recruiting with Employee Central for a clean hire-to-onboard handoff</li><li>Tuned candidate communications and email templates</li><li>Defined role-based permissions for recruiters and hiring managers</li><li>Led SIT and UAT cycles and tracked defects to closure</li><li>Prepared cutover plans and validated data before go-live</li><li>Trained HR users on recruiter and manager processes</li><li>Resolved post-go-live issues within agreed service levels</li></ul></article><article class="pcard"><span class="sector">Public sector · Southern Africa</span><h3>SAP SuccessFactors Recruiting for a government organisation</h3><p class="where">Botswana · Remote</p><ul><li>Assessed the public-sector hiring process against SuccessFactors standard capabilities</li><li>Designed a recruiting solution that met public-service hiring rules</li><li>Configured requisitions, application forms and selection stages</li><li>Set up approval workflows for panels and committees</li><li>Adapted the candidate experience for local requirements and languages</li><li>Defined role-based permissions to protect applicant data</li><li>Coordinated testing cycles with business users and fixed defects</li><li>Planned data load and cutover activities</li><li>Trained HR officers and hiring managers on the new process</li><li>Supported go-live and documented the solution for the client team</li></ul></article><article class="pcard"><span class="sector">Sports &amp; entertainment</span><h3>SAP SuccessFactors Recruiting for a leading European football club</h3><p class="where">Switzerland · Remote</p><ul><li>Designed SuccessFactors Recruiting for a leading European football club</li><li>Configured requisitions and pipelines for playing, coaching and commercial roles</li><li>Set up confidential approval flows for sensitive senior hires</li><li>Tailored the candidate experience to the club&#x27;s brand</li><li>Defined role-based permissions to protect candidate data</li><li>Integrated recruiting with the existing HR landscape</li><li>Led testing cycles and resolved defects before launch</li><li>Planned cutover and validated data readiness</li><li>Trained the HR team on recruiter and manager processes</li><li>Provided hypercare support after go-live</li></ul></article><article class="pcard"><span class="sector">Retail · Footwear</span><h3>Onboarding for a global footwear and apparel retailer</h3><p class="where">USA · Remote</p><ul><li>Delivered SAP SuccessFactors Onboarding as the primary module for the retailer</li><li>Configured onboarding processes, tasks, forms and document flows for new hires</li><li>Optimised new-hire workflows with HR teams to speed up time to productivity</li><li>Mapped hiring-to-onboarding handoffs between Recruiting, Onboarding and Employee Central</li><li>Tuned role-based permissions so each user saw only what they needed</li><li>Resolved onboarding defects and support tickets within agreed SLAs</li><li>Coordinated test cycles and validated end-to-end new-hire scenarios</li><li>Documented configuration decisions and handed over runbooks to support teams</li><li>Advised HR stakeholders on SuccessFactors release changes and their impact</li><li>Trained HR users and administrators on the onboarding process</li></ul></article><article class="pcard"><span class="sector">Industrial manufacturing</span><h3>Recruiting and Onboarding 2.0 for equipment makers</h3><p class="where">USA · Remote</p><ul><li>Provided end-to-end support for SAP SuccessFactors Recruiting and Onboarding 2.0</li><li>Optimised hiring and onboarding workflows with HR teams for greater efficiency</li><li>Implemented process improvements that raised compliance and user satisfaction</li><li>Resolved issues quickly using deep product and integration expertise</li><li>Supported Onboarding 2.0 for a second precision-engineering manufacturer</li><li>Configured requisition, application and offer steps in Recruiting</li><li>Aligned onboarding tasks and activities to Employee Central data requirements</li><li>Validated changes through structured testing before each release</li><li>Collaborated with HR operations to prioritise enhancements and fixes</li><li>Monitored the new-hire experience and recommended further improvements</li></ul></article><article class="pcard"><span class="sector">Advanced materials</span><h3>Recruiter Experience for a specialty-materials company</h3><p class="where">USA · Remote</p><ul><li>Provided end-to-end support for SAP SuccessFactors Recruiter Experience</li><li>Collaborated with HR teams and stakeholders to optimise recruiting workflows</li><li>Implemented process improvements that strengthened compliance</li><li>Resolved defects and incidents promptly to protect user satisfaction</li><li>Configured candidate pipelines, statuses and recruiter templates</li><li>Aligned role-based permissions with recruiter and hiring-manager responsibilities</li><li>Coordinated testing and release readiness for each change</li><li>Advised stakeholders on release features and adoption options</li><li>Documented configuration and support procedures for the HR team</li><li>Guided recruiters through the new experience with practical walkthroughs</li></ul></article><article class="pcard"><span class="sector">Energy services · Oil &amp; gas</span><h3>Onboarding 2.0 for an oilfield services provider</h3><p class="where">USA · Remote</p><ul><li>Delivered end-to-end support for SAP SuccessFactors Onboarding 2.0</li><li>Collaborated with HR teams and stakeholders to optimise onboarding workflows</li><li>Implemented process improvements for a smoother new-hire experience</li><li>Resolved issues quickly to raise user satisfaction and compliance</li><li>Configured onboarding tasks, forms and compliance documents for field and office roles</li><li>Handled hand-offs between recruiting, onboarding and Employee Central</li><li>Verified fixes and enhancements through regression testing</li><li>Tracked and cleared defects against service-level targets</li><li>Documented process changes and shared them with HR operations</li><li>Advised on best practice for onboarding across a global workforce</li></ul></article><article class="pcard"><span class="sector">Financial services · Insurance</span><h3>Recruiting go-live for a retirement and insurance group</h3><p class="where">USA · Remote</p><ul><li>Led user acceptance testing (UAT) for Recruiter Experience and Candidate Experience</li><li>Led system integration testing (SIT) across the recruiting landscape</li><li>Directed the final cutover plan and go-live for RX and CX</li><li>Fixed defects on time and within SLA for a seamless implementation</li><li>Collaborated with cross-functional teams to deliver the project successfully</li><li>Coordinated test scripts, data and sign-offs with business testers</li><li>Managed go-live readiness checks and go/no-go inputs</li><li>Triaged hypercare issues and drove them to closure</li><li>Reported progress, risks and defect trends to project leadership</li><li>Handed over documentation and support guidance after go-live</li></ul></article><article class="pcard"><span class="sector">Education &amp; community</span><h3>SuccessLabs Academy</h3><p class="where">India · Global · Remote</p><ul><li>Founded a community-driven learning platform from HR Tech to enterprise architecture</li><li>Designed role-based curricula for HR professionals and MBA HR students</li><li>Delivered 2,000+ hours of SAP and architecture training</li><li>Mentored learners on career growth in HR technology and architecture</li><li>Created video content on HR Tech, well-being and applied spirituality for a global audience</li><li>Simplified complex concepts into clear, practical lessons</li><li>Volunteered at architecture industry conclaves as a speaker</li><li>Earned recognition as an SAP Authorized Trainer</li><li>Built learning tools, including a mobile app for the Academy</li><li>Grew a community around humanised HR and enterprise architecture education</li></ul></article></div></div></section>
+
+<section id="firms"><div class="wrap"><h2>Consulting-firm experience by industry</h2>
+<p class="hint" style="color:var(--muted);font-size:13.5px;margin:-4px 0 14px">Client names are withheld; work is shown by firm, industry and geography.</p>
+<div class="proj"><article class="pcard"><span class="sector">PwC</span><h3>SAP HCM implementations and managed services</h3><p class="where">Industries: PSU · EPC · Telecom · Manufacturing · Chemical · Real estate · Home appliances · Automobile · Banking &amp; financial services · Steel · Infrastructure &amp; energy — India</p><ul><li>Delivered 2 implementations and 12 application-management (AMS) projects</li><li>Gathered requirements for every issue, resolved it and briefed ABAP developers on new technical changes</li><li>Resolved payroll queries on individual reimbursement (IT0589) such as medical, LTA and advance claims, plus ESS/MSS</li><li>Tested all ESS/MSS functionality after portal configuration by the EP consultant</li><li>Handled Enterprise Compensation Management queries on job pricing and LTI</li><li>Designed the Learning Solution (LSO) training module and learning materials, and guided the EP/ESS team</li><li>Configured TREX for talent search in E-Recruiting</li><li>Resolved Travel Management issues on per diem and out-of-pocket expenses</li><li>Solved tickets on income tax, professional tax and HR-to-FI integration</li><li>Added value through process improvement with industry best practices</li><li>Created LSMW programs for master-data uploads</li><li>Implemented SAP Notes for Union Budget and statutory changes</li><li>Trained new end users</li></ul></article><article class="pcard"><span class="sector">Wipro</span><h3>SAP HCM project and internship engagements</h3><p class="where">Industries: Energy, Natural Resources &amp; Utilities · Manufacturing &amp; Hi-Tech · Retail &amp; Consumer Goods — USA · UK · France · Mexico</p><ul><li>Configured Negative Time Management: holiday calendars, groupings, work schedules, time recording and absence-quota generation</li><li>Worked on Personnel Administration, Organisational Management, Recruitment and UK Payroll support</li><li>Configured Training and Event Management: business events, groups and types, time schedules, day types, locations and bookings</li><li>Uploaded training records and trainee details in bulk</li><li>Maintained features such as ABKRS, TARIF, LGMST, SCHKZ and TMSTA to default values</li><li>Maintained processing, cumulation and evaluation classes to client specifications</li><li>Created mock-ups and data-migration templates for custom infotypes and reports</li><li>Completed security testing to verify authorisations; loaded data in bulk using LSMW and BDC</li><li>Prepared test cases for post-upgrade and year-end HCM testing</li><li>Prepared 200+ functional specifications for WRICEF objects, 10+ configuration documents and 5+ user manuals</li><li>Maintained HCM master data and kept the system data clean</li></ul></article><article class="pcard"><span class="sector">Deloitte</span><h3>SAP HCM implementation for a leading hospitality group</h3><p class="where">Industry: Hospitality — India</p><ul><li>Conducted AS-IS/TO-BE workshops and gathered requirements with the RDS scoping questionnaire</li><li>Streamlined LSO, Time Management, Self Services and executive-payroll processes after fit-gap analysis</li><li>Configured Negative Time Management, leave rules at ECC and ESS level, quota generation (PTQTA_00) and client validations</li><li>Configured all ESS/MSS components: launchpad, WebMo features, employee profile, leave and leave encashment, tax declaration, advances, loans, tax projection and executive salary packaging</li><li>Coordinated the whole HCM test effort: functional, unit, UAT, integration and authorisation testing with the client audit team</li><li>Tested the portal with the EP consultant</li><li>Trained leave, payroll and portal admins, LSO power users and the security and audit team; ran 5 batches of train-the-trainer and end-user training</li><li>Worked with the core process team to deliver an integrated system solution</li><li>Prepared LSMW programs for data migration and cutover</li><li>Wrote 60+ functional specifications for custom objects (WRICEF) for the ABAP team</li><li>Documented blueprint, configuration, UAT and training-cum-user manuals for all HCM sub-modules</li><li>Set up Workforce Process Management for payroll and legal reporting, bundling country-specific master data</li></ul></article><article class="pcard"><span class="sector">KPMG</span><h3>Enterprise architecture for HR technology</h3><p class="where">Role: Enterprise Architect, HR Platforms</p><ul><li>Reviewed and designed the HR tech roadmap and application portfolio for 80+ HR applications using ARIS and Alfabet from Software AG</li><li>Assessed and maximised use of SuccessFactors: Compensation, Recruiting, Learning, Performance, Employee Central and People Analytics</li><li>Leveraged ServiceNow for HR service delivery, business impact analysis, business continuity planning and CMDB integration</li><li>Assessed low-code platforms such as Appian to fill gaps in the SuccessFactors suite</li><li>Contributed to proofs of concept: HR document management, RPA use cases for HR and an enterprise data platform</li><li>Supported pre-sales evaluations of HR tools and led weekly change-request meetings</li><li>Shaped hybrid-learning strategy, learning-tech transformation and learning-content strategy; enabled People Analytics use cases</li><li>Integrated HR systems with SAP S/4HANA Cloud and Workday core HR</li><li>Implemented SAP Analytics Cloud, Replicon, SAP identity authentication with Azure, Integration Suite on BTP, Datasphere, Data Intelligence, GRC and engagement pricing</li><li>Served on the Architecture Review Board, Technology Design Council and Change Advisory Board</li></ul></article></div></div></section>
+
+<section id="credentials"><div class="wrap"><h2>Credentials</h2>
+<div class="cols">
+  <article class="card"><h3>Certifications</h3><ul class="chips-static"><li class="chip-static">TOGAF Certified (since 2018)</li>
+<li class="chip-static">SF Employee Central</li>
+<li class="chip-static">SF Employee Central Payroll</li>
+<li class="chip-static">SF Onboarding 2.0</li>
+<li class="chip-static">SF Succession Management</li>
+<li class="chip-static">SF Career Development Planning</li>
+<li class="chip-static">SF Compensation</li>
+<li class="chip-static">SF Recruiter Experience</li>
+<li class="chip-static">SF Learning Management System</li></ul></article>
+  <article class="card"><h3>Education</h3><ul class="plain"><li>Doctorate: Swiss School of Business &amp; Management, 2021–2025</li>
+<li>PGDSCM: Symbiosis University, 2013–2014</li>
+<li>MBA (HR): Manipal University, 2011–2013</li>
+<li>B.Tech (ECE): National Institute of Science &amp; Technology, 2006–2010</li></ul></article>
+  <article class="card"><h3>Professional memberships</h3><ul class="plain"><li>Association of Enterprise Architects (Global)</li>
+<li>Business Architecture Guild (Global)</li>
+<li>National Human Resources Development Network (NHRDN India)</li>
+<li>International Institute of Business Analysis (IIBA)</li></ul></article>
+</div></div></section>
+
+<footer><div class="wrap">
+  <span>References and contact details available on request. Reach out via <a href="https://github.com/nbnayak88">GitHub</a>.</span>
+  <span>Built by the <a href="https://github.com/nbnayak88/SuperLabs/blob/main/11-Scale/templates/sla-cv-maker/SKILL.md">sla-cv-maker</a> skill · <a href="https://github.com/nbnayak88/SuperLabs/tree/main/11-Scale">SCALE lab</a></span>
+</div></footer>
+
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var roles=[].slice.call(document.querySelectorAll('.role'));
+  var q=document.getElementById('q'), count=document.getElementById('count');
+  var state={filter:'all',text:''};
+  function norm(s){return (s||'').toLowerCase();}
+  function apply(){
+    var shown=0, total=items.length, t=norm(state.text).trim();
+    items.forEach(function(el){
+      var tags=(el.getAttribute('data-tags')||'').split(' ');
+      var okF=state.filter==='all'||tags.indexOf(state.filter)>-1;
+      var okT=!t||norm(el.textContent).indexOf(t)>-1;
+      var ok=okF&&okT; el.classList.toggle('is-hidden',!ok); if(ok)shown++;
+    });
+    roles.forEach(function(r){
+      var vis=r.querySelectorAll('.item:not(.is-hidden)').length;
+      var empty=r.querySelector('.empty');
+      r.classList.toggle('is-hidden',vis===0 && (state.filter!=='all'||t!==''));
+      if(empty) empty.hidden=vis!==0;
+    });
+    document.querySelectorAll('.path a').forEach(function(a){
+      var r=document.getElementById(a.getAttribute('data-role'));
+      a.parentNode.classList.toggle('is-hidden',r&&r.classList.contains('is-hidden'));
+    });
+    count.textContent=(state.filter==='all'&&!t)?('Showing all '+total+' highlights'):('Showing '+shown+' of '+total+' highlights');
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    state.filter=c.getAttribute('data-filter');
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});
+    apply();
+  });});
+  q.addEventListener('input',function(){state.text=q.value;apply();});
+  document.getElementById('expand').addEventListener('click',function(){roles.forEach(function(r){r.open=true;});});
+  document.getElementById('collapse').addEventListener('click',function(){roles.forEach(function(r){r.open=false;});});
+  document.querySelectorAll('.path a').forEach(function(a){a.addEventListener('click',function(){
+    var r=document.getElementById(a.getAttribute('data-role')); if(r) r.open=true;
+  });});
+  document.getElementById('print').addEventListener('click',function(){
+    roles.forEach(function(r){r.open=true;}); window.print();
+  });
+  var root=document.documentElement, btn=document.getElementById('theme');
+  try{var saved=localStorage.getItem('cv-theme'); if(saved) root.setAttribute('data-theme',saved);}catch(e){}
+  btn.addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    if(!cur) cur=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
+    var next=cur==='dark'?'light':'dark'; root.setAttribute('data-theme',next);
+    try{localStorage.setItem('cv-theme',next);}catch(e){}
+  });
+  var links=[].slice.call(document.querySelectorAll('nav a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id);});}
+    });},{rootMargin:'-40% 0px -55% 0px'});
+    ['summary','competencies','experience','projects','firms','credentials'].forEach(function(id){var s=document.getElementById(id); if(s)io.observe(s);});
+  }
+  apply();
+})();
+</script>
+<script src="https://nbnayak88.github.io/learning-township/assets/success-ai.js" defer></script>
+</body>
+</html>

@@ -29,3 +29,9 @@ Interactive, privacy-safe web versions of the CVs produced by the [`sla-cv-maker
 One hub with the web page, Word, PDF and PowerPoint for every CV: <https://nbnayak88.github.io/SuperLabs/11-Scale/cv/>
 
 72 stream CVs (12 streams in each of 6 domains) plus 6 domain-wide CVs. Folder pattern: `<domain>-<stream id>-<stream name>/` with `index.html`, `.docx`, `.pdf`, `.pptx`.
+
+## 132 architecture-by-sector CVs (12 architecture streams x 11 GICS sectors)
+
+Hub with page, Word, PDF and PowerPoint for every CV: <https://nbnayak88.github.io/SuperLabs/11-Scale/cv/architecture/>
+
+Streams AS01-AS12: Enterprise, Business, Data, Application, Technology, AI, Security, UI/UX, Infrastructure, Integration, Domain, Industry. Sectors: the 11 GICS sectors. Folder pattern: `arch-<as id>-<stream>-<sector>/` with `index.html`, `.docx`, `.pdf`, `.pptx`. Generator: [`templates/sla-cv-maker/batch/arch/`](../templates/sla-cv-maker/batch/arch/).
