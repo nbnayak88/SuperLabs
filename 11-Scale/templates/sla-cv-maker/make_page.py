@@ -140,6 +140,16 @@ if os.environ.get('CV_TAGS') == 'lcnc':   # Low-code / no-code platforms (Appian
      ('arch', r'architect|roadmap|leanix|aris|signavio|alfabet|s/4|togaf|enterprise|target-state'),
     ]
     LABEL = {'lc':'Low-Code / No-Code','ext':'Extension & Clean Core','int':'Integration','ec':'SuccessFactors & Payroll','gov':'Governance & Standards','arch':'Enterprise Architecture'}
+if os.environ.get('CV_TAGS') == 'dap':   # Digital Adoption Platforms (Enable Now, WalkMe, Whatfix, Productly)
+    TAGS = [
+     ('dap',  r'digital adoption|\bDAP\b|enable ?now|walkme|whatfix|productly|pendo|userlane|apty|guided learning|in-app|walkthrough|simulation|click-through|adoption'),
+     ('lrn',  r'learning|training|trained|course|curricul|enablement|train-the-trainer|user manual|content'),
+     ('lc',   r'low-code|no-code|appian|mendix|power platform|sap build|workflow|process automation'),
+     ('int',  r'integration|web services|idoc|odata|rest|api|sso|single sign|interface'),
+     ('gov',  r'governance|standards|design authority|analytics|kpi|benefit|operating model|ownership|assurance'),
+     ('arch', r'architect|roadmap|leanix|aris|signavio|alfabet|s/4|togaf|enterprise|target-state|successfactors'),
+    ]
+    LABEL = {'dap':'Digital Adoption','lrn':'Learning & Enablement','lc':'Low-Code / No-Code','int':'Integration','gov':'Governance & Analytics','arch':'Enterprise Architecture'}
 def tags(t):
     tl = t
     out = [k for k,rx in TAGS if re.search(rx, tl, flags=re.I)]
@@ -201,9 +211,14 @@ if os.environ.get('CV_TAGS') == 'lcnc':
     stats = [(YEARS,'years in enterprise solution delivery & architecture'),('3','low-code platforms delivered: Appian, Power Platform, Mendix'),
              ('70%','faster delivery, utilities programme (KSA)'),('40%','fewer integration errors, Mendix retail build (USA)'),
              ('50%','higher developer efficiency, Mendix retail build (USA)')]
+if os.environ.get('CV_TAGS') == 'dap':
+    stats = [(YEARS,'years in enterprise solution delivery & architecture'),('4','named DAP suites: SAP Enable Now, WalkMe, Whatfix, Productly'),
+             ('2,000+','training hours delivered'),('30+','award-winning SuccessFactors courses developed'),('80+','integrated applications governed')]
 _B = ['8× SAP SuccessFactors certified','TOGAF certified','Doctorate in Strategic Management']
 if os.environ.get('CV_TAGS') == 'lcnc':
     _B = ['Low-code/no-code architect','Appian · Power Platform · Mendix · SAP Build','TOGAF certified','Doctorate in Strategic Management','8× SAP SuccessFactors certified']
+if os.environ.get('CV_TAGS') == 'dap':
+    _B = ['Digital adoption architect','SAP Enable Now · WalkMe · Whatfix · Productly','TOGAF certified','Doctorate in Strategic Management','8× SAP SuccessFactors certified']
 BADGES = ''.join(f'<span>{html.escape(b)}</span>' for b in _B)
 stat_html = '\n'.join(f'<div class="stat"><b>{a}</b><span>{b}</span></div>' for a,b in stats)
 
@@ -307,6 +322,19 @@ _TH = {
      'Ran fit-gap workshops and recorded decisions for the design authority',
      'Planned adoption with role-based training, communications and usage tracking for {ind}',
      'Documented the design and handed over support guidance to delivery teams']),
+ 'dap': dict(
+   title='Digital adoption design for {ind}',
+   keep=(0,1,11),
+   bullets=['Assessed digital adoption platforms (SAP Enable Now, WalkMe, Whatfix, Productly) to guide {ind} through {sys}, with a platform-fit rationale',
+     'Mapped the journeys of {ind} through {sys} to find friction points for in-app guidance and walkthroughs',
+     'Designed role-based walkthroughs, smart tips and contextual help for {ind}',
+     'Specified click-through simulations and practice content in SAP Enable Now for training before go-live',
+     'Defined adoption KPIs and analytics, such as task completion, support tickets and usage, to track benefits',
+     'Set content governance: ownership, review cycles, versioning and alignment to SuccessFactors release updates',
+     'Designed single sign-on, security and privacy controls for the adoption layer',
+     'Scored platform options on fit, security, integration, languages, analytics and total cost of ownership',
+     'Planned rollout, change communications and train-the-trainer sessions for {ind}',
+     'Documented the design and handed over support guidance to delivery teams']),
  'dwp': dict(
    title='SAP Build Work Zone digital workplace design for {ind}',
    keep=(0,1,11),
@@ -392,7 +420,9 @@ FIRMS = [
 ]
 
 # ---- topic-themed firm cards: keep every real bullet, lead with the ones closest to the topic
-_FT = {'lcnc': (r'low-code|Appian|SAP Build|RPA|ServiceNow|integration|BTP|document|workflow|self.service|portal|ESS|MSS|roadmap|architecture',
+_FT = {'dap': (r'train|learning|LSO|user manual|simulation|portal|ESS|MSS|self.service|adoption|document|enable|communication',
+               'Training, self-service and adoption foundations'),
+       'lcnc': (r'low-code|Appian|SAP Build|RPA|ServiceNow|integration|BTP|document|workflow|self.service|portal|ESS|MSS|roadmap|architecture',
                'Process, self-service and platform foundations'),
        'dwp': (r'portal|ESS|MSS|launchpad|WebMo|self.service|TREX|search|SAP Build|low-code|integration|identity|BTP|ServiceNow|document',
                'Self-service portal and workplace foundations'),

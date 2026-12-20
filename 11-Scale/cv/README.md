@@ -18,6 +18,7 @@ Interactive, privacy-safe web versions of the CVs produced by the [`sla-cv-maker
 | Lead SAP SuccessFactors Consultant | Qualtrics Employee Experience and SuccessFactors Integration | [Open](https://nbnayak88.github.io/SuperLabs/11-Scale/cv/lead-sap-sf-qualtrics-ex-employee-experience/) | [index.html](./lead-sap-sf-qualtrics-ex-employee-experience/index.html) |
 | Lead SAP Digital Workplace Architect | Digital Workplace Platforms (DWP) and SAP Build Work Zone | [Open](https://nbnayak88.github.io/SuperLabs/11-Scale/cv/lead-sap-digital-workplace-build-work-zone/) | [index.html](./lead-sap-digital-workplace-build-work-zone/index.html) |
 | Lead Enterprise Architect | Low-Code/No-Code Platforms (Appian, Power Platform, Mendix, SAP Build) | [Open](https://nbnayak88.github.io/SuperLabs/11-Scale/cv/lead-sap-low-code-no-code-appian-build/) | [index.html](./lead-sap-low-code-no-code-appian-build/index.html) |
+| Lead Enterprise Architect | Digital Adoption Platforms: SAP Enable Now, WalkMe, Whatfix, Productly | [Open](https://nbnayak88.github.io/SuperLabs/11-Scale/cv/digital-adoption-platforms-enable-now-walkme-whatfix/) | [index.html](./digital-adoption-platforms-enable-now-walkme-whatfix/index.html) |
 
 > GitHub Pages is enabled for this repository (Deploy from a branch → `main` / root), so each live link works shortly after a push (first build can take a minute or two).
 
