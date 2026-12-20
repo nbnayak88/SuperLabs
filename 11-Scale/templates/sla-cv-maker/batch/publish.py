@@ -2,7 +2,7 @@ import sys,os,json,re,shutil,subprocess
 sys.path.insert(0,'/home/claude/gen/batch')
 import gen,ppt,run
 from data import D
-REPO='/home/claude/superlabs/11-Scale/cv'
+REPO='/home/claude/superlabs/11-Scale/cv/consulting'
 MP='/home/claude/superlabs/11-Scale/templates/sla-cv-maker/make_page.py'
 state=json.load(open('/home/claude/gen/batch/state.json'))
 meta=[]

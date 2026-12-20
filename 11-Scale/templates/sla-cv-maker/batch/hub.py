@@ -48,7 +48,7 @@ td{{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
 <p>78 tailored CVs: 72 stream-focused CVs (12 streams in each of six business domains) and 6 domain-wide CVs. Every CV has an interactive web page, a two-page Word CV, a PDF and a PowerPoint deck.</p>
 <div class="stats"><div><b>78</b><span>CVs</span></div><div><b>6</b><span>business domains</span></div><div><b>312</b><span>pages and files</span></div><div><b>18+</b><span>years</span></div></div></div></header>
 <div class="bar"><div class="w"><button class="tab" data-d="all" aria-pressed="true">All 78</button>{tabs}<input id="q" type="search" placeholder="Search streams, products, topics"></div></div>
-<main><div class="w"><p class="note">The Word, PDF and PowerPoint files include professional contact details. The web pages show experience only. <a href="architecture/">Also see 132 architecture-by-sector CVs</a>.</p>
+<main><div class="w"><p class="note">The Word, PDF and PowerPoint files include professional contact details. The web pages show experience only. <a href="../architecture/">Also see 132 architecture-by-sector CVs</a>.</p>
 {''.join(cards)}</div></main>
 <script>
 const tabs=[...document.querySelectorAll('.tab')],doms=[...document.querySelectorAll('.dom')],q=document.getElementById('q');let cur='all';
@@ -56,5 +56,5 @@ function apply(){{const t=q.value.trim().toLowerCase();doms.forEach(d=>{{let any
 tabs.forEach(b=>b.onclick=()=>{{cur=b.dataset.d;tabs.forEach(x=>x.setAttribute('aria-pressed',x===b));apply()}});q.oninput=apply;
 </script><script src="https://nbnayak88.github.io/learning-township/assets/success-ai.js" defer></script>
 </body></html>'''
-open('/home/claude/superlabs/11-Scale/cv/index.html','w').write(page)
+open('/home/claude/superlabs/11-Scale/cv/consulting/index.html','w').write(page)
 print(len(page))

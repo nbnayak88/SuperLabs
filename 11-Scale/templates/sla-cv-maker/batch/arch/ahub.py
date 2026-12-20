@@ -13,7 +13,7 @@ for s in STREAMS:
         sl=m['slug']; fn=m['fn']
         items+=(f'<tr class="row" data-sec="{m["secslug"]}" data-t="{html.escape((m["sid"]+" "+m["sname"]+" "+m["sec"]+" "+m["ban"]).lower())}">'
                 f'<td class="code">{html.escape(m["sec"])}</td><td class="nm"><b>{html.escape(m["sname"])} Architecture for {html.escape(m["sec"])}</b><span>{html.escape(m["ban"])}</span></td>'
-                f'<td class="lk"><a class="b pg" href="../{sl}/">Page</a><a class="b" href="../{sl}/{fn}.docx" download>Word</a><a class="b" href="../{sl}/{fn}.pdf" download>PDF</a><a class="b" href="../{sl}/{fn}.pptx" download>PPT</a></td></tr>')
+                f'<td class="lk"><a class="b pg" href="{sl}/">Page</a><a class="b" href="{sl}/{fn}.docx" download>Word</a><a class="b" href="{sl}/{fn}.pdf" download>PDF</a><a class="b" href="{sl}/{fn}.pptx" download>PPT</a></td></tr>')
     cards.append(f'<section class="dom" id="{s[0].lower()}" data-s="{s[0].lower()}"><h2><span>{s[0]} · {html.escape(s[1])} Architecture</span><small>{len(rows)} CVs</small></h2><table>{items}</table></section>')
 src=open('/home/claude/gen/batch/hub.py').read()
 css=re.search(r'<style>(.*?)</style>',src,re.S).group(1).replace('{{','{').replace('}}','}')
@@ -29,7 +29,7 @@ select{{font:inherit;font-size:14px;border:1px solid var(--line);background:var(
 <header><div class="w"><h1>Dr. Niladri Bihari Nayak</h1><div class="sub">Architecting Experiences for a Better World</div>
 <p>132 tailored CVs: 12 architecture streams (Enterprise, Business, Data, Application, Technology, AI, Security, UI/UX, Infrastructure, Integration, Domain and Industry) across the 11 GICS sectors. Every CV has an interactive web page, a two-page Word CV, a PDF and a PowerPoint deck.</p>
 <div class="stats"><div><b>132</b><span>CVs</span></div><div><b>12</b><span>architecture streams</span></div><div><b>11</b><span>GICS sectors</span></div><div><b>528</b><span>pages and files</span></div><div><b>18+</b><span>years</span></div></div>
-<p><a style="color:#a3e635" href="../">See the 78 business-domain CVs</a></p></div></header>
+<p><a style="color:#a3e635" href="../consulting/">See the 78 consulting CVs</a></p></div></header>
 <div class="bar"><div class="w"><button class="tab" data-s="all" aria-pressed="true">All 132</button>{tabs}<select id="sec"><option value="all">All 11 sectors</option>{secs}</select><input id="q" type="search" placeholder="Search streams, sectors, topics"></div></div>
 <main><div class="w"><p class="note">The Word, PDF and PowerPoint files include professional contact details. The web pages show experience only.</p>
 {''.join(cards)}</div></main>

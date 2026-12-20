@@ -1,7 +1,7 @@
 import sys,os,json,re,shutil,subprocess
 sys.path.insert(0,'/home/claude/gen/arch'); sys.path.insert(0,'/home/claude/gen/batch')
 import agen as gen,ppt,arun as run
-REPO='/home/claude/superlabs/11-Scale/cv'
+REPO='/home/claude/superlabs/11-Scale/cv/architecture'
 MP='/home/claude/superlabs/11-Scale/templates/sla-cv-maker/make_page.py'
 state=json.load(open('/home/claude/gen/arch/state.json'))
 meta=[]
