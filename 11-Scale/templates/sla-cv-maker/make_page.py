@@ -197,6 +197,14 @@ cert_chips = '\n'.join(f'<li class="chip-static">{html.escape(c.replace(" (Certi
 stats = [(YEARS,'years in SAP HCM & SuccessFactors'),('8×','SAP SuccessFactors certifications'),
          ('20,000+','employees in payroll environments'),('80+','integrated applications governed'),
          ('2,000+','training hours delivered')]
+if os.environ.get('CV_TAGS') == 'lcnc':
+    stats = [(YEARS,'years in enterprise solution delivery & architecture'),('3','low-code platforms delivered: Appian, Power Platform, Mendix'),
+             ('70%','faster delivery, utilities programme (KSA)'),('40%','fewer integration errors, Mendix retail build (USA)'),
+             ('50%','higher developer efficiency, Mendix retail build (USA)')]
+_B = ['8× SAP SuccessFactors certified','TOGAF certified','Doctorate in Strategic Management']
+if os.environ.get('CV_TAGS') == 'lcnc':
+    _B = ['Low-code/no-code architect','Appian · Power Platform · Mendix · SAP Build','TOGAF certified','Doctorate in Strategic Management','8× SAP SuccessFactors certified']
+BADGES = ''.join(f'<span>{html.escape(b)}</span>' for b in _B)
 stat_html = '\n'.join(f'<div class="stat"><b>{a}</b><span>{b}</span></div>' for a,b in stats)
 
 chips = [f'<button class="chip" data-filter="all" aria-pressed="true">All <i>{total}</i></button>'] + \
@@ -560,7 +568,7 @@ footer .wrap{{border-top:1px solid var(--line);padding-top:18px;display:flex;fle
   <p class="hero-role">{html.escape(TITLE)}</p>
   <p class="tagline">Architecting Experiences for a Better World</p>
   <p class="sub">South Gurugram, India · SuccessLabs Academy</p>
-  <div class="badges"><span>8× SAP SuccessFactors certified</span><span>TOGAF certified</span><span>Doctorate in Strategic Management</span></div>
+  <div class="badges">{BADGES}</div>
   <div class="stats">{stat_html}</div>
 </div></div>
 
