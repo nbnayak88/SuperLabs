@@ -132,7 +132,7 @@ if os.environ.get('CV_TAGS') in ('rcm','sr'):   # Recruiting Management / Market
         LABEL.update({'rcm':'SmartRecruiters & Recruiting','rmk':'Career sites & talent pools'})
 if os.environ.get('CV_TAGS') == 'lcnc':   # Low-code / no-code platforms (Appian, SAP Build)
     TAGS = [
-     ('lc',   r'low-code|no-code|appian|sap build|citizen|platform-based|process automation|workflow|forms|approval'),
+     ('lc',   r'low-code|no-code|appian|mendix|power platform|power automate|power pages|sap build|citizen|platform-based|process automation|workflow|forms|approval'),
      ('ext',  r'extension|\bBTP\b|clean.core|side-by-side|api|build-versus|fit-gap|reuse|pattern'),
      ('int',  r'integration|web services|idoc|odata|rest|middleware|interface|connectivity'),
      ('ec',   r'\bEC\b|employee central|successfactors|onboarding|recruiting|payroll|\bECP\b|learning|succession'),
