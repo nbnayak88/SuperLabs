@@ -150,6 +150,10 @@ if os.environ.get('CV_TAGS') == 'dap':   # Digital Adoption Platforms (Enable No
      ('arch', r'architect|roadmap|leanix|aris|signavio|alfabet|s/4|togaf|enterprise|target-state|successfactors'),
     ]
     LABEL = {'dap':'Digital Adoption','lrn':'Learning & Enablement','lc':'Low-Code / No-Code','int':'Integration','gov':'Governance & Analytics','arch':'Enterprise Architecture'}
+if os.environ.get('CV_TAGS_JSON'):   # batch mode: [[key, regex, label], ...]
+    _cj = json.loads(os.environ['CV_TAGS_JSON'])
+    TAGS = [(k, rx) for k, rx, _ in _cj]
+    LABEL = {k: lb for k, _, lb in _cj}
 def tags(t):
     tl = t
     out = [k for k,rx in TAGS if re.search(rx, tl, flags=re.I)]
@@ -219,6 +223,8 @@ if os.environ.get('CV_TAGS') == 'lcnc':
     _B = ['Low-code/no-code architect','Appian · Power Platform · Mendix · SAP Build','TOGAF certified','Doctorate in Strategic Management','8× SAP SuccessFactors certified']
 if os.environ.get('CV_TAGS') == 'dap':
     _B = ['Digital adoption architect','SAP Enable Now · WalkMe · Whatfix · Productly','TOGAF certified','Doctorate in Strategic Management','8× SAP SuccessFactors certified']
+if os.environ.get('CV_STATS_JSON'): stats = [tuple(x) for x in json.loads(os.environ['CV_STATS_JSON'])]
+if os.environ.get('CV_BADGES_JSON'): _B = json.loads(os.environ['CV_BADGES_JSON'])
 BADGES = ''.join(f'<span>{html.escape(b)}</span>' for b in _B)
 stat_html = '\n'.join(f'<div class="stat"><b>{a}</b><span>{b}</span></div>' for a,b in stats)
 
@@ -443,14 +449,17 @@ TITLE = sys.argv[3] if len(sys.argv) > 3 else 'Lead SAP SuccessFactors Consultan
 
 _DL_DOCX = os.environ.get('CV_DL_DOCX', '')
 _DL_PDF = os.environ.get('CV_DL_PDF', '')
+_DL_PPTX = os.environ.get('CV_DL_PPTX', '')
 DL_BAR = ''
 DL_HERO = ''
 if _DL_DOCX or _DL_PDF:
     DL_BAR = (('<a class="btn dl" href="%s" download>Word</a>' % _DL_DOCX) if _DL_DOCX else '') + \
-             (('<a class="btn dl" href="%s" download>PDF</a>' % _DL_PDF) if _DL_PDF else '')
+             (('<a class="btn dl" href="%s" download>PDF</a>' % _DL_PDF) if _DL_PDF else '') + \
+             (('<a class="btn dl" href="%s" download>PPT</a>' % _DL_PPTX) if _DL_PPTX else '')
     DL_HERO = '<div class="dlrow"><span>Download this CV</span>' + \
              (('<a class="dlbtn" href="%s" download>Word (.docx)</a>' % _DL_DOCX) if _DL_DOCX else '') + \
-             (('<a class="dlbtn" href="%s" download>PDF</a>' % _DL_PDF) if _DL_PDF else '') + '</div>'
+             (('<a class="dlbtn" href="%s" download>PDF</a>' % _DL_PDF) if _DL_PDF else '') + \
+             (('<a class="dlbtn" href="%s" download>PowerPoint (.pptx)</a>' % _DL_PPTX) if _DL_PPTX else '') + '</div>'
 
 page = f'''<!doctype html>
 <html lang="en">
@@ -462,6 +471,8 @@ page = f'''<!doctype html>
 <meta property="og:title" content="Dr. Niladri Bihari Nayak — {html.escape(TITLE)}">
 <meta property="og:description" content="Interactive CV — filter by focus area, search, print to PDF.">
 <meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{{
   --navy:#0c1238; --navy-2:#161d52; --mint:#a3e635; --mint-d:#15803d; --grad:linear-gradient(90deg,#a3e635,#4ade80 45%,#16a34a); --grad-d:linear-gradient(90deg,#65a30d,#16a34a 55%,#047857);
@@ -484,7 +495,7 @@ page = f'''<!doctype html>
 }}
 *{{box-sizing:border-box}}
 html{{scroll-behavior:smooth;scroll-padding-top:72px}}
-body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}}
+body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Comfortaa,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}}
 a{{color:inherit}}
 .wrap{{max-width:var(--maxw);margin:0 auto;padding:0 20px}}
 /* top bar */
@@ -585,6 +596,7 @@ footer .wrap{{border-top:1px solid var(--line);padding-top:18px;display:flex;fle
   .stats{{grid-template-columns:repeat(2,1fr)}} .grid,.cols{{grid-template-columns:1fr}}
   nav,.brand small{{display:none}} .hero .hero-role{{white-space:normal}} .proj{{grid-template-columns:1fr}} .hero{{padding:40px 0 34px}} .stat:last-child{{grid-column:span 2}}
 }}
+@media (max-width:700px){{ .tools .btn.dl{{display:none}} }}
 @media (prefers-reduced-motion:reduce){{html{{scroll-behavior:auto}} .role summary:after{{transition:none}}}}
 @media print{{
   .proj{{grid-template-columns:1fr 1fr}} .pcard{{break-inside:avoid}}
@@ -723,6 +735,7 @@ footer .wrap{{border-top:1px solid var(--line);padding-top:18px;display:flex;fle
   apply();
 }})();
 </script>
+<script src="https://nbnayak88.github.io/learning-township/assets/success-ai.js" defer></script>
 </body>
 </html>
 '''
