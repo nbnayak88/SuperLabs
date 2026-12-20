@@ -440,6 +440,18 @@ if _ft:
 firm_html = ''.join(pcard(*x) for x in FIRMS)
 
 TITLE = sys.argv[3] if len(sys.argv) > 3 else 'Lead SAP SuccessFactors Consultant, Employee Central, Onboarding and Offboarding'
+
+_DL_DOCX = os.environ.get('CV_DL_DOCX', '')
+_DL_PDF = os.environ.get('CV_DL_PDF', '')
+DL_BAR = ''
+DL_HERO = ''
+if _DL_DOCX or _DL_PDF:
+    DL_BAR = (('<a class="btn dl" href="%s" download>Word</a>' % _DL_DOCX) if _DL_DOCX else '') + \
+             (('<a class="btn dl" href="%s" download>PDF</a>' % _DL_PDF) if _DL_PDF else '')
+    DL_HERO = '<div class="dlrow"><span>Download this CV</span>' + \
+             (('<a class="dlbtn" href="%s" download>Word (.docx)</a>' % _DL_DOCX) if _DL_DOCX else '') + \
+             (('<a class="dlbtn" href="%s" download>PDF</a>' % _DL_PDF) if _DL_PDF else '') + '</div>'
+
 page = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -490,6 +502,10 @@ nav a:hover,nav a.on{{background:var(--chip);color:var(--ink)}}
 .tools{{display:flex;gap:6px}}
 .btn{{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 12px;cursor:pointer}}
 .btn:hover{{border-color:var(--mint-d)}}
+.btn.dl{{text-decoration:none;display:inline-block}}
+.dlrow{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 0}}.dlrow span{{font-size:14px;opacity:.85}}
+.dlbtn{{background:linear-gradient(90deg,#9be52a,#1f9d55);color:#06210f;font-weight:700;text-decoration:none;border-radius:10px;padding:9px 16px;font-size:14px}}
+.dlbtn:hover{{filter:brightness(1.08)}}
 .btn:focus-visible,.chip:focus-visible,summary:focus-visible,.path a:focus-visible,input:focus-visible{{outline:3px solid var(--mint);outline-offset:2px}}
 /* hero */
 .hero{{background:radial-gradient(1200px 400px at 85% -10%,rgba(132,204,22,.38),transparent 60%),linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;padding:56px 0 40px}}
@@ -589,7 +605,7 @@ footer .wrap{{border-top:1px solid var(--line);padding-top:18px;display:flex;fle
   </nav>
   <div class="tools">
     <button class="btn" id="theme" type="button" aria-label="Toggle dark mode">Theme</button>
-    <button class="btn" id="print" type="button">Save as PDF</button>
+    {DL_BAR}<button class="btn" id="print" type="button">Print</button>
   </div>
 </div></header>
 
@@ -599,6 +615,7 @@ footer .wrap{{border-top:1px solid var(--line);padding-top:18px;display:flex;fle
   <p class="tagline">Architecting Experiences for a Better World</p>
   <p class="sub">South Gurugram, India · SuccessLabs Academy</p>
   <div class="badges">{BADGES}</div>
+  {DL_HERO}
   <div class="stats">{stat_html}</div>
 </div></div>
 
