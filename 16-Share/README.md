@@ -26,6 +26,10 @@ The **Media & Content Lab** operationalizes the intent **Share** through applied
 
 Every future activity should define: challenge, target audience and level, prerequisites, duration, inputs, steps, output artifact, assessment rubric, measurable outcomes, and reflection prompts.
 
+## Live tools
+
+- [Reels Review Desk](./reels-dashboard/): daily dashboard to review, approve and track the academy's reels, covers and captions.
+
 ## Extension points
 
 Add `activities/`, `templates/`, `simulations/`, `assessments/`, `content-packs/`, and `examples/` as real assets are built. Domain, sector, product and vendor context should be supplied through interchangeable content packs.
