@@ -29,6 +29,7 @@ Every future activity should define: challenge, target audience and level, prere
 ## Live tools
 
 - [Reels Review Desk](./reels-dashboard/): daily dashboard to review, approve and track the academy's reels, covers and captions.
+- [LinkedIn Carousel Review Desk](./carousels-dashboard/): daily dashboard to review, approve and track the 20 book carousels and their posts.
 
 ## Extension points
 
