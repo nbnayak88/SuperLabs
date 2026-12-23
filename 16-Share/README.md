@@ -28,8 +28,10 @@ Every future activity should define: challenge, target audience and level, prere
 
 ## Live tools
 
+- [Social Media Hub](./social-media-hub/): one page that opens all three review desks, with progress for each.
 - [Reels Review Desk](./reels-dashboard/): daily dashboard to review, approve and track the academy's reels, covers and captions.
 - [LinkedIn Carousel Review Desk](./carousels-dashboard/): daily dashboard to review, approve and track the 20 book carousels and their posts.
+- [LinkedIn Notes Review Desk](./notes-dashboard/): year-round dashboard for the seven weekday notes series (HCM Monday to Source Sunday), one note a day, Dec 2026 to May 2028.
 
 ## Extension points
 
