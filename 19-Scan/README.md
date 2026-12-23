@@ -14,6 +14,12 @@
 
 The **Industry Intelligence Lab** operationalizes the intent **Scan** through applied, evidence-based learning, experimentation, and reusable enterprise delivery practices.
 
+## Industry Intelligence Explorer
+
+**Live:** [Industry Intelligence Explorer](https://nbnayak88.github.io/learning-township/industry-intelligence/)
+
+The lab's first working asset: the 11 GICS sectors with lab activities, 80 events for 2027 (dates checked on each organiser's own site), thought leadership, and alignment with AI, SAP and other ERP platforms. It includes a 2027 calendar, an Excel workbook, online sheets and a calendar file. Source and build script: [learning-township/industry-intelligence](https://github.com/nbnayak88/learning-township/tree/main/industry-intelligence).
+
 ## Learning and delivery loop
 
 1. Frame the challenge, intended outcomes and stakeholders.
