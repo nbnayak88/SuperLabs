@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lead Magnet Review Desk | SuccessLabs Academy</title>
+<meta name="description" content="Review the 20 SuccessLabs Academy lead magnet books: promo image, LinkedIn post, free PDF and member book for each SuperLab.">
+<meta name="robots" content="noindex,nofollow"><meta name="sla-ai-topic" content="Lead magnet review desk">
+<link rel="icon" href="assets/sla-logo-160.png">
+<style>
+@font-face{font-family:Comfortaa;src:url(assets/comfortaa.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{--ink:#10200b;--mut:#4d6143;--lime:#a8e05a;--dk:#14290f;--mid:#2f6b12;--bg:#f3f9ea;--line:#d5e6bf}
+*{box-sizing:border-box;min-width:0}body{margin:0;font-family:Comfortaa,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.55}
+h1,h2,h3{margin:0;line-height:1.2}:focus-visible{outline:3px solid #1f7ae0;outline-offset:2px}
+header{background:linear-gradient(120deg,#14290f,#2b5a14 60%,#4f9a1e);color:#fff}
+.in{max-width:1180px;margin:auto;padding:22px 20px}.hd{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.hd img{width:72px;height:72px}.hd h1{font-size:1.9rem}.hd p{margin:6px 0 0}
+.hd a{color:var(--lime)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.st{background:rgba(0,0,0,.28);border-radius:14px;padding:10px 14px}.st b{display:block;font-size:1.6rem;color:var(--lime);line-height:1.2}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:20px}
+.bar input,.bar select{font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.btn{border:2px solid var(--mid);background:#fff;color:var(--dk);border-radius:12px;padding:8px 14px;font-weight:700;text-decoration:none;display:inline-block;text-align:center;font:inherit;font-weight:700;cursor:pointer;min-height:44px}
+.btn:hover{background:#eaf6d6}.pri{background:var(--dk);color:var(--lime);border-color:var(--dk)}.pri:hover{background:#234618}
+.item{display:grid;grid-template-columns:216px 1fr;gap:20px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:18px}
+.item img{width:216px;height:270px;border-radius:12px;display:block;background:#eaf6d6}
+.item h2{font-size:1.35rem}.meta{color:var(--mut);font-size:.92rem;margin:4px 0 8px}
+.ch{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.ch span{border-radius:99px;padding:2px 10px;font-size:.82rem;font-weight:700;background:#eaf6d6}.ch .kw{background:var(--dk);color:var(--lime)}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+details{border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-top:8px;background:#f9fcf4}summary{cursor:pointer;font-weight:700}
+pre{white-space:pre-wrap;font:inherit;font-size:.93rem;margin:8px 0}
+.rev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.rev label{display:flex;gap:8px;align-items:center;font-size:.93rem}.rev input[type=checkbox]{width:20px;height:20px}
+.rev select,.rev input[type=text],.rev input[type=url],.rev textarea{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;width:100%}
+.full{grid-column:1/-1}
+.s-todo{border-left:8px solid #d5e6bf}.s-approved{border-left:8px solid #4f9a1e}.s-change{border-left:8px solid #e59b13}.s-posted{border-left:8px solid #14290f}
+.note{color:var(--mut);font-size:.93rem}footer{margin-top:28px;background:var(--dk);color:#fff}footer a{color:var(--lime)}
+@media(max-width:760px){.item{grid-template-columns:1fr}.item img{width:100%;height:auto}.stats{grid-template-columns:1fr 1fr}.rev{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="in"><div class="hd"><img src="assets/sla-logo-160.png" alt="SuccessLabs Academy"><div><h1>Lead Magnet Review Desk</h1><p>20 free books, one per SuperLab. For each: the promo image, the LinkedIn post, the reply with the community link, the free PDF and the member book. <a href="../social-media-hub/">Back to the Social Media Hub</a></p></div></div>
+<div class="stats" id="stats"></div>
+<div class="bar"><input id="q" type="search" placeholder="Search a book, lab or keyword" aria-label="Search"><select id="f" aria-label="Filter by status"><option value="">All statuses</option><option value="todo">To review</option><option value="approved">Approved</option><option value="change">Needs a change</option><option value="posted">Posted</option></select>
+<button class="btn" id="bk" type="button">Save backup</button><label class="btn" for="ld">Load backup</label><input id="ld" type="file" accept=".json" hidden></div></div></header>
+<main class="in" id="list"></main>
+<section class="in"><p class="note">How it works: post the promo image with its post text. When someone comments the keyword, reply with the community link. The PDF is shared inside the free Global Talent Community. The free PDFs here can also be opened by anyone who has this page’s link. Reviews are saved in this browser only; use Save backup to move them to another device.</p></section>
+<footer><div class="in">SuccessLabs Academy | Architecting Experiences for a Better World · <a href="../">Media &amp; Content Lab</a></div></footer>
+<script src="books.js"></script>
+<script>
+(function(){
+var K='sla-leadmags-v1',B=window.LEADMAGS||[],S;
+function load(){try{S=JSON.parse(localStorage.getItem(K))||{r:{}}}catch(e){S={r:{}}}if(!S.r)S.r={}}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}stats()}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function rec(id){return S.r[id]||(S.r[id]={s:'todo',c:{},n:'',u:''})}
+function copy(t,b){try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent=b.dataset.l},1500)})}catch(e){}}
+var CH=[['img','Promo image checked'],['post','Post text checked'],['pdf','Free PDF opened and checked'],['qr','Join links and QR codes work'],['kw','Keyword matches the image'],['tm','PDF added to the free community']];
+function stats(){var r=0,p=0,a=0;B.forEach(function(b){var s=(S.r[b.id]||{}).s||'todo';if(s!=='todo')r++;if(s==='posted')p++;if(s==='approved')a++});
+ var st=document.getElementById('stats');st.innerHTML='';[[B.length,'Free books'],[r,'Reviewed'],[a,'Approved'],[p,'Posted']].forEach(function(z){var d=el('div','st');d.append(el('b','',String(z[0])),el('span','',z[1]));st.append(d)})}
+function card(b){var R=rec(b.id),a=el('article','item s-'+R.s);a.id=b.id;
+ var im=el('img');im.src='promo/'+String(b.no).padStart(2,'0')+'-thumb.webp';im.alt='Promo image for the '+b.book;im.loading='lazy';a.append(im);
+ var bd=el('div');bd.append(el('h2','','Book '+b.no+' · '+b.book),el('p','meta',b.lab+' ('+b.acr+') · Carousel day '+b.day+': '+b.carousel));
+ var ch=el('div','ch');ch.append(el('span','kw','Comment “'+b.keyword+'”'),el('span','',b.hook));bd.append(ch);
+ var L=el('div','links'),n=String(b.no).padStart(2,'0');
+ [['Promo image','promo/'+n+'.png'],['Free PDF','pdf/'+n+'.pdf'],[b.full?'Member book':'Member book outline',b.full||b.outline]].forEach(function(x,i){var l=el('a','btn'+(i===0?' pri':''),x[0]);l.href=x[1];l.target='_blank';l.rel='noopener';L.append(l)});bd.append(L);
+ [['LinkedIn post',b.post],['Reply to a comment',b.reply]].forEach(function(x){var d=el('details');d.append(el('summary','',x[0]));d.append(el('pre','',x[1]));var c=el('button','btn','Copy');c.type='button';c.dataset.l='Copy';c.onclick=function(){copy(x[1],c)};d.append(c);bd.append(d)});
+ var rv=el('div','rev');
+ CH.forEach(function(c){var l=el('label'),i=el('input');i.type='checkbox';i.checked=!!R.c[c[0]];i.onchange=function(){R.c[c[0]]=i.checked;save()};l.append(i,document.createTextNode(c[1]));rv.append(l)});
+ var se=el('select');[['todo','To review'],['approved','Approved'],['change','Needs a change'],['posted','Posted']].forEach(function(o){var op=el('option','',o[1]);op.value=o[0];se.append(op)});se.value=R.s;se.setAttribute('aria-label','Status');
+ se.onchange=function(){R.s=se.value;a.className='item s-'+R.s;save()};
+ var u=el('input');u.type='url';u.placeholder='LinkedIn post link';u.value=R.u||'';u.onchange=function(){R.u=u.value;save()};
+ var t=el('textarea','full');t.rows=2;t.placeholder='Notes, comments received, community joins';t.value=R.n||'';t.onchange=function(){R.n=t.value;save()};
+ rv.append(se,u,t);bd.append(rv);a.append(bd);return a}
+function draw(){var q=document.getElementById('q').value.toLowerCase(),f=document.getElementById('f').value,m=document.getElementById('list');m.innerHTML='';
+ B.filter(function(b){var s=(S.r[b.id]||{}).s||'todo';return(!f||s===f)&&(!q||(b.book+' '+b.lab+' '+b.keyword+' '+b.acr).toLowerCase().indexOf(q)>=0)}).forEach(function(b){m.append(card(b))});stats()}
+document.getElementById('q').oninput=draw;document.getElementById('f').onchange=draw;
+document.getElementById('bk').onclick=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='lead-magnets-reviews.json';a.click()};
+document.getElementById('ld').onchange=function(e){var f=e.target.files[0];if(!f)return;f.text().then(function(t){try{var o=JSON.parse(t);if(o&&o.r){S=o;save();draw()}}catch(x){}})};
+load();draw();
+})();
+</script>
+<script src="https://nbnayak88.github.io/learning-township/assets/success-ai.js" defer></script>
+</body></html>
