@@ -5,6 +5,8 @@ Worked example: a SAP Enable Now implementation (Manager, Producer, Instant Prod
 
 Not repeated from Book 04 (Runbook): running the product (roles in operation, incidents, monitoring, upgrades). This book stops at handover.
 
+**"Do You Know?" trivia (Dec 2026):** every lab ends with one verified fact and prints its source. The facts are in `spec.json` under each lab's `trivia` key. The shared builder does not print that key yet, so a plain rebuild leaves the boxes out.
+
 Files: the PDF is kept outside the repo (too large). `index.html` + `assets/` (online edition), `spec.json`. The Excel workbook and fillable HTML are not produced in this edition.
 
 ## Verify before print

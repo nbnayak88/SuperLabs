@@ -205,6 +205,13 @@
        "A review can compare the build with the decisions.",
        "A second tenant can be set up from the same page, so the work is not repeated from memory."
       ]
+     },
+     "trivia": {
+      "head": "Three Notebooks, Almost 3,000 Theorems",
+      "fact": "The mathematician Srinivasa Ramanujan left three notebooks holding almost 3,000 theorems, nearly all written down without proof. Editing them became a long project of its own. In the volume published in 1985, every theorem is either proved or matched to a reference where a proof can be found.",
+      "link_to_lab": "Record the reason beside every setting, so nobody has to work it out again after you.",
+      "source_name": "Springer: Ramanujan's Notebooks, Part I",
+      "source_url": "https://www.springer.com/gp/book/9780387961101"
      }
     },
     {
@@ -338,6 +345,13 @@
        "Write the value chosen and the place it was set, for example Manager, Administration, User.",
        "Add the reason, the owner, the date and the evidence file name."
       ]
+     },
+     "trivia": {
+      "head": "A Pyramid Builder's Daily Work Log",
+      "fact": "An Egyptian inspector named Merer kept a written log while his team shipped limestone blocks by boat for the Great Pyramid, more than 4,500 years ago. Entries ran day by day in a two-column timetable covering several months. The papyri were found in 2013 at Wadi el-Jarf on the Red Sea.",
+      "link_to_lab": "Write each entry on the day you do the work, not at the end of the phase.",
+      "source_name": "History.com: Egypt's Oldest Papyri Detail Great Pyramid Construction",
+      "source_url": "https://www.history.com/articles/egypts-oldest-papyri-detail-great-pyramid-construction"
      }
     },
     {
@@ -471,6 +485,13 @@
        "A later change to the default affects users created after it, so the date matters.",
        "The project needs the default checked against its own access design, as the version may differ."
       ]
+     },
+     "trivia": {
+      "head": "Bell Wrote Down the First Call",
+      "fact": "On 10 March 1876 Alexander Graham Bell spoke into a transmitter to Thomas Watson in another room: \"Mr. Watson, come here, I want to see you.\" Bell's notebook page for that day holds the words and a diagram of the transmitter. The notebook survives in the Library of Congress.",
+      "link_to_lab": "Make your first entry complete: what you set up, what you tried and what happened.",
+      "source_name": "Linda Hall Library: Alexander Graham Bell, Scientist of the Day",
+      "source_url": "https://www.lindahall.org/about/news/scientist-of-the-day/alexander-graham-bell/"
      }
     },
     {
@@ -604,6 +625,13 @@
        "Authoring needs the landscape and standards from Prepare.",
        "Move authoring into Realize and add a content test gate."
       ]
+     },
+     "trivia": {
+      "head": "Eiffel's Tower Began as 4,300 Drawings",
+      "fact": "The Eiffel Tower went up in just 22 months because the thinking was done first. The project produced 700 engineering drawings and 3,600 workshop plans, and the sizes of its 18,000 parts were calculated before assembly. Parts that arrived with a defect were sent back to the factory.",
+      "link_to_lab": "Name the deliverable each phase must hand over before the next phase starts to build.",
+      "source_name": "Official Eiffel Tower site: The construction of the Eiffel Tower, an exemplary project",
+      "source_url": "https://www.toureiffel.paris/en/news/130-years/construction-eiffel-tower-exemplary-project"
      }
     },
     {
@@ -737,6 +765,13 @@
        "One place to look up the approved process names.",
        "A rule that the title carries the language suffix."
       ]
+     },
+     "trivia": {
+      "head": "Two Words to Name Every Plant",
+      "fact": "Species Plantarum, published by Carl Linnaeus in 1753, was the first work to use two-word scientific names consistently for plants. It aimed to list every genus and species of plant known in Europe at the time. Botanists still treat it as the starting point for naming most plants.",
+      "link_to_lab": "Agree one short naming pattern early and apply it to every workarea, project and object.",
+      "source_name": "The Linnean Society: Species Plantarum at 270",
+      "source_url": "https://www.linnean.org/news/2023/09/06/species-plantarum-at-270"
      }
     }
    ]
@@ -881,6 +916,13 @@
        "Take the baseline from the last three months.",
        "Set a target and a date."
       ]
+     },
+     "trivia": {
+      "head": "Fifty-Seven Days for One Baseline",
+      "fact": "India's Great Trigonometrical Survey began with one line. From 10 April 1802, William Lambton's team measured about seven and a half miles with a hundred-foot chain, using thermometers to correct for heat. The task took 57 days, and the triangles of the survey were built out from that baseline.",
+      "link_to_lab": "Measure your baseline with care now, because every later adoption figure will be compared with it.",
+      "source_name": "EBSCO Research Starters: Lambton's Trigonometrical Survey of India",
+      "source_url": "https://www.ebsco.com/research-starters/history/lambtons-trigonometrical-survey-india"
      }
     },
     {
@@ -1014,6 +1056,13 @@
        "Check the current guide for your release.",
        "Ask SAP support if the two differ."
       ]
+     },
+     "trivia": {
+      "head": "Gutenberg Offered Paper and Vellum Editions",
+      "fact": "The Gutenberg Bible, printed in Mainz around 1455, came in two materials. Of roughly 180 copies, 145 were on paper and 35 were on vellum, a treated calfskin. The Library of Congress owns one of only three vellum copies known to be complete.",
+      "link_to_lab": "The content can be the same while the edition differs, so record which edition you chose and why.",
+      "source_name": "Library of Congress: The Gutenberg Bible",
+      "source_url": "https://www.loc.gov/exhibits/bibles/interactives/gutenberg/index.html"
      }
     },
     {
@@ -1147,6 +1196,13 @@
        "Record the languages and who translates.",
        "Decide the rollout order by language."
       ]
+     },
+     "trivia": {
+      "head": "One Weight System Across Indus Settlements",
+      "fact": "Cube-shaped weights found at Harappa and other Indus settlements follow one shared system. The smaller sizes double each time: 1, 2, 4, 8, 16, 32. The smallest in the series weighs only 0.856 grams, and the most common weighs about 13.7 grams.",
+      "link_to_lab": "Try the shared standard first, and ask for something special only when the standard truly fails.",
+      "source_name": "Harappa.com: Cubical Weights",
+      "source_url": "https://www.harappa.com/blog/cubical-weights"
      }
     },
     {
@@ -1280,6 +1336,13 @@
        "If not, record the risk that the tour breaks on change.",
        "Choose a different step or a Help Topic bubble."
       ]
+     },
+     "trivia": {
+      "head": "How Whitworth Found a Common Screw",
+      "fact": "Joseph Whitworth did not invent a screw standard at a desk. He collected screw bolts from the main workshops across England, compared them, and settled on an average pitch for each diameter and a single thread angle of 55 degrees. Railway companies, which had all used different threads, then adopted it.",
+      "link_to_lab": "Collect what people really use before you decide which gaps are worth filling.",
+      "source_name": "Grace's Guide to British Industrial History: Joseph Whitworth",
+      "source_url": "https://www.gracesguide.co.uk/Joseph_Whitworth"
      }
     },
     {
@@ -1413,6 +1476,13 @@
        "It needs an owner and a test.",
        "Record it as an upgrade risk."
       ]
+     },
+     "trivia": {
+      "head": "Change the Cards, Keep the Loom",
+      "fact": "Joseph Marie Jacquard's loom, invented in 1804, took its instructions from interchangeable punched cards. Where a card had a hole, a pin passed through and its thread was raised; where there was none, the thread stayed down. The loom is often described as a forerunner of the modern computer.",
+      "link_to_lab": "Configuration is changing the cards; an extension is rebuilding the loom. Prefer the cards.",
+      "source_name": "Science Museum Group: Ribbon loom with jacquard head",
+      "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8404795/ribbon-loom-with-jacquard-head"
      }
     },
     {
@@ -1546,6 +1616,13 @@
        "Then the context the content is filed under.",
        "Record the fix in the change log."
       ]
+     },
+     "trivia": {
+      "head": "A Toy Kit Inspired Library Classification",
+      "fact": "In London in 1924, the Indian librarian S. R. Ranganathan watched a salesman build different toys from the same Meccano parts. It led to a way of building a book's class number from separate concepts. The Colon Classification was tried in the Madras University library and first published in 1933.",
+      "link_to_lab": "Design small, reusable content parts, then combine them, instead of one fixed folder for every case.",
+      "source_name": "ISKO Encyclopedia of Knowledge Organization: Colon Classification",
+      "source_url": "https://isko.org/cyclo/colon_classification"
      }
     },
     {
@@ -1679,6 +1756,13 @@
        "A rule to re-record or adjust content per environment.",
        "A test step that compares the screens."
       ]
+     },
+     "trivia": {
+      "head": "The Wrights Failed Safely in a Tunnel",
+      "fact": "After disappointing gliders in 1900 and 1901, the Wright brothers moved their experiments into a small wind tunnel. From September to December 1901 they tried between one and two hundred model wings and studied about 30 in detail. That data shaped the 1902 aircraft, which overcame the earlier problems.",
+      "link_to_lab": "A test environment lets you try many versions cheaply before anyone depends on the result.",
+      "source_name": "NASA Glenn: 1901 Wind Tunnel Tests",
+      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-tests/"
      }
     },
     {
@@ -1812,6 +1896,13 @@
        "Check whether the old version was imported by mistake.",
        "Re-export the right version and repeat the check."
       ]
+     },
+     "trivia": {
+      "head": "Fifty-Eight Boxes That Changed Shipping",
+      "fact": "On 26 April 1956 the converted tanker Ideal-X left Newark, New Jersey, carrying 58 aluminium truck bodies, and reached Houston five days later. Its owner, Malcom McLean, later let the whole industry use his company's corner-fitting patents free of royalties, so containers everywhere could share the same fittings.",
+      "link_to_lab": "Package content the same way every time, and any environment can receive it without repacking.",
+      "source_name": "Smithsonian Magazine: The Now-Ubiquitous Shipping Container Was an Idea Before Its Time",
+      "source_url": "https://www.smithsonianmag.com/innovation/shipping-container-idea-before-time-180963730/"
      }
     },
     {
@@ -1945,6 +2036,13 @@
        "Write a test that shows the report has no personal names.",
        "Attach the evidence to the entry."
       ]
+     },
+     "trivia": {
+      "head": "Baghdad's Guide to Reading Secret Letters",
+      "fact": "Around the year 850, the Baghdad scholar al-Kindi wrote a treatise on deciphering secret messages. It explained that you can count how often each symbol appears and match the most common ones to the most common letters. Researchers later found the manuscript in an Ottoman archive in Istanbul.",
+      "link_to_lab": "Patterns can reveal what names hide, so review usage data for privacy as well as content.",
+      "source_name": "Simon Singh: Arab Code Breakers",
+      "source_url": "https://simonsingh.net/media/articles/maths-and-science/arab-code-breakers"
      }
     },
     {
@@ -2078,6 +2176,13 @@
        "The rule that the deputy may sign.",
        "The latest date to sign before the next step slips."
       ]
+     },
+     "trivia": {
+      "head": "Sign-Off Rolled Into Wet Clay",
+      "fact": "The first cylinder seals were probably made more than 5,000 years ago in what is now called the Middle East. Owners rolled the small carved cylinders over clay tablets and clay envelopes, leaving a mark that worked much like a signature. People made and used them for over 3,000 years.",
+      "link_to_lab": "A sign-off should leave a visible mark that shows who approved and what they approved.",
+      "source_name": "The Metropolitan Museum of Art: Cylinder Seals, Tiny Treasures That Leave a Big Impression",
+      "source_url": "https://www.metmuseum.org/pt/perspectives/cylinder-seals-tiny-treasures-that-leave-a-big-impression"
      }
     }
    ]
@@ -2222,6 +2327,13 @@
        "Help type: a Guided Tour on the submission screen.",
        "Measure: fewer returned reports in the first month."
       ]
+     },
+     "trivia": {
+      "head": "An Aircraft Described Before It Existed",
+      "fact": "In December 1907 the US Army Signal Corps asked for a flying machine by listing what it had to do. It should carry two people, reach 40 miles an hour in still air, stay up for at least an hour, and be put together in about one hour. The Wright machine was bought.",
+      "link_to_lab": "Write requirements as results someone can test, and leave the builder room to choose the design.",
+      "source_name": "Air and Space Forces Magazine: The Army's Specification No. 486",
+      "source_url": "https://www.airandspaceforces.com/article/1002keeperfile/"
      }
     },
     {
@@ -2355,6 +2467,13 @@
        "The log shows who changed it last.",
        "Revert to the old value if the test fails."
       ]
+     },
+     "trivia": {
+      "head": "One Setting Tunes the Orchestra",
+      "fact": "ISO has a standard for a single note. ISO 16, published in 1975, fixes the A in the treble stave at 440 hertz. The whole abstract is one sentence long, and the standard was reviewed and confirmed again in 2022.",
+      "link_to_lab": "Write each server setting the same way: one name, one value and one review date.",
+      "source_name": "ISO: ISO 16:1975 Acoustics, Standard tuning frequency",
+      "source_url": "https://www.iso.org/standard/3601.html"
      }
     },
     {
@@ -2488,6 +2607,13 @@
        "Five users can share a workarea with language filters.",
        "Record the decision and the review date."
       ]
+     },
+     "trivia": {
+      "head": "Jaipur Was Planned in Sectors",
+      "fact": "Sawai Jai Singh II founded the walled city of Jaipur in 1727 on open plain, following a grid plan read through Vedic architecture. The city was organised into sectors called chowkris. Markets, shops, homes and temples along the main streets were given matching fronts.",
+      "link_to_lab": "Draw the units and workareas on one page before the first person moves in.",
+      "source_name": "UNESCO World Heritage Centre: Jaipur City, Rajasthan",
+      "source_url": "https://whc.unesco.org/ES/list/1605"
      }
     },
     {
@@ -2621,6 +2747,13 @@
        "Grant it only to a named person with an end date.",
        "Record the approval in the workbook."
       ]
+     },
+     "trivia": {
+      "head": "Three Puppeteers Move One Puppet",
+      "fact": "In Japan's Bunraku puppet theatre, three puppeteers work a single large puppet in full view of the audience. A narrator voices every character, and a musician plays the three-stringed shamisen. The style of staging was in place by the middle of the eighteenth century.",
+      "link_to_lab": "Give each person one clear role, and the audience sees one smooth performance.",
+      "source_name": "UNESCO Intangible Cultural Heritage: Ningyo Johruri Bunraku puppet theatre",
+      "source_url": "https://ich.unesco.org/en/RL/ningyo-johruri-bunraku-00064"
      }
     },
     {
@@ -2754,6 +2887,13 @@
        "Correct the source data so emails are unique.",
        "Re-run the sync for the group and compare counts."
       ]
+     },
+     "trivia": {
+      "head": "A Road Contract Signed by Hand",
+      "fact": "In 1858 at Jungipoor in Bengal, William Herschel inked the palm and fingers of a supplier, Rajyadhar Konai, and pressed the whole hand on the back of a road-metalling contract. The aim was to make the agreement hard to deny. Herschel later found that single fingers served even better.",
+      "link_to_lab": "Identity ties an action to one person, so settle sign-in before you share out rights.",
+      "source_name": "Project Gutenberg: The Origin of Finger-Printing, by William J. Herschel",
+      "source_url": "https://gutenberg.org/cache/epub/34859/pg34859-images.html"
      }
     },
     {
@@ -2887,6 +3027,13 @@
        "Whether sharing breaks the licence terms.",
        "Record the decision and the version of the guide."
       ]
+     },
+     "trivia": {
+      "head": "The Typewriter Took Years to Be Ready",
+      "fact": "Christopher Sholes and partners had a typewriter patent in 1868, but mass production began only in 1874, after years of refining and testing. An early prototype used eleven piano keys. Remington's first models were made by workers who specialised in sewing machines.",
+      "link_to_lab": "Try the authoring tool with real authors and fix the set-up before you roll it out.",
+      "source_name": "Wisconsin 101, University of Wisconsin: Sholes and Glidden Typewriter",
+      "source_url": "https://wi101.wisc.edu/object-history-sholes-glidden-typewriter"
      }
     },
     {
@@ -3020,6 +3167,13 @@
        "Apply it to both.",
        "Record the example in the guide."
       ]
+     },
+     "trivia": {
+      "head": "A Style Sheet That Became a Book",
+      "fact": "When the University of Chicago Press opened in 1891, its staff soon saw that consistency mattered, so they drew up a style sheet and shared it across the university. By 1906 it had grown into a published book, the first edition of what is now The Chicago Manual of Style.",
+      "link_to_lab": "Start your authoring standard as one shared page, and let real questions make it grow.",
+      "source_name": "University of Chicago News: The Chicago Manual of Style, explained",
+      "source_url": "https://news.uchicago.edu/explainer/chicago-manual-style-explained"
      }
     },
     {
@@ -3153,6 +3307,13 @@
        "Check other steps for personal data.",
        "Record the check in the content sheet."
       ]
+     },
+     "trivia": {
+      "head": "The Flight Simulator From an Organ Workshop",
+      "fact": "Edwin Link worked in the family organ business and earned a pilot's licence in 1927. Believing a machine could teach basic flying cheaply, Link built a trainer that sat on four air bellows and could turn, pitch and bank. It trained pilots to fly by instruments, so they were no longer limited to clear daylight.",
+      "link_to_lab": "Pick one real task and let people practise it fully where a mistake costs nothing.",
+      "source_name": "ASME: Link C-3 Flight Trainer, Landmark 210",
+      "source_url": "https://www.asme.org/about-asme/engineering-history/landmarks/210-link-c-3-flight-trainer"
      }
     },
     {
@@ -3286,6 +3447,13 @@
        "Add the review step to the workbook.",
        "Record the owner of the rule."
       ]
+     },
+     "trivia": {
+      "head": "A Dictionary Built by Volunteer Readers",
+      "fact": "When James Murray became editor of the Oxford English Dictionary in 1879, an appeal went out for a thousand readers to find examples of words in use. A year later there were 754 of them. Until that date, everyone who gathered quotations for the dictionary had been a volunteer.",
+      "link_to_lab": "Tell subject experts exactly what to capture, and let editors shape what they send.",
+      "source_name": "Examining the OED, Hertford College, Oxford: Reading and readers",
+      "source_url": "https://oed.hertford.ox.ac.uk/quotations/reading-and-readers/"
      }
     },
     {
@@ -3419,6 +3587,13 @@
        "Use another adoption platform for that application.",
        "Record the gap and the decision."
       ]
+     },
+     "trivia": {
+      "head": "Opera Gained a Line of Help",
+      "fact": "On 21 January 1983 the Canadian Opera Company in Toronto introduced surtitles, a translation shown to the audience during the performance. The opera was Strauss's Elektra, and the idea came from the company's general director, Lotfi Mansouri. The music on stage did not have to change.",
+      "link_to_lab": "SAP Companion works the same way: help appears beside the application and leaves the application alone.",
+      "source_name": "Encyclopedia.com: Surtitles",
+      "source_url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/surtitles"
      }
     },
     {
@@ -3552,6 +3727,13 @@
        "The test to run after each release.",
        "The fallback, such as a Help Topic bubble."
       ]
+     },
+     "trivia": {
+      "head": "Faraday Numbered 16,041 Diary Entries",
+      "fact": "Michael Faraday gave the entries in a laboratory diary running numbers, reaching 16,041 in March 1860. Loose slips and indexes could then point to an entry by its number alone. A historian of science argues that this fixed address scheme is what made all the other finding aids work.",
+      "link_to_lab": "Give each screen element an identifier that never moves, and your help will always find it.",
+      "source_name": "Physics Education, R. D. Tweney: Faraday's notebooks, the active organization of creative science",
+      "source_url": "https://www.gwern.net/doc/cs/linkrot/archiving/1991-tweney.pdf"
      }
     },
     {
@@ -3685,6 +3867,13 @@
        "Pick changes that cause errors if missed.",
        "Defer the rest to the release page."
       ]
+     },
+     "trivia": {
+      "head": "Weekly Updates for Every Sea Chart",
+      "fact": "A sea chart may have been printed ten or more years ago, yet ships still rely on it. The US Navy's Hydrographic Office published its first Notice to Mariners in 1869 and moved to weekly issues in 1886. Each one lists changes such as new jetties, wrecks and moved buoys.",
+      "link_to_lab": "Tell users what changed in each release, instead of asking them to read everything again.",
+      "source_name": "National Geospatial-Intelligence Agency: Dive into NGA's Notice to Mariners",
+      "source_url": "https://www.nga.mil/news/Dive_into_NGAs_Notice_to_Mariners.html"
      }
     },
     {
@@ -3818,6 +4007,13 @@
        "Record the changed step and reason.",
        "Test with a German-speaking user."
       ]
+     },
+     "trivia": {
+      "head": "Ashoka's Message in the Local Language",
+      "fact": "The Indian emperor Ashoka, who reigned from 268 to 232 BCE, had edicts carved on rocks, pillars and cave walls across a wide realm. Most were written in Brahmi script. One in what is now Afghanistan was also given in Greek and Aramaic.",
+      "link_to_lab": "Keep one core message, then prepare the language version each place can really read.",
+      "source_name": "World History Encyclopedia: The Edicts of Ashoka the Great",
+      "source_url": "https://www.worldhistory.org/Edicts_of_Ashoka/"
      }
     },
     {
@@ -3951,6 +4147,13 @@
        "Record the decision.",
        "Re-check the link at the gate."
       ]
+     },
+     "trivia": {
+      "head": "Exam Papers Marked by Number Only",
+      "fact": "In Song dynasty China, officials changed the civil service examinations so that markers could not favour people they knew. Candidates' names were replaced with numbers. Clerks then copied out each paper again, so that nobody could recognise the handwriting.",
+      "link_to_lab": "Give every test case a number, and let someone other than the author judge the result.",
+      "source_name": "Asia for Educators, Columbia University: Song Dynasty China, The Song Confucian Revival",
+      "source_url": "https://afe.easia.columbia.edu/songdynasty-module/confucian-scholar.html"
      }
     }
    ]
@@ -4095,6 +4298,13 @@
        "A rule that edits go through the log.",
        "A weekly merge with the owner."
       ]
+     },
+     "trivia": {
+      "head": "China's Building Manual of 1103",
+      "fact": "In 1103 the Song court published the Yingzao Fashi, a building manual compiled by Li Jie, an official in charge of state buildings. Its 34 chapters open by defining the main terms. The rest sets out units of measurement, design standards and construction principles, with drawings of the parts.",
+      "link_to_lab": "A good template defines its terms first, then its units, then the standard way to build.",
+      "source_name": "Cambridge University Press, Architectural History: Yingzao fashi, Twelfth-Century Chinese Building Manual",
+      "source_url": "https://www.cambridge.org/core/journals/architectural-history/article/yingzao-fashi-twelfthcentury-chinese-building-manual/0DF2D645F318E926B9A7C409795D5012"
      }
     },
     {
@@ -4228,6 +4438,13 @@
        "Raise it with the change owner.",
        "Test in QAS now and record, or revert."
       ]
+     },
+     "trivia": {
+      "head": "Twelve Centuries of Cherry Blossom Dates",
+      "fact": "Kyoto has a record of peak cherry blossom dates that begins in the year 812. Professor Yasuyuki Aono rebuilt much of it from centuries of local diaries and chronicles. The record now helps scientists study climate, because the trees flower earlier in warmer springs.",
+      "link_to_lab": "Log the same facts in the same form each time, and the log becomes evidence.",
+      "source_name": "Our World in Data: Our data scientist Tuna Acisu's successful quest to continue a 1,200-year climate record",
+      "source_url": "https://ourworldindata.org/tuna-acisus-successful-quest-to-save-a-1200-year-old-climate-dataset"
      }
     },
     {
@@ -4361,6 +4578,13 @@
        "Escalate the open ones to the sponsor.",
        "Record the risk in the log."
       ]
+     },
+     "trivia": {
+      "head": "Three Questions From a Roman Architect",
+      "fact": "The Roman architect Vitruvius, who lived in the first century BCE, asked three things of a good building: durability, utility and beauty. They appear in De Architectura, the only text on architecture to survive from antiquity. Leon Battista Alberti brought the ideas back into use in the Renaissance.",
+      "link_to_lab": "Ask the same of your design: will it last, does it help, is it pleasant?",
+      "source_name": "Danish Architecture Center: Vitruvius' Three Principles of Architecture",
+      "source_url": "https://dac.dk/en/magazine/vitruvius-three-principles-of-architecture-durability-utility-and-beauty"
      }
     },
     {
@@ -4494,6 +4718,13 @@
        "A script for the learner view.",
        "Add it to every script."
       ]
+     },
+     "trivia": {
+      "head": "Facts, Not Opinions, in a Test",
+      "fact": "David Kirkaldy patented a giant materials testing machine in 1863 and opened a testing works in London on 1 January 1866. More than 47 feet long, the machine could load a sample with about a million pounds of force. The museum there today still uses the phrase \"Facts not Opinions\".",
+      "link_to_lab": "Write a measurable expected result for every test, so the outcome is a fact.",
+      "source_name": "Kirkaldy Testing Works: About",
+      "source_url": "https://testingworks.org.uk/about"
      }
     },
     {
@@ -4627,6 +4858,13 @@
        "A Learning tile.",
        "Record and measure it."
       ]
+     },
+     "trivia": {
+      "head": "A Satellite Taught 2,400 Indian Villages",
+      "fact": "In 1975 and 1976 India ran the Satellite Instructional Television Experiment, known as SITE. Development programmes sent through the ATS-6 satellite reached 2,400 villages in six states. ISRO credits the project with training 50,000 primary school science teachers in one year.",
+      "link_to_lab": "Plan training for the furthest user first, then choose the channel that reaches them.",
+      "source_name": "ISRO: Genesis",
+      "source_url": "https://www.isro.gov.in/genesis.html"
      }
     },
     {
@@ -4760,6 +4998,13 @@
        "Rewrite what still matters.",
        "Record the decision."
       ]
+     },
+     "trivia": {
+      "head": "A Temple Moved Block by Numbered Block",
+      "fact": "To save Egypt's Abu Simbel temples from rising water, workers began sawing them apart in November 1963. More than a thousand blocks of about 30 tons each were numbered, stored and put back together 64 metres higher. The temples opened at their new site on 22 September 1968.",
+      "link_to_lab": "Number every item before you move it, and prove the full set arrived.",
+      "source_name": "UNESCO World Heritage Centre: Working Together, Abu Simbel",
+      "source_url": "https://whc.unesco.org/en/story-abu-simbel"
      }
     },
     {
@@ -4893,6 +5138,13 @@
        "Move work earlier.",
        "Rehearse again."
       ]
+     },
+     "trivia": {
+      "head": "The Morning Sweden Changed Sides",
+      "fact": "Sweden moved from driving on the left to driving on the right on 3 September 1967. Parliament had decided in 1963, and years of publicity followed, with a pamphlet for every household. At 4:50 that morning drivers stopped, changed sides and waited ten minutes before moving off slowly.",
+      "link_to_lab": "Fix the minute of the switch, prepare for months, and start slowly afterwards.",
+      "source_name": "Popular Science: In 1967, 2 million Swedes started driving on the other side of the road",
+      "source_url": "https://www.popsci.com/technology/sweden-switch-sides-of-road/"
      }
     },
     {
@@ -5026,6 +5278,13 @@
        "Plan training before go-live.",
        "Record the risk."
       ]
+     },
+     "trivia": {
+      "head": "Detroit Put Amber Between the Lights",
+      "fact": "Early electric traffic signals used only red and green. In 1920 William Potts, a Detroit police officer, added an amber caution light in a signal at Woodward Avenue and Fort Street. The three-colour pattern had become the standard by the middle of the 1930s.",
+      "link_to_lab": "Define what amber means before the review, or it becomes a polite word for red.",
+      "source_name": "The Henry Ford: First Tri-Color, Four-Directional Traffic Signal, 1920",
+      "source_url": "https://www.thehenryford.org/collections/explore/artifact/227457"
      }
     },
     {
@@ -5159,6 +5418,13 @@
        "Re-issue the pack.",
        "Record the correction."
       ]
+     },
+     "trivia": {
+      "head": "A Shrine Rebuilt to Pass On Skills",
+      "fact": "At Ise in Japan, the wooden buildings of the two main shrines are rebuilt every twenty years, a tradition dated back to 690. The 62nd rebuilding was held in 2013. The cycle also means that old building techniques keep passing from one generation to the next.",
+      "link_to_lab": "Hand over by doing the work together, because a file alone does not carry skill.",
+      "source_name": "Japan Ministry of Land, Infrastructure, Transport and Tourism: Ise Jingu",
+      "source_url": "https://www.mlit.go.jp/tagengo-db/en/H30-00745.html"
      }
     },
     {
@@ -5292,6 +5558,13 @@
        "Rate the risk.",
        "Record the date."
       ]
+     },
+     "trivia": {
+      "head": "Maker's Marks on the Terracotta Army",
+      "fact": "Many of China's terracotta warriors carry stamped or cut marks, including what seem to be the names of the artisans who made them. Most were added before firing. Researchers at UCL and their colleagues link the marks to checks on quality and quantity across a huge production effort.",
+      "link_to_lab": "Link each item to its owner and test, so any question can be followed back.",
+      "source_name": "UCL Discovery: Marking practices and the making of the Qin Terracotta Army",
+      "source_url": "https://discovery-pp.ucl.ac.uk/id/eprint/1504424/1/bevan_Lietal16_postprint.pdf"
      }
     }
    ]
@@ -5436,6 +5709,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "The Specialist Behind Drake's Oil Well",
+      "fact": "Edwin Drake, looking for oil near Titusville, Pennsylvania, hired William Smith as driller. Smith was a blacksmith with some experience of working on salt wells. The two developed a method of putting a cast iron pipe down the well, drilled about three feet a day, and struck oil at 69.5 feet in August 1859.",
+      "link_to_lab": "Record each contractor's skills and proof of training before the first day on site.",
+      "source_name": "HistoryNet: The Small Pennsylvania Town Where the US Oil Industry Started",
+      "source_url": "https://historynet.com/first-oil-town-america/"
      }
     },
     {
@@ -5569,6 +5849,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "A Complaint About Copper, in Clay",
+      "fact": "A clay tablet found at Ur, now in the British Museum, holds an angry letter from a customer named Nanni to the copper merchant Ea-nasir. Nanni had been promised good copper but was offered poor quality. The letter says that in future Nanni will choose the ingots in person.",
+      "link_to_lab": "Agree the grade and the inspection step in writing before the batch leaves the plant.",
+      "source_name": "University of Liverpool: The oldest complaint in the world, a trip to the British Museum",
+      "source_url": "https://www.liverpool.ac.uk/archaeology-classics-and-egyptology/blog/2025/oldest-complaint-in-the-world-british-museum/"
      }
     },
     {
@@ -5702,6 +5989,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "Mill Bells That Followed the Seasons",
+      "fact": "The textile mills of Lowell, Massachusetts, ran on a timetable of bells. In the 1851 version, the first bell rang between 4:30 and 5:30 in the morning depending on the season, and meal breaks moved during the year too. Yard gates opened with the bells and stayed open for only ten minutes.",
+      "link_to_lab": "Shift rules change with the calendar, so record dates and exceptions, not only the normal pattern.",
+      "source_name": "Tsongas Industrial History Center, UMass Lowell: Time Table of the Lowell Mills",
+      "source_url": "https://tihc.uml.edu/bringing-history-home/page_03/textb.htm"
      }
     },
     {
@@ -5835,6 +6129,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "How Harvey Girls Learned the Way",
+      "fact": "Fred Harvey set out to run the most refined restaurants in the American West. Newspaper advertisements offered young women a fair wage, steady work, a uniform, a place to live and a travel ticket. Staff then followed the \"Harvey Way\", which put customer service first.",
+      "link_to_lab": "Seasonal staff do well when the offer is clear and the standard is taught the same way.",
+      "source_name": "US National Park Service: Harvey Girls, Petrified Forest",
+      "source_url": "https://www.nps.gov/pefo/learn/historyculture/harvey-girls.htm"
      }
     },
     {
@@ -5968,6 +6269,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "The First Scan Was Chewing Gum",
+      "fact": "On 26 June 1974 a Marsh supermarket in Troy, Ohio, became the first to use scanners that read the new Universal Product Code. The first item bought that way was a pack of Wrigley's chewing gum. A scanner from that store is now in the Smithsonian's collection.",
+      "link_to_lab": "A new code pays off only when every worker who handles it knows how to use it.",
+      "source_name": "Smithsonian Institution: Supermarket Scanner",
+      "source_url": "https://si.edu/object/supermarket-scanner:nmah_892778"
      }
     },
     {
@@ -6101,6 +6409,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "Surgeons Who Practised on Watermelons First",
+      "fact": "The ancient Indian surgeon Sushruta expected new students to study for at least six years before their training began. Practice came on models. Students made cuts in vegetables and fruit such as watermelon and cucumber, and practised probing on worm-eaten wood.",
+      "link_to_lab": "Set training and practice as conditions a worker must meet before a role is switched on.",
+      "source_name": "National Journal of Maxillofacial Surgery (PMC): Sushruta, The father of surgery",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5512402"
      }
     },
     {
@@ -6234,6 +6549,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "Osaka's Rice Market Had Formal Rules",
+      "fact": "In 1730 Japan's Tokugawa shogunate officially authorised trading at the Dojima Rice Exchange in Osaka. The exchange had members and a clearing function, much like modern ones. Many of the trading rules and practices worked out there were carried over to later exchanges.",
+      "link_to_lab": "Record which authority approved each rule, and the date from which it applies.",
+      "source_name": "Japan Exchange Group: Dojima Rice Exchange",
+      "source_url": "https://www.jpx.co.jp/dojima/en/index.html"
      }
     },
     {
@@ -6367,6 +6689,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "Unicode Grew From a Conversation",
+      "fact": "Unicode began in late 1987 after discussions between engineers at Apple and Xerox, among them Joe Becker, Lee Collins and Mark Davis. The name points to three goals: universal, uniform and unique. The organisation behind it was incorporated in California on 3 January 1991.",
+      "link_to_lab": "For a global rollout, agree shared codes first, then let every country add its language.",
+      "source_name": "Unicode: History of Unicode, Summary Narrative",
+      "source_url": "https://www.unicode.org/history/summary.html"
      }
     },
     {
@@ -6500,6 +6829,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "The Voice That Changed Telephone Service",
+      "fact": "Early telephone companies hired teenage boys as operators, but they were known for pranks and for swearing at callers. In 1878 Emma Nutt, who had worked in a telegraph office, became an operator in Boston. The first day went well, and Nutt's sister Stella was hired that same day.",
+      "link_to_lab": "Service teams need guided practice in how to treat people, not only which button to press.",
+      "source_name": "Smithsonian Magazine: Long Before Siri, Emma Nutt's Voice Was on the Other End of the Line",
+      "source_url": "https://www.smithsonianmag.com/smart-news/long-siri-emma-nutts-voice-was-other-end-line-180964651/"
      }
     },
     {
@@ -6633,6 +6969,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "Darjeeling's Streets Lit by Mountain Water",
+      "fact": "In 1897 engineers finished a small hydroelectric scheme at Darjeeling, less than a year after work began. Water ran down two steel pipes to a power house, and a three-mile overhead line carried the electricity. One engineer reported that the same alternators were still working in 1934.",
+      "link_to_lab": "Field equipment can outlive its first team, so write records the next crew can use.",
+      "source_name": "The Institution of Engineering and Technology Archives: Darjeeling hydro power system",
+      "source_url": "https://www.theiet.org/membership/library-and-archives/the-iet-archives/archives-highlights/darjeeling-hydro-power-system"
      }
     },
     {
@@ -6766,6 +7109,13 @@
        "Record the test that finds it.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "Domesday Asked Every Manor Alike",
+      "fact": "William the Conqueror ordered a survey of English land at Christmas 1085, and it was carried out the next year. Commissioners put the same questions to each place: what is the manor called, who held it in King Edward's time, and who holds it now? The result was Domesday Book.",
+      "link_to_lab": "Ask the same questions of every property and lease, and gaps will show themselves.",
+      "source_name": "The National Archives (UK): Domesday Book research guide",
+      "source_url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/"
      }
     }
    ]
@@ -6910,6 +7260,13 @@
        "Define a before and after measure.",
        "Record the owner."
       ]
+     },
+     "trivia": {
+      "head": "Toyota's Quality Idea Came From Looms",
+      "fact": "Sakichi Toyoda completed Japan's first self-powered loom in 1897. Its weft device stopped the machine by itself when the cross thread broke or ran out. Toyota says these design ideas live on in its production system as the origin of jidoka, the practice of stopping when something goes wrong.",
+      "link_to_lab": "Study how a company builds quality into the work, not only the result it reports.",
+      "source_name": "Toyota: 75 Years of Toyota, The Birth of Jidoka",
+      "source_url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter1/section1/item4.html"
      }
     },
     {
@@ -7043,6 +7400,13 @@
        "Add it to the evidence column.",
        "Record the source."
       ]
+     },
+     "trivia": {
+      "head": "Car Makers Learned From Another Trade",
+      "fact": "Ford's engineers found a key idea outside their own industry. In 1913 they realised that the moving \"disassembly line\" used by meatpackers could be turned around to put cars together. The following year the moving assembly line was fully in use at Ford's Highland Park plant.",
+      "link_to_lab": "Look beyond your own sector, because the best benchmark may come from a different trade.",
+      "source_name": "The Henry Ford: Henry Ford, Assembly Line (expert set)",
+      "source_url": "https://www.thehenryford.org/collections-and-research/digital-collections/expert-sets/7139"
      }
     },
     {
@@ -7176,6 +7540,13 @@
        "Name the phase.",
        "Say how you would apply it."
       ]
+     },
+     "trivia": {
+      "head": "Nalanda Taught for Eight Hundred Years",
+      "fact": "UNESCO describes Nalanda, in what is now Bihar, as the most ancient university of the Indian subcontinent. It passed on knowledge in an organised way for 800 years without a break. Its planning, buildings and teaching methods shaped the monastic universities that came after it.",
+      "link_to_lab": "Follow institutions that keep teaching and sharing over time, not only those in the news.",
+      "source_name": "UNESCO World Heritage Centre: Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar",
+      "source_url": "https://whc.unesco.org/en/list/1502"
      }
     }
    ]

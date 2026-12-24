@@ -154,6 +154,13 @@
        "Write the cost of an error: users see old help after the release.",
        "Name the new analyst as the reader and Friday as the date."
       ]
+     },
+     "trivia": {
+      "head": "A Merchant Wrote Down The Route",
+      "fact": "The Periplus of the Erythraean Sea is a first-century guide to trade between Egypt, Africa and India, by an unnamed merchant. It tells the reader which ports to use, what sells there, how far apart they lie and which month to set sail.",
+      "link_to_lab": "Write a runbook when others must repeat a journey that only you have made.",
+      "source_name": "Fordham University Internet Ancient History Sourcebook: The Periplus of the Erythraean Sea",
+      "source_url": "https://sourcebooks.web.fordham.edu/ancient/periplus.asp"
      }
     },
     {
@@ -271,7 +278,14 @@
         ]
        ]
       }
-     ]
+     ],
+     "trivia": {
+      "head": "Forty-Eight Cases, One Reading Order",
+      "fact": "The Edwin Smith Papyrus, written in Egypt around the 17th century BCE, sets out 48 cases of wounds and injuries. Every case follows the same order: description, diagnosis, prognosis, treatment, then further explanations that work rather like footnotes.",
+      "link_to_lab": "Read each runbook entry in one fixed order, and you will always know where to look next.",
+      "source_name": "US National Library of Medicine: Technical Bulletin, An Ancient Medical Treasure at Your Fingertips",
+      "source_url": "https://www.nlm.nih.gov/pubs/techbull/ma10/ma10_hmd_reprint_papyrus.html"
+     }
     },
     {
      "title": "Write your first SOP in 30 minutes",
@@ -353,6 +367,13 @@
        "Name the owner and the backup.",
        "State who is told when it is done."
       ]
+     },
+     "trivia": {
+      "head": "The Craftsmen Dictated The Manual",
+      "fact": "When Li Jie compiled the Chinese building manual Yingzao Fashi, published in 1103, he had craftsmen explain their methods item by item. Of its 3,555 entries, 3,272 came from what craftsmen told him and only 283 from older texts.",
+      "link_to_lab": "Sit with the person who does the task, and write down what they say, item by item.",
+      "source_name": "University of Hawai'i Press and Hong Kong University Press: Jiren Feng, Chinese Architecture and Metaphor (preview)",
+      "source_url": "https://hkupress.hku.hk/image/catalog/pdf-preview/9789888139019.pdf"
      }
     }
    ]
@@ -517,7 +538,14 @@
         ]
        ]
       }
-     ]
+     ],
+     "trivia": {
+      "head": "Wildfires Taught Teams Clear Roles",
+      "fact": "In the early 1970s, wildfire crews from different agencies struggled with unclear lines of authority, mismatched terms and too many people reporting to one supervisor. A California task force answered with the Incident Command System, built on five major functions and one supervisor per person.",
+      "link_to_lab": "Give every task one accountable person before trouble starts, and use the same role names everywhere.",
+      "source_name": "US Forest Service: Incident Command System (ICS)",
+      "source_url": "https://www.fs.usda.gov/r05/fire/management/incident-command-system-ics"
+     }
     },
     {
      "title": "Service levels and targets",
@@ -599,6 +627,13 @@
        "Record the cause and the owner of the fix.",
        "Report the miss with the plan to prevent it."
       ]
+     },
+     "trivia": {
+      "head": "A Service Target With Three Tiers",
+      "fact": "Britain's Longitude Act of 1714 did not just ask for a good way to find longitude at sea. It set three measurable levels of accuracy: within one degree, within two-thirds of a degree and within half a degree, with a larger reward for each.",
+      "link_to_lab": "State your service level as a number, and say what good, better and best look like.",
+      "source_name": "University of St Andrews MacTutor: English Attack on the Longitude Problem",
+      "source_url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Longitude2/"
      }
     },
     {
@@ -681,6 +716,13 @@
        "Remove those that never need action.",
        "Keep the two that matter, with a named receiver and first action."
       ]
+     },
+     "trivia": {
+      "head": "The Dragon That Dropped A Ball",
+      "fact": "In about 132 CE, the Chinese astronomer Zhang Heng described the earliest known seismoscope. When a tremor arrived, a pendulum opened the jaws of the dragon facing its source, and a ball fell into the mouth of a toad below, recording the event.",
+      "link_to_lab": "A good alert says that something happened and points to where, without anyone staring at a screen.",
+      "source_name": "Science Museum Group Collection: Model of the Zhang Heng Seismoscope",
+      "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co54055/model-of-the-zhang-heng-seismoscope-seismoscope"
      }
     },
     {
@@ -790,7 +832,14 @@
         ]
        ]
       }
-     ]
+     ],
+     "trivia": {
+      "head": "The Near Miss Nobody Shared",
+      "fact": "Investigators of a 1974 airliner crash near Washington found that another flight had the same misunderstanding six weeks earlier and escaped, but the lesson never left that airline. NASA's confidential Aviation Safety Reporting System began on 15 April 1976 to share such warnings.",
+      "link_to_lab": "Log near misses as well as failures, because a repeated incident is a problem waiting for a fix.",
+      "source_name": "NASA Aviation Safety Reporting System: CALLBACK Issue 555",
+      "source_url": "https://asrs.arc.nasa.gov/publications/callback/cb_555.html"
+     }
     },
     {
      "title": "Capacity and cost",
@@ -940,7 +989,14 @@
         ]
        ]
       }
-     ]
+     ],
+     "trivia": {
+      "head": "The Mathematician Of The Busy Line",
+      "fact": "Agner Krarup Erlang joined the Copenhagen Telephone Company in 1908 and applied probability to telephone waiting times. His 1917 formula for lost calls and delays was soon adopted by telephone companies in many countries, and the unit of telephone traffic is named the erlang.",
+      "link_to_lab": "Measure demand and waiting time first, then decide how much capacity you need to pay for.",
+      "source_name": "University of St Andrews MacTutor: Agner Krarup Erlang",
+      "source_url": "https://mathshistory.st-andrews.ac.uk/Biographies/Erlang/"
+     }
     },
     {
      "title": "Continuous improvement",
@@ -1022,6 +1078,13 @@
        "Add a pre-release check of the screens.",
        "Compare hours after two release cycles."
       ]
+     },
+     "trivia": {
+      "head": "Japan Named A Quality Prize",
+      "fact": "In 1950, the Union of Japanese Scientists and Engineers invited the American statistician W. Edwards Deming to teach statistics for better quality. The next year it created the Deming Prize, which honours both a person who advances statistical theory and a company that applies it.",
+      "link_to_lab": "Make improvement a yearly habit with recognition, so small gains do not depend on one enthusiast.",
+      "source_name": "The Deming Institute: Timeline",
+      "source_url": "https://deming.org/timeline/"
      }
     }
    ]
@@ -1115,6 +1178,13 @@
        "Name the owner and backup.",
        "State how they are told and the time they have."
       ]
+     },
+     "trivia": {
+      "head": "One O'Clock, And The Ball Drops",
+      "fact": "Since 1833, a ball on a mast at the Royal Observatory in Greenwich has served as a public time signal. It rises halfway at 12.55pm, reaches the top at 12.58pm and falls at exactly 1pm, once a guide for ships on the Thames.",
+      "link_to_lab": "A clear trigger warns people first, fires at one exact moment and has a named owner.",
+      "source_name": "Royal Museums Greenwich: The Greenwich Time Ball",
+      "source_url": "https://www.rmg.co.uk/stories/time/greenwich-time-ball-one-time-all"
      }
     },
     {
@@ -1197,6 +1267,13 @@
        "Create the tour one action per step and check each result on the live screen.",
        "Open it from the Guided Tours tab as a user and log the time."
       ]
+     },
+     "trivia": {
+      "head": "Panini Put A Language In Rules",
+      "fact": "The ancient scholar Panini described Sanskrit in just under 4,000 short rules, arranged in eight chapters. Historians of mathematics see the work as a forerunner of the formal language theory used to specify computer languages, and compare its notation to one that John Backus found in 1959.",
+      "link_to_lab": "Short rules in a careful order can describe something huge, so keep each step brief and numbered.",
+      "source_name": "University of St Andrews MacTutor: Panini",
+      "source_url": "https://mathshistory.st-andrews.ac.uk/Biographies/Panini"
      }
     },
     {
@@ -1279,6 +1356,13 @@
        "Run it before publishing, not after.",
        "Add it to the release checklist."
       ]
+     },
+     "trivia": {
+      "head": "The Last Digit Checks The Rest",
+      "fact": "The final character of a ten-character ISBN exists only to check the others. Each digit is multiplied by a weight, and the total must divide evenly by 11. The method catches any single wrong digit and any swap of two different digits.",
+      "link_to_lab": "Give each step an expected result, so a slip shows itself before the next step begins.",
+      "source_name": "Wolfram MathWorld: ISBN",
+      "source_url": "https://mathworld.wolfram.com/ISBN.html"
      }
     },
     {
@@ -1361,6 +1445,13 @@
        "Check as a user that the screen is clean.",
        "Call the owner, log it, then fix and retest later."
       ]
+     },
+     "trivia": {
+      "head": "Beacon Rules On Wooden Slips",
+      "fact": "Seventeen inscribed slips found at Juyan, on China's Han dynasty frontier, set out rules for beacon signals about 2,000 years ago. They state how many fires to light for a given number of approaching raiders, so the size of a threat travelled with the warning.",
+      "link_to_lab": "Define escalation levels in advance, so the first message already tells people how serious it is.",
+      "source_name": "China Daily: Voices from the Han Frontier",
+      "source_url": "https://global.chinadaily.com.cn/a/202601/27/WS6977ed55a310d6866eb35d58_4.html"
      }
     },
     {
@@ -1443,6 +1534,13 @@
        "Add the expected result after the click.",
        "Re-test with another newcomer."
       ]
+     },
+     "trivia": {
+      "head": "A Daughter Proved The New Script",
+      "fact": "In 1821, Sequoyah had to convince doubtful Cherokee elders that his new writing system worked. His young daughter, Ayoka, was sent to another room, each wrote down messages, and the papers were exchanged. When both read the other's words aloud, suspicion turned to wonder.",
+      "link_to_lab": "Hand your runbook to someone in another room: if they succeed without you, it works.",
+      "source_name": "Smithsonian Magazine: The Man Who Created a Written Language for the Cherokee Did It So Efficiently and Elegantly, His Peers Thought It Was Magic",
+      "source_url": "https://www.smithsonianmag.com/innovation/man-created-written-language-cherokee-did-efficiently-elegantly-peers-thought-magic-180988850/"
      }
     },
     {
@@ -1525,6 +1623,13 @@
        "Compare each step with the live screen and the release notes.",
        "Update, bump the version and set a new review date."
       ]
+     },
+     "trivia": {
+      "head": "The Manual That Expected To Age",
+      "fact": "The first Unix Programmer's Manual, by K. Thompson and D. M. Ritchie, is dated 3 November 1971. Its introduction warned that many sections would soon be out of date, hoped for frequent updates and said that whoever last modified something owned it.",
+      "link_to_lab": "Put a version date and an owner on every entry, and expect to revise it.",
+      "source_name": "Nokia Bell Labs: Unix Programmer's Manual, Introduction",
+      "source_url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/manintro.html"
      }
     }
    ]
@@ -1618,6 +1723,13 @@
        "Ask what to do if the email already exists, since user sync must not create duplicates.",
        "Ask who is told when the user is added."
       ]
+     },
+     "trivia": {
+      "head": "The Cookbook That Levelled The Spoon",
+      "fact": "Fannie Farmer's Boston Cooking-School Cook Book first appeared in January 1896 with detailed instructions and standard measures. Its publisher doubted the unusual approach, so Farmer paid for the first edition. American cooks have used level cups and spoons ever since.",
+      "link_to_lab": "Fix the units, headings and level of detail in your template once, and every author stays consistent.",
+      "source_name": "Mass Humanities, Mass Moments: Fannie Farmer Cookbook Published",
+      "source_url": "https://www.massmoments.org/moment-details/fannie-farmer-cookbook-published.html"
      }
     },
     {
@@ -1700,6 +1812,13 @@
        "Move rare checks to the weekly list.",
        "Cut lines nobody has acted on in a month."
       ]
+     },
+     "trivia": {
+      "head": "The Checklist Born From A Crash",
+      "fact": "On 30 October 1935, a Boeing Model 299 crashed on take-off in Ohio because its elevator control was still locked. Air Corps staff responded with written checklists for four moments: take-off, flight, before landing and after landing.",
+      "link_to_lab": "Tie each short checklist to a moment in the day, not to one person's memory.",
+      "source_name": "Air and Space Forces Magazine: The Checklist",
+      "source_url": "https://www.airandspaceforces.com/article/0813checklist/"
      }
     },
     {
@@ -1782,6 +1901,13 @@
        "Add the common cause, such as the release that changed the screen.",
        "Add a preventive check to the release runbook."
       ]
+     },
+     "trivia": {
+      "head": "A Moth Taped Into The Log",
+      "fact": "In 1947, engineers working on Harvard's Mark II computer found a moth stuck in a component. They taped it into their logbook and noted it as the first actual case of a bug being found. The word itself was older: Thomas Edison wrote of bugs in the 1870s.",
+      "link_to_lab": "Record what you found, where and when, and keep the evidence beside the note.",
+      "source_name": "Smithsonian National Museum of American History: Log Book With Computer Bug",
+      "source_url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
      }
     }
    ]
@@ -1875,6 +2001,13 @@
        "Show the check, the stop condition and who to call.",
        "Log the use and review the wording after each release."
       ]
+     },
+     "trivia": {
+      "head": "Gas Moved Through Bamboo Pipes",
+      "fact": "In China's Sichuan region, salt makers piped both brine and natural gas through bamboo lines and burned the gas beneath their salt pans. In 1835, the Shenghai Well there became the first in the world to pass 1,000 metres in depth.",
+      "link_to_lab": "Pipelines need patient watching in any century, so write down what flows where and who checks it.",
+      "source_name": "American Association of Petroleum Geologists: Big Drilling in Ancient China",
+      "source_url": "https://www.aapg.org/news-and-media/explorer/big-drilling-in-ancient-china/"
      }
     },
     {
@@ -1957,6 +2090,13 @@
        "Add a check before submit.",
        "Compare skipped fields after two weeks."
       ]
+     },
+     "trivia": {
+      "head": "Eight-Hour Days At Sakchi, 1912",
+      "fact": "The first steel ingot rolled out of the Tata Iron and Steel Company's plant at Sakchi, India, in 1912. Tata Steel's own history records that an eight-hour working day was introduced there in the same year, and that the bar mills began rolling that October.",
+      "link_to_lab": "Shorter shifts mean more handovers, so a batch plant needs a written handover at every change.",
+      "source_name": "Tata Steel: Heritage",
+      "source_url": "https://www.tatasteel.com/heritage/heritage.html"
      }
     },
     {
@@ -2039,6 +2179,13 @@
        "Add a tour step that says to enter hours before saving.",
        "Compare orders without hours after two weeks."
       ]
+     },
+     "trivia": {
+      "head": "Maintenance Became Everyone's Job",
+      "fact": "Total Productive Maintenance was first a slogan at Nippondenso, a Japanese supplier of electrical parts to Toyota, in the late 1960s. It stood for productive maintenance with every employee taking part. In 1971, the company won an award from the Japan Institute of Plant Maintenance.",
+      "link_to_lab": "Give operators simple daily care tasks, and leave the specialists free for deeper repairs.",
+      "source_name": "O'Reilly: Implementing TPM, Chapter 1",
+      "source_url": "https://www.oreilly.com/library/view/implementing-tpm/9781000162073/08-9781000162073-ch01.xhtml"
      }
     },
     {
@@ -2121,6 +2268,13 @@
        "Tour and note published and tested with new staff.",
        "An owner named for day-one fixes."
       ]
+     },
+     "trivia": {
+      "head": "Ninety Thousand Letters In A Day",
+      "fact": "The American retailer Sears opened a vast mail-order complex in Chicago in 1906. Captions on its own souvenir picture cards claimed that 90,000 letters and postcards could arrive in one day, with machines to open envelopes and chutes to carry goods down to the packing room.",
+      "link_to_lab": "Map each step from order to packing before peak day, and find the narrowest point early.",
+      "source_name": "HistoryNet: The 20th Century Retail Mecca That Was Sears, Roebuck & Co.",
+      "source_url": "https://historynet.com/the-20th-century-retail-mecca-that-was-sears-roebuck-co/"
      }
     },
     {
@@ -2203,6 +2357,13 @@
        "Show the label in the tour.",
        "Compare wrong-location counts after two weeks."
       ]
+     },
+     "trivia": {
+      "head": "A Harappan Warehouse Beside The Dock",
+      "fact": "Lothal in western India was a Harappan port town, active between about 2400 and 1600 BCE. Beside its identified tidal dockyard, archaeologists also recognise a warehouse, where impressions of sealings survive, probably from goods tied together and waiting for export.",
+      "link_to_lab": "Label every load before it leaves the shelf, so anyone can tell what it is and whose.",
+      "source_name": "UNESCO World Heritage Centre: Archaeological Remains of a Harappa Port-Town, Lothal",
+      "source_url": "https://whc.unesco.org/en/tentativelists/5918"
      }
     },
     {
@@ -2285,6 +2446,13 @@
        "The recovery steps for IT on-call.",
        "A rule that no real patient data is used in recordings."
       ]
+     },
+     "trivia": {
+      "head": "Students Who Became The Machine",
+      "fact": "During Copenhagen's 1952 polio epidemic, Blegdam Hospital had only one modern breathing machine and a few older ones. About 1,500 medical and dental students took turns squeezing rubber bags by hand, working in shifts, while up to 70 patients at once needed constant support.",
+      "link_to_lab": "Plan the manual fallback now: who does it, with what, and how long each shift lasts.",
+      "source_name": "Smithsonian Magazine: How a Polio Outbreak in Copenhagen Led to the Invention of the Ventilator",
+      "source_url": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/"
      }
     },
     {
@@ -2367,6 +2535,13 @@
        "Call the backup if there is no answer in the set time.",
        "Log the action for the controller."
       ]
+     },
+     "trivia": {
+      "head": "The Gong That Closed The Day",
+      "fact": "The New York Stock Exchange began using bells in the 1870s, when continuous trading arrived. The first signal was a Chinese gong, replaced by a brass bell in 1903 when the Exchange moved building. The bells ensure that no trade happens before opening or after the close.",
+      "link_to_lab": "A batch needs a firm cut-off that everyone hears, so nothing slips in after it starts.",
+      "source_name": "New York Stock Exchange: History of the NYSE Bell",
+      "source_url": "https://www.nyse.com/bell/history"
      }
     },
     {
@@ -2449,6 +2624,13 @@
        "Fix the cause (for example a duplicate email) and re-run for those users.",
        "Log the incident and tell the owner."
       ]
+     },
+     "trivia": {
+      "head": "A Handwritten List Helped Apollo 11",
+      "fact": "After a computer alarm led to a wrongly aborted practice landing, flight director Gene Kranz wanted every possible alarm written down. Engineer Jack Garman made the list by hand. When alarm 1202 appeared during the real Apollo 11 landing, Garman judged it safe if it did not repeat too often.",
+      "link_to_lab": "Write the meaning and the response beside each alarm code before the night you need them.",
+      "source_name": "collectSPACE: Jack Garman, NASA Engineer Who Saved Apollo 11 From Alarms, Dies at 72",
+      "source_url": "https://www.collectspace.com/news/news-092016b-obituary-jack-garman-apollo11.html"
      }
     },
     {
@@ -2531,6 +2713,13 @@
        "Add the tour step that requires it.",
        "Compare empty fields after two weeks."
       ]
+     },
+     "trivia": {
+      "head": "India's Telegraph Began With A Demonstration",
+      "fact": "In 1839, the surgeon William O'Shaughnessy built a demonstration telegraph near Calcutta, using a stretch of the Hooghly River in place of wire to complete the circuit. By 1851 a 27-mile line was working, and by 1856 a network of about 4,000 miles linked cities from Madras to Peshawar.",
+      "link_to_lab": "Prove one short link, write down how it runs, then extend the network with the same routine.",
+      "source_name": "University of Houston, Engines of Our Ingenuity: Episode 1380",
+      "source_url": "https://engines.egr.uh.edu/episode/1380"
      }
     },
     {
@@ -2613,6 +2802,13 @@
        "Show who signs.",
        "Compare unsigned handovers after two weeks."
       ]
+     },
+     "trivia": {
+      "head": "Rome's Water Crews Kept Daily Records",
+      "fact": "Frontinus, water commissioner of ancient Rome, found that the enslaved aqueduct crews were being diverted to private jobs. The remedy was paperwork: each gang's work was written down the day before, and what it had done was recorded daily. Some workers stood by at reservoirs to redirect water in emergencies.",
+      "link_to_lab": "Plan the next shift in writing, log what was done and keep someone ready for emergencies.",
+      "source_name": "University of Chicago, LacusCurtius: Frontinus, The Aqueducts of Rome, Book II",
+      "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Frontinus/De_Aquis/Bennett/2*.html"
      }
     },
     {
@@ -2695,6 +2891,13 @@
        "Show a sample value in the Help Topic.",
        "Compare empty locations after a month."
       ]
+     },
+     "trivia": {
+      "head": "The Rope Was Cut On Purpose",
+      "fact": "In 1854, Elisha Otis stood on a raised hoist platform at the Crystal Palace in New York and had its rope cut with an axe. The platform fell only a few inches before a safety device stopped it, and the crowd cheered.",
+      "link_to_lab": "Test a building's safety devices on a calm day, in front of the people who rely on them.",
+      "source_name": "American Society of Mechanical Engineers: Elisha Graves Otis",
+      "source_url": "https://www.asme.org/topics-resources/content/elisha-graves-otis"
      }
     }
    ]
@@ -2823,7 +3026,14 @@
         ]
        ]
       }
-     ]
+     ],
+     "trivia": {
+      "head": "A Loom That Knew When To Stop",
+      "fact": "Sakichi Toyoda's 1905 power loom shut itself down when a thread broke or ran out, so one operator could run several looms without watching each constantly. Toyota names these designs as the origin of jidoka, a core idea in its production system.",
+      "link_to_lab": "When you study a company, look for the small design that lets problems stop the work.",
+      "source_name": "Toyota Motor Corporation: 75 Years of Toyota, The Inventions and Ideas of Sakichi Toyoda",
+      "source_url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter1/section1/item4.html"
+     }
     },
     {
      "title": "Industries to benchmark",
@@ -2905,6 +3115,13 @@
        "Pick the stage with the biggest gap.",
        "Write a lesson and name an owner."
       ]
+     },
+     "trivia": {
+      "head": "Surgeons Learned From A Pit Crew",
+      "fact": "Doctors at Great Ormond Street Hospital in London noticed that handing a patient from surgery to intensive care resembled a motor racing pit stop. They visited Ferrari's headquarters, showed a video of their own handover and then gave each team member a specific role.",
+      "link_to_lab": "Look for your benchmark in another industry that does the same kind of step, only faster.",
+      "source_name": "HealthManagement.org: Improving Handovers by Learning From Scuderia Ferrari",
+      "source_url": "https://healthmanagement.org/c/icu/IssueArticle/improving-handovers-by-learning-from-scuderia-ferrari"
      }
     },
     {
@@ -2987,6 +3204,13 @@
        "Name the stage it supports.",
        "Say how you would apply it locally."
       ]
+     },
+     "trivia": {
+      "head": "Kolkata's Home For Statistics And Quality",
+      "fact": "P. C. Mahalanobis founded the Indian Statistical Institute in Kolkata on 17 December 1931. Research in statistics is its main activity, and its offices in several other Indian cities work mostly on projects and advice in statistical quality control and operations research.",
+      "link_to_lab": "Follow institutions that both research and advise, because their methods are tested on real operations.",
+      "source_name": "Indian Statistical Institute: History",
+      "source_url": "https://www.isical.ac.in/~lru/history.html"
      }
     }
    ]

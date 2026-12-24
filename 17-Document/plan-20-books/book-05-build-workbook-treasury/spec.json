@@ -4,14 +4,15 @@
  "subtitle": "Every Account, Payment And Deal Recorded, From The Bank To The Ledger.",
  "code": "SLA-20B-05-FI05",
  "version": "1H.2027",
- "duration": "About 29 hours, self-paced",
+ "duration": "About 29 hours of labs and 24 hours of deep practice",
  "tagline": "Know. Protect. Fund.",
  "summary": "The Treasury Edition of the Build Workbook is a signature book of the Implementation Intelligence Lab, and it serves the Finance stream FI05, Architecting Autonomous Treasury Operations. It is for the people who set up cash and treasury for a company. Labs 1 to 18 follow one practice company through one month, with numbers that you can recompute. Labs 19 to 29 apply the same method to 11 sectors, and each one opens its case in the FI05 BootCamp. The worked example is SAP Treasury and Cash Management. The method is product-agnostic, principle-oriented and evergreen, and serves Kyriba, GTreasury, ION or FIS as well. SAP names come from SAP Learning lessons read in December 2026. Anything else is marked \"to confirm\", so check it in your own release. Securities, options, swaps, commodities and trade finance wait for a second volume, and daily running belongs to an operating guide. This edition (1H.2027) is revised every six months. The Build Tour, Builders Day and Build Week are coming soon.",
  "outcomes": [
   "Record a treasury design so that a colleague can rebuild it from your page.",
   "Trace a payment, a deposit and a currency deal from the bank to the ledger.",
   "Prove each step with four tests, including one that must fail.",
-  "Apply the same workbook to all 11 sector cases of the FI05 BootCamp."
+  "Apply the same workbook to all 11 sector cases of the FI05 BootCamp.",
+  "Hold four proofs for each lab, and show them to someone else."
  ],
  "agenda": [
   [
@@ -660,13 +661,7 @@
       "why": "The middle account is a question that the system asks every morning: did the bank do what we asked, once?"
      }
     }
-   ],
-   "practice": {
-    "aff": "I begin with what I can prove.",
-    "vis": "See one payment travel from the invoice to the bank, in clear light.",
-    "gra": "I am thankful for the teachers who made me show my working.",
-    "int": "Today I will compute the number before I read it."
-   }
+   ]
   },
   {
    "title": "Core concepts",
@@ -1760,13 +1755,7 @@
       ]
      }
     }
-   ],
-   "practice": {
-    "aff": "I am fair, because my rules are written down.",
-    "vis": "See four people passing one payment along, each one certain of their part.",
-    "gra": "I am thankful for every person who once told me no and kept me safe.",
-    "int": "Today I will ask who else has looked at this."
-   }
+   ]
   },
   {
    "title": "The Workbook method",
@@ -3080,13 +3069,7 @@
       }
      ]
     }
-   ],
-   "practice": {
-    "aff": "I protect what others have trusted me with.",
-    "vis": "See every account on one page, each with a name beside it.",
-    "gra": "I am thankful for the colleague who checks my work.",
-    "int": "Today I will trace one payment from start to finish."
-   }
+   ]
   },
   {
    "title": "Tools, templates and practice",
@@ -3784,13 +3767,7 @@
       ]
      }
     }
-   ],
-   "practice": {
-    "aff": "I would rather find the mistake than hide it.",
-    "vis": "See a table with six zeros in the last column, and a quiet evening.",
-    "gra": "I am thankful for each test that failed before it mattered.",
-    "int": "Today I will try to break one thing that I built."
-   }
+   ]
   },
   {
    "title": "Industry lens: all 11 sectors",
@@ -5663,13 +5640,7 @@
       }
      ]
     }
-   ],
-   "practice": {
-    "aff": "I ask whose money this is before I move it.",
-    "vis": "See eleven companies, and in each one a person who can sleep because you were careful.",
-    "gra": "I am thankful for the people whose trust pays for my work.",
-    "int": "Today I will learn one rule from a sector that is not mine."
-   }
+   ]
   },
   {
    "title": "Global benchmarks",
@@ -6169,13 +6140,7 @@
       ]
      }
     }
-   ],
-   "practice": {
-    "aff": "I learn from the large and practise in the small.",
-    "vis": "See your workbook on a shelf in two years, still open, still used.",
-    "gra": "I am thankful for everyone who shares their work with strangers.",
-    "int": "Today I will share one thing that I learned."
-   }
+   ]
   }
  ],
  "practice": {
@@ -6208,8 +6173,8 @@
      "Fill in \"This Book Belongs To\" before you open Lab 1. A goal in your own handwriting is hard to ignore."
     ],
     [
-     "Open each session with the daily practice",
-     "Say the four short lines aloud. It takes one minute, and it quiets the room."
+     "Arrive before you begin",
+     "Each lab opens with four quiet minutes: affirmation, visualization, gratitude and intention. Do not skip them. They are part of the lab."
     ],
     [
      "Compute before you read",
@@ -6233,7 +6198,7 @@
     ],
     [
      "Scan and go further",
-     "The square codes open the matching stage or sector case in the FI05 BootCamp."
+     "The square codes open BootCamp cases, other SuperLabs books and the Silver, Gold and Diamond memberships."
     ]
    ]
   },
@@ -6685,7 +6650,285 @@
   "Leave the desk so that the next person can begin at once.",
   "A clear conscience and a clear ledger balance each other.",
   "Practice makes the hard day familiar.",
-  "Let the last check be as fresh as the first."
+  "Let the last check be as fresh as the first.",
+  "A calm hand counts better than a quick one.",
+  "A clean page is an act of respect for the next reader.",
+  "A clear no today is kinder than a vague yes until Friday.",
+  "A company is trusted the way a bridge is: every day, without applause.",
+  "A control without a reason becomes a ritual. A control with a reason becomes a habit.",
+  "A deadline is loud. A due date is only honest.",
+  "A debt that is written down has already begun to be repaid.",
+  "A deposit is patience with a contract.",
+  "A difference explained is worth more than a difference removed.",
+  "A doubt with an owner is half solved.",
+  "A fair price is one that both sides can repeat aloud.",
+  "A file name with the word final in it seldom is.",
+  "A forecast is a promise to look again next week.",
+  "A good handover leaves nothing in the head of the person who leaves.",
+  "A good question costs nothing and saves a quarter.",
+  "A grateful team checks each other more gently, and more often.",
+  "A gift with a purpose keeps its purpose.",
+  "A learner who teaches has learned twice.",
+  "A limit is a friend who speaks before the trouble.",
+  "A lender remembers who called first.",
+  "A master still checks the first line.",
+  "A mistake found on paper is the cheapest one you will ever make.",
+  "A number has parents. Ask for their names.",
+  "A partner is someone whom you can call at five to six.",
+  "A payment is a promise that has learned to travel.",
+  "A plan that cannot be explained in a minute is not ready.",
+  "A project is late one quiet day at a time.",
+  "A quiet morning is the best tool in the office.",
+  "A rate without a date is only a rumour.",
+  "A record is a letter to someone you will never meet.",
+  "A refusal can be warm.",
+  "A report should end a discussion or begin a better one.",
+  "A risk that has a name loses half of its size.",
+  "A rumour needs a source before it needs a reaction.",
+  "A signature is a small portrait of your care.",
+  "A small habit, kept, will outlive a great plan.",
+  "A spreadsheet has no conscience. Lend it yours.",
+  "A stranger should be able to follow your work and find the same total.",
+  "A surplus is a question, too.",
+  "A test that cannot fail has nothing to say.",
+  "A treasurer sleeps well by staying curious in the daytime.",
+  "A wall in a policy often stands where somebody once fell.",
+  "A wise buffer looks foolish for years, and then it does not.",
+  "After the close, say thank you. It belongs to the process.",
+  "All water finds a level. All cash needs a direction.",
+  "An account without an owner is a door without a lock.",
+  "An early warning is a form of affection.",
+  "An honest estimate shows its edges.",
+  "An idea becomes yours when you have tested it.",
+  "An open hand can still hold a pen.",
+  "An unread email is not a control.",
+  "Anger is expensive. Curiosity is free.",
+  "Ask how it could fail, and you will learn how it works.",
+  "Ask what the number would say if it could speak.",
+  "Attention is the purest interest that you can pay.",
+  "Balance is not standing still. It is a thousand small corrections.",
+  "Be early for the bank, and patient with people.",
+  "Be gentle with people and exact with figures.",
+  "Be the colleague who writes it down.",
+  "Before the button, the breath.",
+  "Before you shorten a process, ask whom the long way protected.",
+  "Begin with one honest line.",
+  "Behind each due date stands somebody's week.",
+  "Best practice begins as somebody's careful Tuesday.",
+  "Between hope and plan lies a calendar.",
+  "Between the ledger and the bank there is a bridge. Walk it daily.",
+  "Bring me the problem while it is still small and shy.",
+  "Build so that others can leave on time.",
+  "Care is a skill. It improves with practice.",
+  "Cash is the breath of a company. You notice it when it stops.",
+  "Certainty has a price, and so does regret.",
+  "Check the last line first. It often knows the answer.",
+  "Choose the tool after you have chosen the question.",
+  "Clarity is a kind of generosity.",
+  "Close the day as you would close a door at night: gently, and all the way.",
+  "Compare with last year's you. The rest is noise.",
+  "Complexity is often a decision that nobody wanted to make.",
+  "Confidence is what remains when the evidence is on the table.",
+  "Count twice, speak once.",
+  "Courage in finance sounds like this: we are not ready.",
+  "Curiosity is the best auditor.",
+  "Do the dull thing well, and the exciting thing becomes possible.",
+  "Do the sum before the meeting, and the meeting gets shorter.",
+  "Do not automate what you have not understood.",
+  "Do not confuse a busy inbox with important work.",
+  "Do not polish a number that you have not proved.",
+  "Do not borrow from a promise.",
+  "Each morning the balance asks: are you awake?",
+  "Each step that you write down is one that somebody can improve.",
+  "Every audit is a conversation with your past self.",
+  "Every bank holiday is somebody else's surprise.",
+  "Every bridge needs a rule about how long one may stand on it.",
+  "Every expert was once afraid of this page.",
+  "Every great system rests on somebody's patience.",
+  "Every invoice has a face behind it.",
+  "Every learner carries a lamp for someone behind them.",
+  "Every percentage hides a whole. Ask for it.",
+  "Every promise has a value date.",
+  "Evidence is a kindness to the people who come after you.",
+  "Expect the unexpected amount.",
+  "Explain it to a friend who dislikes numbers. Then you know it.",
+  "Facts are patient. They will wait until you look.",
+  "Fast is fine. Finished is better.",
+  "Feedback is a gift that often arrives badly wrapped.",
+  "Few things are as restful as a zero that you have earned.",
+  "Fewer accounts, clearer mornings.",
+  "Fewer words, better labels.",
+  "First the promise, then the price, then the plan.",
+  "Follow the money, and you will meet the process.",
+  "Follow the oldest item. It has the most to tell.",
+  "For every rule, one example. For every example, one exception.",
+  "Friday is a poor day for courage and a good one for care.",
+  "Generosity needs bookkeeping, too.",
+  "Give each task a first step so small that you cannot refuse it.",
+  "Go slowly through the step that everybody skips.",
+  "Good questions travel further than good answers.",
+  "Good records make forgiving easier.",
+  "Good work is quiet, and it can be found again.",
+  "Gratitude is the only account that grows when you draw on it.",
+  "Great teams do not avoid errors. They meet them early.",
+  "Guard the door, and greet the guest.",
+  "Habit is the hand that holds the lamp when you are tired.",
+  "Half of security is knowing whom to call.",
+  "Hope is not a line in the forecast.",
+  "How you treat a small balance is how you treat trust.",
+  "Humility reads the manual twice.",
+  "If everybody approves, nobody has read it.",
+  "If it is urgent and secret, it is neither.",
+  "If nobody would miss the report, stop sending it.",
+  "If the answer comes too quickly, ask it again slowly.",
+  "If you cannot draw it, you cannot build it.",
+  "If you must assume, assume in writing.",
+  "Imagine the worst Monday, then build for it on Thursday.",
+  "In a crisis, the prepared look lucky.",
+  "In doubt, ask. In certainty, ask once more.",
+  "Interest never sleeps, so somebody should watch it during the day.",
+  "It is easier to keep order than to find it.",
+  "It is not the size of the company. It is the size of the care.",
+  "Keep one page that you would be proud to show to a stranger.",
+  "Keep the receipt, and keep the reason.",
+  "Keep your word small enough to carry and strong enough to hold.",
+  "Kindness and precision can share a desk.",
+  "Knowledge that stays in one head goes home at six.",
+  "Leaders are remembered for the questions they allowed.",
+  "Learning has no cut-off time.",
+  "Leave each file a little better than you found it.",
+  "Let the first draft be brave and the second one be careful.",
+  "Let the numbers disagree in daylight.",
+  "Let your work speak, and teach it good manners.",
+  "Listen to the person who does it every day.",
+  "Little by little is also a strategy.",
+  "Look up from the screen. The business is out there.",
+  "Luck is a poor deputy.",
+  "Make it simple, and then make it stay simple.",
+  "Make room for the quiet colleague who has seen the error.",
+  "Many problems are only definitions that never met.",
+  "Maturity is explaining the loss before anybody asks.",
+  "Measure what you would change. Leave the rest in peace.",
+  "Mondays are easier when Friday was honest.",
+  "Money is a good servant, a poor compass and a terrible secret.",
+  "Money rests badly in the dark. Give it light.",
+  "Most errors are shy. They hide in the usual.",
+  "Most fraud wears a familiar name.",
+  "Name the day, or it will be someday.",
+  "Never let a system take the blame for a decision.",
+  "Never waste a calm week.",
+  "Nobody regrets the second look.",
+  "Nothing is too small for a clear name.",
+  "Notice who has not spoken yet.",
+  "Old lists tell new stories.",
+  "One careful person can change the temperature of a whole department.",
+  "One clear owner is worth ten copied addresses.",
+  "One hour of thinking can spare a month of building.",
+  "One lab at a time. One proof at a time. One person at a time.",
+  "One question more, and one meeting less.",
+  "Order is love that has learned to file.",
+  "Other people's money is the heaviest thing that you will ever carry lightly.",
+  "Our habits sign more contracts than we do.",
+  "Pause before the largest and the smallest amount.",
+  "Pay on time, and you will be told the truth.",
+  "People protect what they helped to build.",
+  "Plans are paper. Planning is muscle.",
+  "Practise when it is easy, so that it is easy when it matters.",
+  "Precision is respect with decimals.",
+  "Prepare the bad news early. It ages poorly.",
+  "Progress loves a visible list.",
+  "Promise less, prove more.",
+  "Put the date beside it. Memory has no calendar.",
+  "Question the round number.",
+  "Read the footnote. Somebody hoped that you would not.",
+  "Remember the reason, and the rule will explain itself.",
+  "Repeat it until it is boring. Then it is safe.",
+  "Respect the clerk who asks for the second signature.",
+  "Rest is part of accuracy.",
+  "Review is what we do for each other.",
+  "Risk is the part of the future that sends letters.",
+  "Rules are the memory of a company.",
+  "Say what you know, say what you do not, and say when you will.",
+  "Say yes to help and no to shortcuts.",
+  "Seek the person who disagrees, and buy them tea.",
+  "Serve the many, and know the few by name.",
+  "Set the alarm while you are still calm.",
+  "Share the credit, and keep the evidence.",
+  "Show me the exception, and I will understand the rule.",
+  "Silence from the bank is also a message.",
+  "Simple rules, bravely kept.",
+  "Skill is patience that has been practised.",
+  "Sleep on the large decision. Act on the small one.",
+  "Slow down at the point of no return.",
+  "Small leaks are heard best in quiet rooms.",
+  "Some doors are closed out of love.",
+  "Somebody trusted us with this. Begin there.",
+  "Start with what hurts, and finish with what helps.",
+  "Steady is a kind of brave.",
+  "Stewardship is ownership without the vanity.",
+  "Strong roots do not show in the photograph.",
+  "Success leaves notes. Read them.",
+  "Take the stairs of learning. The view is part of the lesson.",
+  "Teach the reason first. The steps will follow.",
+  "Tell the truth in the subject line.",
+  "Thank the test that failed.",
+  "The answer is often one department away.",
+  "The best forecast is a good conversation.",
+  "The best gift to your successor is a short document.",
+  "The best time to check a limit is before you need it.",
+  "The borrower and the lender share one calendar.",
+  "The brave thing and the boring thing are often the same thing.",
+  "The clearest desk is the one in your mind.",
+  "The curious are rarely fooled twice.",
+  "The day is long enough for one important thing.",
+  "The deal is made by voice, and kept by paper.",
+  "The first person to say \"I do not understand\" helps everybody.",
+  "The future is built by those who close the past properly.",
+  "The heart of a process is the moment when somebody decides.",
+  "The last check is the one that saves you.",
+  "The lamp that you light for others also shows you the way.",
+  "The longest road in finance runs from almost to exactly.",
+  "The map is not the money.",
+  "The money that you protect today is somebody's tomorrow.",
+  "The more you know, the more gently you should explain.",
+  "The person who asks why is doing the work.",
+  "The quiet month is the one that you prepared.",
+  "The shortest report is a tie-out that agrees.",
+  "The smallest honest step beats the largest intention.",
+  "The strongest password is a colleague who calls back.",
+  "The sum of small duties is a great life.",
+  "The system will do what you say. Say what you mean.",
+  "The unanswered question will come back at month-end.",
+  "There is dignity in a well-kept list.",
+  "There is no small client, only small attention.",
+  "Think in seasons, act in days.",
+  "Time is the only currency that nobody can lend you.",
+  "To be trusted is a salary of its own.",
+  "To count is human. To recount is wisdom.",
+  "To simplify is to care about the reader.",
+  "Tomorrow's calm is made out of today's detail.",
+  "Treat the exception as a teacher.",
+  "Trust grows at the speed of kept promises.",
+  "Two honest people can still need a third look.",
+  "Understand first, and then hurry if you must.",
+  "Use your best hour for your hardest line.",
+  "Value is created in the business, and protected at the desk.",
+  "Wealth that serves is wealth that stays.",
+  "Wealth without gratitude feels like debt.",
+  "Welcome the auditor. They are your future reader.",
+  "What you repeat, you become.",
+  "What you would not sign, do not send.",
+  "When all agree at once, look out of the window and think again.",
+  "When you teach the why, people invent better hows.",
+  "When the wind changes, the prepared adjust the sail and keep the course.",
+  "Where there is a name, there is a chance.",
+  "Work as if a beginner will read it. One day, you will be that beginner.",
+  "Write the date. Then write the truth.",
+  "You are allowed to be slow. You are not allowed to guess.",
+  "You cannot pour from an account that you never look at.",
+  "You do not need permission to be careful.",
+  "Your name on a page is a promise to answer.",
+  "Your next level begins with a clean finish of this one."
  ],
  "shlokas": [
   [
@@ -6843,6 +7086,222 @@
    "samānī va ākūtiḥ samānā hṛdayāni vaḥ; samānam astu vo mano yathā vaḥ susahāsati",
    "May your purpose be one, your hearts one, your minds one, that you may work well together.",
    "Rigveda 10.191.4"
+  ],
+  [
+   "कोशपूर्वाः सर्वारम्भाः । तस्मात्पूर्वं कोशमवेक्षेत",
+   "kośapūrvāḥ sarvārambhāḥ | tasmātpūrvaṃ kośamavekṣeta",
+   "Every undertaking begins with the treasury. So look to the treasury first.",
+   "Arthashastra 2.8.1-2"
+  ],
+  [
+   "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः । न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः",
+   "udyamena hi sidhyanti kāryāṇi na manorathaiḥ | na hi suptasya siṃhasya praviśanti mukhe mṛgāḥ",
+   "Work is done by effort and not by wishes. No deer walks into the mouth of a sleeping lion.",
+   "Hitopadesha, Introduction"
+  ],
+  [
+   "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः",
+   "satyameva jayate nānṛtaṃ satyena panthā vitato devayānaḥ",
+   "Truth alone wins, and not untruth. By truth the path of light is laid out.",
+   "Mundaka Upanishad 3.1.6"
+  ],
+  [
+   "व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन । बहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम्",
+   "vyavasāyātmikā buddhirekeha kurunandana | bahuśākhā hyanantāśca buddhayo'vyavasāyinām",
+   "The settled mind has one direction. The thoughts of the unsettled have many branches, and no end.",
+   "Bhagavad Gita 2.41"
+  ],
+  [
+   "सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम्",
+   "saṃ gacchadhvaṃ saṃ vadadhvaṃ saṃ vo manāṃsi jānatām",
+   "Walk together, speak together, and let your minds understand one another.",
+   "Rigveda 10.191.2"
+  ],
+  [
+   "अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् । विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम्",
+   "adhiṣṭhānaṃ tathā kartā karaṇaṃ ca pṛthagvidham | vividhāśca pṛthakceṣṭā daivaṃ caivātra pañcamam",
+   "The place, the doer, the tools, the many separate efforts, and the unseen as the fifth: these five stand behind every act.",
+   "Bhagavad Gita 18.14"
+  ],
+  [
+   "क्षणशः कणशश्चैव विद्यामर्थं च साधयेत् । क्षणत्यागे कुतो विद्या कणत्यागे कुतो धनम्",
+   "kṣaṇaśaḥ kaṇaśaścaiva vidyāmarthaṃ ca sādhayet | kṣaṇatyāge kuto vidyā kaṇatyāge kuto dhanam",
+   "Moment by moment, grain by grain, gather learning and wealth. Waste the moment, and where is learning? Waste the grain, and where is wealth?",
+   "Subhashita"
+  ],
+  [
+   "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः । स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते",
+   "yadyadācarati śreṣṭhastattadevetaro janaḥ | sa yatpramāṇaṃ kurute lokastadanuvartate",
+   "Whatever a leader does, others do. The standard that the leader sets, the world follows.",
+   "Bhagavad Gita 3.21"
+  ],
+  [
+   "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्",
+   "śreyānsvadharmo viguṇaḥ paradharmātsvanuṣṭhitāt",
+   "Better one's own duty, even imperfect, than the duty of another done well.",
+   "Bhagavad Gita 3.35"
+  ],
+  [
+   "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्",
+   "anudvegakaraṃ vākyaṃ satyaṃ priyahitaṃ ca yat",
+   "Words that hurt no one, that are true, kind and useful: this is the discipline of speech.",
+   "Bhagavad Gita 17.15"
+  ],
+  [
+   "आपदर्थे धनं रक्षेत्",
+   "āpadarthe dhanaṃ rakṣet",
+   "Keep wealth safe for the hard day.",
+   "Chanakya Niti 1.6"
+  ],
+  [
+   "अयं निजः परो वेति गणना लघुचेतसाम् । उदारचरितानां तु वसुधैव कुटुम्बकम्",
+   "ayaṃ nijaḥ paro veti gaṇanā laghucetasām | udāracaritānāṃ tu vasudhaiva kuṭumbakam",
+   "\"This one is mine, that one is a stranger\": so count the small of heart. For the generous, the whole earth is one family.",
+   "Hitopadesha 1.71"
+  ],
+  [
+   "जलबिन्दुनिपातेन क्रमशः पूर्यते घटः । स हेतुः सर्वविद्यानां धर्मस्य च धनस्य च",
+   "jalabindunipātena kramaśaḥ pūryate ghaṭaḥ | sa hetuḥ sarvavidyānāṃ dharmasya ca dhanasya ca",
+   "Drop by drop the pot is filled. So it is with all learning, with virtue and with wealth.",
+   "Hitopadesha 2.10"
+  ],
+  [
+   "अक्षैर्मा दीव्यः कृषिमित्कृषस्व वित्ते रमस्व बहु मन्यमानः",
+   "akṣairmā dīvyaḥ kṛṣimitkṛṣasva vitte ramasva bahu manyamānaḥ",
+   "Do not play with dice. Till your own field, and be glad in the wealth that it brings.",
+   "Rigveda 10.34.13"
+  ],
+  [
+   "अपरीक्ष्य न कर्तव्यं कर्तव्यं सुपरीक्षितम्",
+   "aparīkṣya na kartavyaṃ kartavyaṃ suparīkṣitam",
+   "Do nothing without examining it. Do what has been examined well.",
+   "Panchatantra 5.17"
+  ],
+  [
+   "अनागतविधाता च प्रत्युत्पन्नमतिस्तथा । द्वावेतौ सुखमेधेते यद्भविष्यो विनश्यति",
+   "anāgatavidhātā ca pratyutpannamatistathā | dvāvetau sukhamedhete yadbhaviṣyo vinaśyati",
+   "The one who prepares ahead and the one who thinks quickly both prosper. The one who says \"what will be, will be\" is lost.",
+   "Panchatantra 1.347"
+  ],
+  [
+   "माता भूमिः पुत्रो अहं पृथिव्याः",
+   "mātā bhūmiḥ putro ahaṃ pṛthivyāḥ",
+   "The earth is my mother, and I am a child of the earth.",
+   "Atharvaveda 12.1.12"
+  ],
+  [
+   "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् । आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः",
+   "uddharedātmanātmānaṃ nātmānamavasādayet | ātmaiva hyātmano bandhurātmaiva ripurātmanaḥ",
+   "Lift yourself by yourself, and do not let yourself sink. You are your own friend, and your own enemy.",
+   "Bhagavad Gita 6.5"
+  ],
+  [
+   "शनैः पन्थाः शनैः कन्था शनैः पर्वतलङ्घनम् । शनैर्विद्या शनैर्वित्तं पञ्चैतानि शनैः शनैः",
+   "śanaiḥ panthāḥ śanaiḥ kanthā śanaiḥ parvatalaṅghanam | śanairvidyā śanairvittaṃ pañcaitāni śanaiḥ śanaiḥ",
+   "Slowly along the road, slowly the stitching, slowly over the mountain. Slowly learning, slowly wealth: these five grow slowly, slowly.",
+   "Subhashita"
+  ],
+  [
+   "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु",
+   "yuktāhāravihārasya yuktaceṣṭasya karmasu",
+   "Balanced in food and rest, balanced in every effort of work.",
+   "Bhagavad Gita 6.17"
+  ],
+  [
+   "अन्नं बहु कुर्वीत । तद्व्रतम्",
+   "annaṃ bahu kurvīta | tadvratam",
+   "Grow food in abundance. Let that be your vow.",
+   "Taittiriya Upanishad 3.9"
+  ],
+  [
+   "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः",
+   "sarve bhavantu sukhinaḥ sarve santu nirāmayāḥ",
+   "May all be happy. May all be free from illness.",
+   "Traditional prayer"
+  ],
+  [
+   "ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् । तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्",
+   "īśā vāsyamidaṃ sarvaṃ yatkiñca jagatyāṃ jagat | tena tyaktena bhuñjīthā mā gṛdhaḥ kasyasviddhanam",
+   "All this, whatever moves in this moving world, is held by the Lord. So enjoy it with restraint, and do not covet anyone's wealth.",
+   "Isha Upanishad 1"
+  ],
+  [
+   "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते",
+   "na hi jñānena sadṛśaṃ pavitramiha vidyate",
+   "In this world there is nothing that purifies like knowledge.",
+   "Bhagavad Gita 4.38"
+  ],
+  [
+   "परस्परं भावयन्तः श्रेयः परमवाप्स्यथ",
+   "parasparaṃ bhāvayantaḥ śreyaḥ paramavāpsyatha",
+   "By nourishing one another, you will reach the highest good.",
+   "Bhagavad Gita 3.11"
+  ],
+  [
+   "प्रजानामेव भूत्यर्थं स ताभ्यो बलिमग्रहीत् । सहस्रगुणमुत्स्रष्टुमादत्ते हि रसं रविः",
+   "prajānāmeva bhūtyarthaṃ sa tābhyo balimagrahīt | sahasraguṇamutsraṣṭumādatte hi rasaṃ raviḥ",
+   "He took his share from the people only for their good, as the sun draws up water to give it back a thousandfold.",
+   "Raghuvamsha 1.18"
+  ],
+  [
+   "वास्तोष्पते प्रति जानीह्यस्मान्त्स्वावेशो अनमीवो भवा नः",
+   "vāstoṣpate prati jānīhyasmāntsvāveśo anamīvo bhavā naḥ",
+   "Guardian of this dwelling, know us as your own. Be a kind home to us, and keep us free from illness.",
+   "Rigveda 7.54.1"
+  ],
+  [
+   "आ नो भद्राः क्रतवो यन्तु विश्वतः",
+   "ā no bhadrāḥ kratavo yantu viśvataḥ",
+   "Let noble thoughts come to us from every side.",
+   "Rigveda 1.89.1"
+  ],
+  [
+   "तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया",
+   "tadviddhi praṇipātena paripraśnena sevayā",
+   "Learn this from those who know: with respect, with questions and with service.",
+   "Bhagavad Gita 4.34"
+  ],
+  [
+   "विद्या ददाति विनयं विनयाद्याति पात्रताम् । पात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम्",
+   "vidyā dadāti vinayaṃ vinayādyāti pātratām | pātratvāddhanamāpnoti dhanāddharmaṃ tataḥ sukham",
+   "Learning gives humility, and humility makes a person worthy. Worthiness brings wealth, wealth serves what is right, and from this comes happiness.",
+   "Hitopadesha, Introduction"
+  ],
+  [
+   "हिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् । चन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह",
+   "hiraṇyavarṇāṃ hariṇīṃ suvarṇarajatasrajām | candrāṃ hiraṇmayīṃ lakṣmīṃ jātavedo ma āvaha",
+   "O fire who knows all that is born, bring me Lakshmi, golden and gentle, garlanded in gold and silver, shining like the moon.",
+   "Shri Sukta 1"
+  ],
+  [
+   "एकं सद्विप्रा बहुधा वदन्ति",
+   "ekaṃ sadviprā bahudhā vadanti",
+   "Truth is one. The wise speak of it in many ways.",
+   "Rigveda 1.164.46"
+  ],
+  [
+   "रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम्",
+   "rudrāṇāṃ śaṅkaraścāsmi vitteśo yakṣarakṣasām",
+   "Among the Rudras I am Shankara, and among the Yakshas and Rakshasas I am Kubera, lord of wealth.",
+   "Bhagavad Gita 10.23"
+  ],
+  [
+   "दानं भोगो नाशस्तिस्रो गतयो भवन्ति वित्तस्य । यो न ददाति न भुङ्क्ते तस्य तृतीया गतिर्भवति",
+   "dānaṃ bhogo nāśastisro gatayo bhavanti vittasya | yo na dadāti na bhuṅkte tasya tṛtīyā gatirbhavati",
+   "Giving, enjoying and losing: these are the three roads of wealth. For the one who neither gives nor enjoys, only the third remains.",
+   "Bhartrihari, Nitishataka 43"
+  ],
+  [
+   "शतहस्त समाहर सहस्रहस्त सं किर",
+   "śatahasta samāhara sahasrahasta saṃ kira",
+   "Gather with a hundred hands. Scatter with a thousand.",
+   "Atharvaveda 3.24.5"
+  ],
+  [
+   "अमन्त्रमक्षरं नास्ति नास्ति मूलमनौषधम् । अयोग्यः पुरुषो नास्ति योजकस्तत्र दुर्लभः",
+   "amantramakṣaraṃ nāsti nāsti mūlamanauṣadham | ayogyaḥ puruṣo nāsti yojakastatra durlabhaḥ",
+   "There is no letter without power, no root without healing, and no person without worth. Rare is the one who brings them together.",
+   "Subhashita"
   ]
  ]
 }

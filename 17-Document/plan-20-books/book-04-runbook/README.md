@@ -5,6 +5,8 @@ Operations Optimization Lab (OOL). Edition 1H.2027, revised every 6 months. Abou
 
 **Five stages in every lab:** 1 Plan and architecture, 2 Provision users and access, 3 Author content, 4 Integrate and deliver in-app help, 5 Operate, track and coordinate rollout.
 
+**"Do You Know?" trivia (Dec 2026):** every lab ends with one verified fact and prints its source. The facts are in `spec.json` under each lab's `trivia` key. The shared builder does not print that key yet, so a plain rebuild leaves the boxes out.
+
 - `index.html` + `assets/`: online edition (embed-ready)
 - `Runbook-1H.2027.pdf`: print edition (rebuilt for this edition)
 - `Runbook-1H.2027.docx`, `.pptx`: older editions, still on the earlier (non-DAP) content; not rebuilt in this pass
