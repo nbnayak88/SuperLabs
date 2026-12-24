@@ -29,6 +29,8 @@ One signature book, tour, day and week per lab. Every book name ends in "book", 
 | 19 | Scan | Global Industry Intelligence Lab (GIL) | **Industry Tour** | **Radar Day** | **Insight Week** | **Scan Warbook** | Warbook | [19-scan-warbook.md](books/19-scan-warbook.md) |
 | 20 | Innovate | Research & Innovation Lab (RIL) | **Research Tour** | **Eureka Day** | **Innovation Week** | **Innovate Notebook** | Notebook | [20-innovate-notebook.md](books/20-innovate-notebook.md) |
 
+**Second edition of Book 05:** [Build Workbook: Treasury Edition](https://nbnayak88.github.io/SuperLabs/17-Document/plan-20-books/book-05-build-workbook-treasury/) (SLA-20B-05-FI05), 32 labs for the Finance stream FI05, linked to its BootCamp.
+
 ## The six sections every book follows
 1. **Start Here** (3 topics): why it matters, how to use the book, a quick first win
 2. **Core Concepts** (6 topics): the ideas you need
