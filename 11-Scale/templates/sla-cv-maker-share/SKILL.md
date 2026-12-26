@@ -28,7 +28,7 @@ Use when the user gives a job description, role title or topic and asks for a CV
 
 ## 3. Tailoring rules
 
-1. **Title line:** "<Seniority> <Role> - <Topic keywords>", two lines at most.
+1. **Title line:** `<Seniority> <Role> - <Topic keywords>`, two lines at most.
 2. **Topic first:** put the job's main skills first in the summary, first in the competencies, and in the first one or two bullets of each role. Keep other skills lower down.
 3. **Keywords:** use the job description's own terms so applicant tracking systems can match them, but only where the user's history supports them.
 4. **Lens:** add bullets that show the chosen angle, again only where the history supports it.
