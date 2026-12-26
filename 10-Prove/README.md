@@ -32,6 +32,8 @@ Add `activities/`, `templates/`, `simulations/`, `assessments/`, `content-packs/
 
 ## Certification practice labs
 
+- [Joule Studio Certification Prep · Live Guide](https://nbnayak88.github.io/SuperLabs/10-Prove/content-packs/GICS03-Industrials/C_JSD-2610/)
+
 - [C_JSD 2610 · Barton Customer Billing Review · GICS03 Industrials](./content-packs/GICS03-Industrials/C_JSD-2610/case-01-barton-billing-review.md)
 
 - [C_JSD 2610 · Stonebridge Financial Closing Assistant · GICS03 Industrials](./content-packs/GICS03-Industrials/C_JSD-2610/case-02-stonebridge-financial-closing.md)
